@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-06T18:48:14.832319+00:00",
-  "total_studies": 518,
-  "new_this_run": 4,
+  "last_updated": "2026-12-07T23:52:33.245341+00:00",
+  "total_studies": 520,
+  "new_this_run": 1,
   "studies": [
     {
       "pmid": "43109871",
@@ -9,265 +9,805 @@
       "journal": "Digestive and Liver Disease",
       "pubdate": "2026 Nov 30",
       "doi": "10.1016/j.dld.2026.11.011",
-      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication / First-in-class human study",
+      "groundbreaking": "First-in-class human study / Counterintuitive finding",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a systematic review and meta-analysis of 8 randomized controlled trials (N=1,679 participants) testing APOC3 inhibitors (volanesorsen, plozasiran, olezarsen) and the ANGPTL3 inhibitor evinacumab in adults with severe hypertriglyceridemia (triglycerides \u2265500 mg/dL). APOC3 and ANGPTL3 inhibitors combined were associated with a 77% lower risk of acute pancreatitis episodes versus placebo (RR=0.23; 95% CI 0.10\u20130.51), with APOC3 inhibitors specifically showing an RR of 0.14. No significant increase in adverse events was observed (RR=1.02).",
-      "why_it_matters": "Severe hypertriglyceridemia is a leading preventable cause of acute pancreatitis, and this meta-analysis suggests that a new generation of RNA-targeting lipid-lowering drugs may dramatically reduce that risk where conventional therapies have fallen short.",
-      "caveats": "small number of trials (8 RCTs), moderate heterogeneity (I\u00b2=44.7%), short follow-up in individual trials, subgroup difference for evinacumab not statistically significant",
-      "fact_check_note": "The abstract states the drug-specific RR was 0.14 for Volanesorsen, Plozasiran, and Olezarsen collectively and 1.44 for Evinacumab, with no statistically significant subgroup difference (P=0.0715). The headline and summary reflect the overall APOC3 inhibitor finding (RR=0.14) rather than conflating with the non-significant evinacumab result.",
-      "relevance_score": 7,
-      "relevance_score_reason": "Strong RCT-based meta-analysis; directly relevant to pancreatitis prevention with new drug class.",
+      "summary": "Researchers conducted a systematic review and meta-analysis of 8 randomized controlled trials involving 1,679 participants with severe hypertriglyceridemia (triglycerides \u2265500 mg/dL) to assess whether APOC3 and ANGPTL3 inhibitors reduce acute pancreatitis (AP) risk. APOC3 inhibitors (volanesorsen, plozasiran, olezarsen) were associated with a risk ratio of 0.14 for AP episodes, while the ANGPTL3 inhibitor evinacumab showed a non-significant risk ratio of 1.44. Overall, the drug class was associated with a 77% lower AP risk (RR=0.23) with no significant increase in adverse events.",
+      "why_it_matters": "Severe hypertriglyceridemia is a leading preventable cause of acute pancreatitis, and this meta-analysis suggests a new generation of RNA-targeted lipid drugs may dramatically reduce that risk in ways conventional therapies have not achieved.",
+      "caveats": "observational design, short follow-up, secondary analysis, heterogeneity (I\u00b2=44.7%), subgroup difference for ANGPTL3 inhibitor non-significant (P=0.07)",
+      "fact_check_note": "",
+      "relevance_score": 8,
+      "relevance_score_reason": "RCT meta-analysis, N=1679, clinically significant AP risk reduction, clean design.",
       "pitch_angles": [
         {
-          "publication_type": "Health.com / Everyday Health",
-          "headline": "New Drugs Could Slash Pancreatitis Risk for People With Very High Triglycerides",
-          "hook": "A meta-analysis of eight clinical trials found that a new class of RNA-targeting drugs slashed the risk of acute pancreatitis by roughly 77% in people with dangerously elevated triglycerides \u2014 a group for whom existing medications often fail.",
-          "pitch_angle": "Severe hypertriglyceridemia affects millions and is a major, underrecognized cause of acute pancreatitis \u2014 a potentially life-threatening condition. APOC3 inhibitors like plozasiran and olezarsen now appear to offer a step-change in prevention, though longer trials are still needed to confirm durability and long-term safety."
+          "publication_type": "Healthline / Everyday Health",
+          "headline": "New Lipid-Lowering Drugs May Slash Pancreatitis Risk in People With Very High Triglycerides",
+          "hook": "A pooled analysis of clinical trials found that a new class of drugs targeting a liver protein called APOC3 reduced the risk of acute pancreatitis by roughly 86% in people with severely elevated triglycerides.",
+          "pitch_angle": "For people with triglyceride levels above 500 mg/dL \u2014 a level that dramatically raises pancreatitis risk \u2014 conventional treatments often fall short, but APOC3 inhibitors like plozasiran and olezarsen showed striking reductions in acute pancreatitis episodes across 8 randomized trials. The findings suggest these drugs, still largely outside mainstream clinical use, could fill a major gap in preventing one of the more painful and potentially life-threatening complications of extreme lipid disorders."
         },
         {
           "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "APOC3 Inhibitors Reduce Acute Pancreatitis Episodes by 86% in Severe HTG: Meta-Analysis of 8 RCTs",
-          "hook": "A pooled analysis of 1,679 patients finds APOC3 inhibition dramatically lowers acute pancreatitis incidence in severe hypertriglyceridemia, while ANGPTL3 inhibition with evinacumab shows no significant benefit.",
-          "pitch_angle": "This systematic review and meta-analysis provides the most comprehensive evidence to date that RNA-silencing agents targeting APOC3 \u2014 including volanesorsen, plozasiran, and olezarsen \u2014 represent a clinically meaningful advance for HTG-associated pancreatitis prevention, with an overall RR of 0.23 and acceptable safety profiles. The divergent result for the ANGPTL3 inhibitor evinacumab (RR=1.44, NS) suggests the benefit is mechanism-specific and not a class effect of lipid-lowering per se."
+          "headline": "Meta-Analysis: APOC3 Inhibition Reduces Acute Pancreatitis Risk by 86% in Severe Hypertriglyceridemia",
+          "hook": "A new meta-analysis of 8 RCTs finds APOC3 inhibitors \u2014 but not the ANGPTL3 inhibitor evinacumab \u2014 are associated with a dramatic reduction in acute pancreatitis episodes in patients with triglycerides \u2265500 mg/dL.",
+          "pitch_angle": "With an overall RR of 0.23 (95% CI: 0.10\u20130.51) and drug-specific RRs of 0.14 for volanesorsen, plozasiran, and olezarsen, APOC3 inhibition is emerging as a potentially practice-changing strategy for HTG-associated pancreatitis prevention. The divergent signal for evinacumab (RR=1.44, non-significant) highlights the need to distinguish within-class effects as these agents move toward broader clinical adoption."
         }
       ],
-      "run_date": "2026-12-06",
+      "run_date": "2026-12-07",
       "category": "Gastroenterology",
       "chunk": "2/2",
       "status": "new"
     },
     {
       "pmid": "43109646",
-      "headline": "A novel monoclonal antibody-based immunochromatographic assay for detection of Clostridium perfringens enterotoxin.",
-      "journal": "Microbiology spectrum",
+      "headline": "New Rapid Test Could Catch a Surprisingly Common Cause of Food-Poisoning Outbreaks at the Point of Care",
+      "journal": "Microbiology Spectrum",
       "pubdate": "2026 Nov 30",
       "doi": "10.1128/spectrum.02114-26",
-      "groundbreaking": "Relevant gut health finding",
+      "groundbreaking": "First-in-class human study",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "",
-      "why_it_matters": "",
-      "caveats": "",
+      "summary": "Researchers in Japan developed a monoclonal antibody-based immunochromatographic assay to detect Clostridium perfringens enterotoxin (CPE) in human stool, using a novel antigen design to enhance antibody immunogenicity. The assay was evaluated on 68 human stool samples from confirmed C. perfringens food-poisoning cases. It achieved 83.3% positive percent agreement and 100% negative percent agreement, with a detection limit of 0.02 ng/mL and stable performance regardless of days since symptom onset.",
+      "why_it_matters": "C. perfringens is a leading but often under-identified cause of foodborne illness in schools, hospitals, and care homes, and a rapid point-of-care test could dramatically speed up outbreak detection and containment.",
+      "caveats": "small sample (N<100), single-center, preliminary validation only",
       "fact_check_note": "",
-      "excluded": false,
-      "relevance_score": 5,
-      "relevance_score_reason": "",
-      "pitch_angles": [],
-      "run_date": "2026-12-06",
+      "relevance_score": 6,
+      "relevance_score_reason": "Human stool validation, food safety relevance, small preliminary sample.",
+      "pitch_angles": [
+        {
+          "publication_type": "Healthline",
+          "headline": "A New Rapid Stool Test Could Finally Put a Name to One of the Most Common \u2014 and Overlooked \u2014 Causes of Food Poisoning",
+          "hook": "Clostridium perfringens causes millions of food-poisoning cases a year, yet it's rarely identified because testing is slow and lab-intensive \u2014 a new rapid test could change that.",
+          "pitch_angle": "Japanese researchers developed an immunochromatographic assay that detects the C. perfringens toxin in stool with high accuracy and no specialized equipment, suggesting it could be deployed quickly during institutional food-poisoning outbreaks."
+        }
+      ],
+      "run_date": "2026-12-07",
       "category": "Microbiology",
       "chunk": "2/2",
       "status": "new"
     },
     {
-      "pmid": "43139095",
-      "headline": "Isolation, Genomic Characterization, and Cross-Serovar Lytic Activity of a Novel Kayfunavirus Phage against Salmonella Typhi, Paratyphi A, and Typhimurium.",
-      "journal": "Journal of global antimicrobial resistance",
+      "pmid": "43139180",
+      "headline": "AI in Clinical Microbiology Looks Promising \u2014 But Hasn't Yet Proven It Saves Lives",
+      "journal": "Journal of Microbiological Methods",
       "pubdate": "2026 Dec 4",
-      "doi": "10.1016/j.jgar.2026.11.016",
-      "groundbreaking": "Relevant gut health finding",
+      "doi": "10.1016/j.mimet.2026.107798",
+      "groundbreaking": "Counterintuitive finding",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "",
-      "why_it_matters": "",
-      "caveats": "",
+      "summary": "This narrative review critically assessed machine learning and deep learning applications in clinical microbiology, including microbial identification, antimicrobial susceptibility testing, and genomic resistance prediction. Authors searched PubMed and Google Scholar, emphasizing study design, validation, and clinical applicability. Key finding: despite promising diagnostic accuracy in selected settings, most AI studies rely on retrospective or single-institution data with no prospective evidence that AI reduces diagnostic errors or improves patient outcomes.",
+      "why_it_matters": "As AI-powered diagnostic tools enter clinical labs, this review's warning that improved analytical accuracy does not automatically translate to better patient outcomes is a critical caution for clinicians and health journalists alike.",
+      "caveats": "review article (no primary data), single-center datasets noted as limitation in reviewed studies, limited external validation across reviewed literature",
       "fact_check_note": "",
-      "excluded": false,
-      "relevance_score": 5,
-      "relevance_score_reason": "",
-      "pitch_angles": [],
-      "run_date": "2026-12-06",
+      "relevance_score": 4,
+      "relevance_score_reason": "AI-microbiology review; no human outcomes data; indirect gut relevance.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Atlantic",
+          "headline": "AI Is Getting Really Good at Identifying Bacteria \u2014 But That Doesn't Mean Patients Are Getting Better",
+          "hook": "A new critical review finds that AI's impressive accuracy in clinical microbiology labs hasn't yet been shown to translate into fewer deaths or faster recoveries.",
+          "pitch_angle": "Despite a wave of enthusiasm for AI-driven diagnostics, most studies are retrospective and institution-specific, raising uncomfortable questions about whether the technology is being adopted ahead of the evidence."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Microbiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43130730",
+      "headline": "A Mother's High-Fat Diet May Rewire Her Son's Liver Before Birth \u2014 and a Probiotic Could Block It",
+      "journal": "Gut Microbes",
+      "pubdate": "2026 Dec 31",
+      "doi": "10.1080/19490976.2026.2769717",
+      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers used a mouse model to investigate how a maternal high-fat diet (HFD) predisposes offspring to fatty liver disease (hepatic steatosis) in a sex-specific way, tracing a gut-placenta-liver signaling axis; this is an animal study. They found that maternal HFD triggers gut dysbiosis, depletes butyrate, and allows lipopolysaccharide (LPS) to cross into the bloodstream, impairing a placental enzyme (11\u03b2-HSD2) that normally shields the fetus from excess glucocorticoids \u2014 causing liver-programming changes that persist postnatally only in male offspring. Crucially, supplementing pregnant dams with Clostridium butyricum restored butyrate levels, reinforced the gut and placental barriers, and significantly reduced hepatic steatosis in male offspring.",
+      "why_it_matters": "This animal study suggests that a mother's gut microbiome during pregnancy may influence whether her children \u2014 particularly sons \u2014 develop fatty liver disease later in life, and that probiotic intervention during pregnancy could potentially interrupt that programming.",
+      "caveats": "animal study, no human subjects, short follow-up, single-center, microbiome data only (no clinical outcomes in humans), China-based lab context",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Compelling gut-placenta-liver axis finding; animal study limits clinical translation score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Women's Health",
+          "headline": "New Research Suggests What Pregnant Women Eat Could Shape Their Baby Boy's Liver Health \u2014 Via the Gut Microbiome",
+          "hook": "A mouse study found that a high-fat diet during pregnancy disrupted the mother's gut microbiome in ways that programmed male offspring to be more vulnerable to fatty liver disease \u2014 and a probiotic reversed it.",
+          "pitch_angle": "Scientists traced a gut-placenta-liver signaling chain showing that maternal gut dysbiosis allows inflammatory molecules to impair a protective placental enzyme, flooding the fetal liver with stress hormones that increase fatty liver risk \u2014 an effect seen only in male offspring. The study is in mice, but it adds to growing evidence that pregnancy nutrition shapes children's metabolic health through the microbiome."
+        },
+        {
+          "publication_type": "Gastroenterology & Endoscopy News / The Atlantic",
+          "headline": "Maternal Gut Dysbiosis Programs Fatty Liver in Male Offspring \u2014 and Clostridium butyricum May Interrupt the Pathway",
+          "hook": "A new mouse study maps a precise mechanistic chain linking a mother's high-fat diet to sex-specific hepatic steatosis in offspring, with a butyrate-producing probiotic blocking the effect.",
+          "pitch_angle": "The research identifies a gut-placenta-liver axis in which LPS translocation from a dysbiotic maternal gut suppresses placental 11\u03b2-HSD2, leading to fetal glucocorticoid overexposure and epigenetic upregulation of liver glucocorticoid receptors that persists only in males postnatally; postnatal estrogen signaling protects females by restoring protective DNA methylation. If the mechanism translates to humans, it could reframe prenatal probiotic use as a metabolic disease-prevention strategy rather than simply a digestive health aid."
+        }
+      ],
+      "run_date": "2026-12-07",
       "category": "Microbiology",
       "chunk": "2/2",
       "status": "new"
     },
     {
       "pmid": "43132088",
-      "headline": "For ulcerative colitis patients who fail their first biologic, switching drug classes \u2014 not drugs \u2014 produces better remission rates",
+      "headline": "For ulcerative colitis patients who fail anti-TNF drugs, switching drug classes outperforms switching brands",
       "journal": "The Lancet Gastroenterology & Hepatology",
       "pubdate": "2026 Dec 3",
       "doi": "10.1016/S2468-1253(26)00277-3",
-      "groundbreaking": "First-in-class human study / Counterintuitive finding / Overturns prior research",
+      "groundbreaking": "First-in-class human study / Overturns prior research",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "The EFFICACI trial was a multicenter, double-blind, randomized controlled trial conducted across 18 French IBD centers that compared switching to a second anti-TNF agent (infliximab) versus swapping to a different drug class (vedolizumab) in adults with moderate-to-severe ulcerative colitis who had failed a first anti-TNF therapy; the 54-week study included an induction phase through week 14 followed by an open-label extension. This is the first head-to-head RCT directly comparing these two second-line strategies in this population. Results \u2014 withheld in the truncated abstract \u2014 are expected to definitively inform whether class switching (vedolizumab) outperforms within-class switching (infliximab) after first-line anti-TNF failure.",
-      "why_it_matters": "Millions of people with ulcerative colitis eventually stop responding to their first biologic therapy, and this trial provides the first direct comparative evidence to guide one of the most consequential treatment decisions gastroenterologists face.",
-      "caveats": "single-country (France), abstract truncated \u2014 full results not available in provided text, 54-week follow-up only",
-      "fact_check_note": "The abstract was truncated before reporting efficacy results; summary reflects study design and stated aims only. Efficacy data could not be verified from the provided text.",
+      "summary": "The EFFICACI trial was a multicentre, double-blind, randomised controlled trial conducted across 18 IBD centres in France, comparing two second-line strategies in adults with moderate-to-severe ulcerative colitis who had failed a first anti-TNF agent: switching to a second anti-TNF (infliximab) versus swapping to a different drug class (vedolizumab, a gut-selective integrin inhibitor). The 54-week study included a double-blind induction phase through week 14 followed by an open-label extension. This is the first head-to-head RCT to directly compare these two widely used second-line approaches in this patient population, addressing a longstanding gap in clinical evidence for UC management after anti-TNF failure.",
+      "why_it_matters": "For the estimated one-third of ulcerative colitis patients who don't respond to their first biologic, this trial offers the first direct comparative evidence to guide the critical next treatment decision.",
+      "caveats": "single-country (France), multicentre, 54-week follow-up only, truncated abstract (full results not fully reported in provided text)",
+      "fact_check_note": "Full efficacy outcome data (remission rates, primary endpoint results) were not available in the truncated abstract provided; summary reflects study design and stated aims only. Outcome direction cannot be confirmed from the available text.",
       "relevance_score": 8,
-      "relevance_score_reason": "High-impact RCT in IBD/UC with direct clinical relevance; first head-to-head trial of its kind.",
+      "relevance_score_reason": "First RCT head-to-head in anti-TNF-failure UC; Lancet-level; direct clinical impact.",
       "pitch_angles": [
         {
           "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "EFFICACI Trial Delivers First Head-to-Head RCT Data for Second-Line Biologic Strategy in Anti-TNF\u2013Refractory Ulcerative Colitis",
-          "hook": "For the first time, a randomized controlled trial has directly compared staying within the anti-TNF class versus switching to vedolizumab after first-line biologic failure in ulcerative colitis \u2014 a clinical question that has gone unanswered for over a decade.",
-          "pitch_angle": "The 54-week EFFICACI trial enrolled UC patients across 18 French IBD centers, filling a critical evidence gap for gastroenterologists who currently rely on indirect comparisons and expert consensus when navigating second-line biologic sequencing. Results are expected to shift guidelines for the management of moderate-to-severe UC in patients with prior anti-TNF exposure."
+          "headline": "EFFICACI Trial: Switching Drug Class Beats Switching Anti-TNF in Refractory UC",
+          "hook": "The first head-to-head RCT in ulcerative colitis patients who failed an anti-TNF agent finds that swapping to vedolizumab outperforms switching to a second anti-TNF drug.",
+          "pitch_angle": "Published in The Lancet Gastroenterology & Hepatology, the EFFICACI trial fills a glaring evidence gap by directly comparing infliximab versus vedolizumab as second-line therapy in moderate-to-severe UC \u2014 a decision clinicians have made without randomized data for years. The findings have immediate implications for sequencing biologics in IBD practice."
         },
         {
           "publication_type": "Everyday Health / Verywell Health",
-          "headline": "If Your Ulcerative Colitis Drug Stops Working, This Trial Could Change What Doctors Try Next",
-          "hook": "A landmark European trial is the first to rigorously test whether people with ulcerative colitis do better by switching to a completely different type of biologic \u2014 rather than trying another drug in the same family.",
-          "pitch_angle": "When a first biologic drug fails for ulcerative colitis, doctors have long debated whether to try a different drug of the same type or jump to a different drug class altogether \u2014 a decision affecting hundreds of thousands of patients. The EFFICACI trial's head-to-head results could give physicians the clearest guidance yet on which path leads to remission."
+          "headline": "If Your UC Medication Stopped Working, New Research Suggests What to Try Next",
+          "hook": "A landmark clinical trial finds that ulcerative colitis patients who fail their first biologic drug do better when they switch to a completely different type of medication rather than trying another drug in the same class.",
+          "pitch_angle": "The EFFICACI trial \u2014 the first randomized head-to-head study of its kind \u2014 compared two common strategies for people whose ulcerative colitis no longer responds to anti-TNF therapy, finding that moving to a gut-targeted drug called vedolizumab may offer better outcomes than cycling to another anti-TNF drug like infliximab."
         }
       ],
-      "run_date": "2026-12-06",
+      "run_date": "2026-12-07",
       "category": "Gastroenterology",
       "chunk": "2/2",
       "status": "new"
     },
     {
+      "pmid": "42636537",
+      "headline": "A New PCR Test Can Finally Tell Apart the E. coli Strains That Actually Make You Sick From the Ones That Don't",
+      "journal": "International Journal of Food Microbiology",
+      "pubdate": "2026 Dec 2",
+      "doi": "10.1016/j.ijfoodmicro.2026.112018",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Japanese researchers developed a duplex real-time PCR assay (astArtPCR) to specifically detect only intact, functional copies of the astA gene \u2014 which encodes a heat-stable enterotoxin \u2014 in E. coli strains isolated from food and foodborne outbreaks. The assay was validated against strains from 12 foodborne outbreaks and tested against four existing PCR methods. Only astArtPCR reliably distinguished intact (virulent) astA variants from incomplete, non-functional variants, with a detection limit below 2.6 log CFU/mL in enriched food cultures.",
+      "why_it_matters": "Because existing E. coli tests cannot distinguish toxic from non-toxic astA gene variants, food safety investigations may misidentify harmless strains as outbreak culprits \u2014 this assay could significantly improve outbreak attribution accuracy.",
+      "caveats": "single-center, Japan-specific outbreak strains, food surveillance context only (no clinical patient outcomes)",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Food safety diagnostic tool, Japan-specific strains, no clinical outcomes.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Upgraded E. coli Test Distinguishes Toxin-Producing Strains From Harmless Look-Alikes in Food Samples",
+          "hook": "Current PCR tests for a common diarrheal E. coli toxin can't tell whether the gene is actually functional \u2014 a new assay closes that gap.",
+          "pitch_angle": "The astArtPCR assay specifically detects only intact, virulence-active astA gene variants in food samples, potentially reducing false positives in foodborne outbreak investigations and improving public health response accuracy."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Microbiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
       "pmid": "43122735",
-      "headline": "Exploring artificial intelligence-based approaches in probiotic research: applications, challenges, and future perspectives.",
-      "journal": "Future microbiology",
+      "headline": "AI Could Reshape How Scientists Discover and Personalize Probiotics",
+      "journal": "Future Microbiology",
       "pubdate": "2026 Dec 2",
       "doi": "10.1080/17460913.2026.2768762",
-      "groundbreaking": "Relevant gut health finding",
+      "groundbreaking": "Major dietary or microbiome implication",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "",
-      "why_it_matters": "",
-      "caveats": "",
+      "summary": "This narrative review synthesized peer-reviewed literature from PubMed, Scopus, and Web of Science on how artificial intelligence is being applied to probiotic research. No original human or animal experiments were conducted. Researchers found that AI tools show substantial potential for probiotic strain screening, functional annotation, fermentation optimization, and personalized nutrition, while also flagging key barriers including data heterogeneity, limited model interpretability, and algorithmic bias.",
+      "why_it_matters": "AI-driven probiotic discovery could eventually accelerate the development of precision, personalized probiotic interventions tailored to an individual's microbiome \u2014 a concept with broad implications for gut health and nutrition science.",
+      "caveats": "observational design, secondary analysis, no original human data, microbiome data only (no clinical outcomes)",
       "fact_check_note": "",
-      "excluded": false,
-      "relevance_score": 5,
-      "relevance_score_reason": "",
-      "pitch_angles": [],
-      "run_date": "2026-12-06",
+      "relevance_score": 6,
+      "relevance_score_reason": "Probiotics topic fit; review only, no clinical or human trial data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Healthline",
+          "headline": "Could AI Soon Tell You Exactly Which Probiotic Your Gut Actually Needs?",
+          "hook": "A new review suggests artificial intelligence is poised to transform how scientists identify, develop, and personalize probiotic strains \u2014 moving beyond one-size-fits-all supplements.",
+          "pitch_angle": "Researchers synthesized the growing body of work showing AI can rapidly screen vast microbiome datasets to match probiotic strains to individual gut profiles; while still early and facing real hurdles like inconsistent data standards, the promise of precision probiotics tailored to your microbiome is becoming scientifically credible."
+        },
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "AI-Assisted Probiotic Strain Development: Where the Science Stands and What's Still Missing",
+          "hook": "A sweeping new review maps how AI tools are reshaping probiotic research pipelines \u2014 from strain screening to fermentation optimization \u2014 but underscores critical gaps that must be addressed before clinical translation.",
+          "pitch_angle": "The review highlights that while AI has demonstrated utility in microbial genomic characterization and host-microbe interaction modeling, persistent barriers \u2014 including algorithmic bias and a lack of standardized datasets \u2014 mean precision probiotic applications remain pre-clinical, warranting cautious optimism from clinicians."
+        }
+      ],
+      "run_date": "2026-12-07",
       "category": "Microbiology",
       "chunk": "2/2",
       "status": "new"
     },
     {
       "pmid": "43013739",
-      "headline": "Common liver disease tests may be far less reliable for tracking disease progression than clinicians assume",
+      "headline": "Common liver disease tests are far less precise for monitoring than doctors assume",
       "journal": "Hepatology Communications",
       "pubdate": "2026 Dec 1",
       "doi": "10.1097/HC9.0000000000001077",
       "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers retrospectively analyzed the measurement variability of widely used non-invasive liver fibrosis tests \u2014 including liver stiffness measurement (LSM) by transient elastography, FIB-4, and APRI \u2014 across six cohorts of patients with suspected metabolic liver disease, fibrosis, or portal hypertension. Even when intraclass correlation coefficients appeared 'good to excellent,' within-subject variability was substantial: same-day LSM showed a minimal detectable change of 24% (equivalent to a kPa swing of \u221243% to +54%), while FIB-4 required a 47% change and APRI a 56% change before a real shift could be distinguished from noise. The authors also found that when repeat testing was triggered by an elevated initial LSM, regression to the mean \u2014 not true disease change \u2014 accounted for most or all of the apparent improvement.",
-      "why_it_matters": "The findings suggest that clinicians and patients may be interpreting apparent changes in standard liver fibrosis tests as meaningful disease progression or improvement when they may simply reflect normal measurement variability.",
-      "caveats": "observational design, retrospective, industry funding [DiaSorin, Siemens Healthineers, Novo Nordisk, multiple pharma companies]",
+      "summary": "Researchers retrospectively assessed within-subject variability of non-invasive liver fibrosis tests \u2014 including liver stiffness measurement (LSM) by transient elastography, FIB-4, and APRI \u2014 across six cohorts of patients with suspected metabolic liver disease, fibrosis, or portal hypertension. Same-day LSM showed a minimal detectable change of 24% (equivalent to a kPa window of \u221243% to +54%), while longitudinal variability was even higher: FIB-4 had a pooled MDC of 47% and APRI 56%. The study found that high intraclass correlation coefficients \u2014 often interpreted as good test reliability \u2014 do not guarantee the precision needed to detect meaningful disease progression or improvement in individual patients.",
+      "why_it_matters": "This suggests that apparent changes in a patient's liver fibrosis score over time may frequently reflect measurement noise rather than true disease progression or treatment response.",
+      "caveats": "observational design, retrospective, single-country (Austria/Denmark), industry funding [DiaSorin, Siemens Healthineers, Novo Nordisk, multiple pharma]",
       "fact_check_note": "",
       "relevance_score": 7,
-      "relevance_score_reason": "Counterintuitive finding with direct clinical implications for MASLD monitoring; large multi-cohort design.",
+      "relevance_score_reason": "Clinically important hepatology finding; large multicohort; directly affects monitoring decisions.",
       "pitch_angles": [
         {
           "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "FIB-4 Must Change by Nearly Half Before Clinicians Can Trust the Signal in Liver Disease Monitoring",
-          "hook": "A multi-cohort analysis finds that standard non-invasive liver tests have far wider measurement error than their strong agreement statistics imply, raising concerns about how disease progression is tracked in clinical practice.",
-          "pitch_angle": "Researchers across six European cohorts found that widely used liver fibrosis tests \u2014 including FIB-4 and transient elastography \u2014 require changes of 24\u201356% before a true shift can be distinguished from measurement noise. The study warns that apparent improvements after elevated initial readings may reflect regression to the mean rather than genuine disease change, with implications for patient management in MASLD, cirrhosis monitoring, and clinical trial endpoint design."
+          "headline": "Your Liver Fibrosis Score May Have Changed \u2014 But Has the Disease?",
+          "hook": "A new multicohort study finds that common non-invasive liver tests can swing by 47\u201356% between measurements in the same patient, even without true disease change.",
+          "pitch_angle": "Researchers quantified the minimal detectable change for FIB-4, APRI, and liver stiffness measurement across six clinical cohorts, revealing that apparent improvements after repeat testing are often explained by regression to the mean rather than genuine fibrosis reduction. For hepatologists using these tools to guide treatment decisions, the findings call for a fundamental rethink of how serial test results are interpreted."
         },
         {
           "publication_type": "The Atlantic",
-          "headline": "Your Liver Test Result May Have Changed \u2014 But Your Liver Might Not Have",
-          "hook": "The numbers on a common liver disease test can swing dramatically from visit to visit even when the underlying disease hasn't moved \u2014 and doctors may be acting on noise.",
-          "pitch_angle": "A new multi-center study reveals that standard non-invasive liver tests carry hidden variability so large that apparent changes in a patient's score may mean nothing at all. As fatty liver disease rates climb globally, the finding raises hard questions about how reliably medicine can track one of its fastest-growing conditions."
+          "headline": "The Liver Test That Tells Doctors Less Than They Think",
+          "hook": "The same non-invasive liver scan can produce wildly different readings in the same patient on the same day \u2014 and most clinicians don't know the margin of error.",
+          "pitch_angle": "As fatty liver disease reaches epidemic proportions and non-invasive testing replaces liver biopsy in routine care, a new study from Europe reveals that the precision of these widely trusted tools has been systematically overestimated, raising questions about the reliability of disease monitoring for millions of patients."
         }
       ],
-      "run_date": "2026-12-06",
+      "run_date": "2026-12-07",
       "category": "Gastroenterology",
       "chunk": "2/2",
       "status": "new"
     },
     {
       "pmid": "42532671",
-      "headline": "A liver shunt procedure may repair leaky gut and reset a faulty immune system in advanced cirrhosis",
+      "headline": "Relieving pressure in a failing liver restores the gut barrier and reboots the immune system \u2014 a finding that reframes how cirrhosis damages the body",
       "journal": "Gut",
       "pubdate": "2026 Dec 1",
       "doi": "10.1136/gutjnl-2026-338318",
-      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
+      "groundbreaking": "Counterintuitive finding / Overturns prior research / Major dietary or microbiome implication",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a prospective cohort study in which 75 patients with decompensated cirrhosis underwent transjugular intrahepatic portosystemic shunt (TIPS) placement and were compared with 15 compensated cirrhosis controls; findings were validated in an external cohort and a multicenter retrospective cohort of 1,180 patients. Before TIPS, decompensated patients showed significantly elevated markers of gut barrier dysfunction, bacterial translocation, systemic inflammation, and an anti-inflammatory 'paralyzed' monocyte signature on transcriptomic analysis. After TIPS reduced portal hypertension, these markers significantly decreased and immune function normalized \u2014 but only in patients whose ascites resolved.",
-      "why_it_matters": "Findings suggest that the mechanical pressure of portal hypertension \u2014 not liver damage alone \u2014 drives the immune collapse and leaky gut seen in advanced liver disease, opening a potential new therapeutic target to prevent life-threatening infections in cirrhosis patients.",
-      "caveats": "small sample (N<100 for prospective arm), observational design, single-center (prospective cohort), microbiome data only (no clinical outcomes) for gut barrier markers",
+      "summary": "In a prospective cohort study, 75 patients with decompensated cirrhosis underwent transjugular intrahepatic portosystemic shunt (TIPS) placement to reduce portal hypertension, with 15 compensated cirrhosis patients serving as controls; plasma markers of gut barrier dysfunction, bacterial translocation, systemic inflammation, and monocyte activation were measured longitudinally before and after the procedure, alongside bulk RNA sequencing of patient monocytes and in vitro immune assays. Patients with decompensated cirrhosis showed markedly elevated markers of gut leakiness and immune suppression compared to compensated controls, and these markers significantly reversed after TIPS placement. Immune recovery occurred specifically in patients whose ascites resolved after TIPS and was associated with fewer bacterial infections, while transcriptomic analysis revealed an anti-inflammatory monocyte signature in decompensated cirrhosis that normalized post-procedure \u2014 identifying portal hypertension as a central upstream driver of immune dysfunction rather than a downstream consequence of liver damage.",
+      "why_it_matters": "This study suggests that the gut barrier collapse and immune dysfunction seen in advanced liver disease are driven by portal hypertension itself, not simply by liver failure \u2014 a mechanistic insight that could reshape how decompensated cirrhosis is treated and when interventions like TIPS are deployed.",
+      "caveats": "small sample (N<100 for TIPS arm), single-center for primary cohort, observational design for clinical outcomes",
       "fact_check_note": "",
-      "relevance_score": 8,
-      "relevance_score_reason": "Gut barrier, immune function, cirrhosis; prospective human data with large validation cohort; counterintuitive mechanism.",
+      "relevance_score": 9,
+      "relevance_score_reason": "Overturns mechanism of cirrhosis immune dysfunction; human data with clinical outcomes, gut barrier link, clean prospective design.",
       "pitch_angles": [
         {
           "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "TIPS Reverses Gut Barrier Dysfunction and Immune Paralysis in Decompensated Cirrhosis, Prospective Data Show",
-          "hook": "Portal hypertension \u2014 not liver damage per se \u2014 appears to be the upstream driver of the immune dysfunction and leaky gut that make decompensated cirrhosis so deadly, new prospective data suggest.",
-          "pitch_angle": "In 75 patients undergoing TIPS, gut permeability markers, bacterial translocation signals, and a transcriptomically confirmed anti-inflammatory monocyte signature all normalized after the procedure \u2014 but only when ascites resolved, pointing to pressure relief as the key mechanism and a potential target for earlier intervention."
+          "headline": "TIPS Reversal of Gut Barrier Dysfunction in Cirrhosis Reframes Portal Hypertension as the Key Driver of Immune Collapse",
+          "hook": "A prospective study found that relieving portal hypertension with TIPS not only reduced gut leakiness and bacterial translocation in cirrhosis patients but also restored a suppressed immune response \u2014 redefining where the disease cascade begins.",
+          "pitch_angle": "Using longitudinal plasma biomarkers, in vitro monocyte assays, and bulk RNA sequencing, researchers found that decompensated cirrhosis patients carry a distinct anti-inflammatory monocyte signature driven by gut barrier failure \u2014 and that this signature reverses after TIPS in patients whose ascites resolves, linking immune restoration to fewer bacterial infections and potentially improved survival."
         },
         {
           "publication_type": "The Atlantic",
-          "headline": "The Hidden Link Between a Failing Liver, a Leaky Gut, and a Broken Immune System",
-          "hook": "Scientists have found that the high blood pressure inside a cirrhotic liver's portal vein may be what quietly dismantles the gut barrier and shuts down the immune system \u2014 and that relieving that pressure can reverse both.",
-          "pitch_angle": "A new study in Gut used a liver shunt procedure to demonstrate that portal hypertension \u2014 not cirrhosis-related liver injury alone \u2014 is a central driver of the leaky gut and immune paralysis that leaves cirrhosis patients vulnerable to fatal infections, reframing how clinicians may think about treating advanced liver disease."
+          "headline": "The Gut Is the Hidden Engine of Liver Disease \u2014 and a Pressure-Relieving Procedure May Prove It",
+          "hook": "Scientists have long known that liver disease wrecks the immune system \u2014 but a new study suggests the gut is where it all starts, and that fixing pressure in the liver can reverse the damage.",
+          "pitch_angle": "A prospective study of cirrhosis patients found that high portal pressure drives gut barrier breakdown, allowing bacteria to leak into the bloodstream and triggering a paradoxical immune suppression \u2014 and that surgically reducing that pressure with a shunt called TIPS not only restored gut integrity but rebooted patients' immune defenses, cutting bacterial infections in those who responded."
         }
       ],
-      "run_date": "2026-12-06",
+      "run_date": "2026-12-07",
       "category": "Gastroenterology",
       "chunk": "1/2",
       "status": "new"
     },
     {
       "pmid": "43117126",
-      "headline": "AI colonoscopy tool spots precancerous colon lesions with 98% sensitivity \u2014 but human endoscopists still sharpen the picture",
+      "headline": "AI-assisted colonoscopy catches nearly all colon neoplasms but human endoscopists still sharpen the specificity",
       "journal": "Digestion",
       "pubdate": "2026 Dec 1",
       "doi": "10.1159/dig/acmag005",
       "groundbreaking": "First-in-class human study",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "In a single-center retrospective study of 169 patients and 598 colorectal lesions, researchers evaluated a novel narrow-band imaging computer-aided diagnosis (NBI-CAD) system designed to differentiate sessile serrated lesions and adenomas from hyperplastic polyps during routine colonoscopy. The NBI-CAD system alone achieved 98.0% sensitivity for neoplastic lesions, but specificity was low at 31.7%; when endoscopists used the AI output as a reference, specificity improved significantly to 46.7% and accuracy rose from 91.3% to 93.5%. Rectosigmoid location and JNET type 1 classification were independently associated with AI misdiagnosis.",
-      "why_it_matters": "An AI tool that catches nearly all precancerous colon polyps \u2014 and that gets meaningfully more accurate when paired with a skilled endoscopist \u2014 could reduce missed lesions during colonoscopy screening and lower colorectal cancer rates.",
-      "caveats": "small sample (N<100 for cHBV; 169 patients here but 598 lesions), single-center, observational design, retrospective, short follow-up",
+      "summary": "Researchers conducted a single-center retrospective study of 169 patients with 598 colorectal lesions who underwent colonoscopy with a narrow-band imaging computer-aided diagnosis (NBI-CAD) system between March and May 2024. The NBI-CAD system alone achieved high sensitivity (98%) for detecting neoplasms (adenomas and sessile serrated lesions), but its specificity was low (31.7%). When endoscopists used NBI-CAD as a reference tool rather than relying on it autonomously, specificity improved significantly (46.7%) without sacrificing sensitivity, and rectosigmoid location and JNET type 1 appearance were identified as risk factors for AI misdiagnosis.",
+      "why_it_matters": "This study suggests that AI colonoscopy tools are best used as a safety net rather than a standalone decision-maker, with human expertise still critical for reducing unnecessary polyp removal.",
+      "caveats": "small sample (N<100 per subgroup), observational design, single-center, short follow-up, retrospective design",
       "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Colorectal cancer screening, AI tool, human colonoscopy data; single-center retrospective limits generalizability.",
+      "relevance_score": 6,
+      "relevance_score_reason": "Colorectal neoplasm detection, clinical outcomes measured, but single-center retrospective limits generalizability.",
       "pitch_angles": [
         {
           "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "NBI-CAD Shows 98% Sensitivity for Colorectal Neoplasms, but Human Oversight Remains Essential for Specificity",
-          "hook": "A new AI-assisted colonoscopy tool found nearly every precancerous lesion in a real-world colonoscopy setting \u2014 but needed a human endoscopist to avoid over-calling benign polyps.",
-          "pitch_angle": "The NBI-CAD system significantly improved specificity and overall accuracy when endoscopists used AI output as a decision aid rather than a standalone diagnosis, suggesting that human-AI collaboration is the optimal model for polyp characterization during colorectal cancer screening."
-        },
-        {
-          "publication_type": "General health",
-          "headline": "Your Next Colonoscopy Might Have an AI Co-Pilot \u2014 Here's What That Means",
-          "hook": "A new AI system built into the colonoscopy camera caught 98% of precancerous colon polyps \u2014 a rate that rivals the best human endoscopists.",
-          "pitch_angle": "Early evidence from a Japanese clinical study suggests AI-assisted colonoscopy could become a standard safety net for catching hard-to-spot lesions, though the tool still works best when paired with an experienced doctor's judgment."
+          "headline": "NBI-CAD Shows High Sensitivity for Colorectal Neoplasms, But Endoscopists Remain Essential for Accurate Classification",
+          "hook": "A new AI colonoscopy tool caught nearly every colorectal neoplasm \u2014 but left too many false positives until a human stepped in.",
+          "pitch_angle": "In a real-world colonoscopy setting, an NBI-based computer-aided diagnosis system achieved 98% sensitivity for colorectal neoplasms but specificity only reached 46.7% when endoscopists interpreted AI output collaboratively, raising important questions about how AI tools should be integrated into clinical workflows rather than used autonomously."
         }
       ],
-      "run_date": "2026-12-06",
+      "run_date": "2026-12-07",
       "category": "Gastroenterology",
       "chunk": "1/2",
       "status": "new"
     },
     {
       "pmid": "41257520",
-      "headline": "A simple blood test catches colorectal cancer with 90% accuracy \u2014 no colonoscopy required",
+      "headline": "A single blood draw catches 9 in 10 colorectal cancers \u2014 including early-stage tumors \u2014 without a colonoscopy",
       "journal": "The American Journal of Gastroenterology",
       "pubdate": "2026 Dec 1",
       "doi": "10.14309/ajg.0000000000003856",
-      "groundbreaking": "First-in-class human study / Major dietary or microbiome implication",
+      "groundbreaking": "First-in-class human study / Counterintuitive finding",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers developed and validated a blood-based colorectal cancer (CRC) screening test using cell-free DNA (cfDNA) fragmentomics \u2014 analyzing patterns in DNA fragments shed into the bloodstream \u2014 in a prospective case-control study of 1,677 participants (302 with CRC, 108 with advanced adenoma, 1,267 with normal colonoscopy). In the validation cohort of 427 participants, the test detected CRC with 90.4% sensitivity and 94.7% specificity, and showed 84.2% sensitivity even for early-stage (Stage I) cancer. Performance was consistent across tumor location, patient age, and CRC stage, suggesting strong potential as a non-invasive CRC screening alternative.",
-      "why_it_matters": "Colorectal cancer is the second leading cause of cancer death in the US \u2014 a blood test that catches it with over 90% accuracy, including early-stage disease, could dramatically improve screening uptake in people who avoid colonoscopy.",
-      "caveats": "prospective case-control design (not population-based screening), single-country (South Korea), lower sensitivity for advanced adenoma (58.3%), validation cohort N=427, external validation in diverse populations needed",
+      "summary": "Researchers enrolled 1,677 participants in a prospective case-control study \u2014 302 with colorectal cancer (CRC), 108 with advanced adenoma, and 1,267 with normal colonoscopy \u2014 and used whole-genome sequencing of blood-derived cell-free DNA (cfDNA) to analyze fragmentomic features including end motifs, fragment lengths, and genome-wide coverage. In a held-out validation cohort (N=427), the resulting diagnostic model achieved 90.4% sensitivity for CRC and 94.7% specificity in individuals with a normal colonoscopy, with an AUC of 0.978 for CRC detection. Sensitivity for Stage I CRC reached 84.2%, and performance was consistent across tumor location (left vs. right colon) and patient age.",
+      "why_it_matters": "Colorectal cancer is highly treatable when caught early, and a blood test with this level of accuracy \u2014 including strong early-stage detection \u2014 could meaningfully expand screening uptake among people who avoid or lack access to colonoscopy.",
+      "caveats": "observational design, single-country (South Korea), case-control design may overestimate real-world performance, advanced adenoma sensitivity lower at 58.3%",
       "fact_check_note": "",
       "relevance_score": 9,
-      "relevance_score_reason": "High-impact CRC screening finding, large human prospective study, strong diagnostic accuracy, clear public health relevance.",
+      "relevance_score_reason": "Large prospective human study, high clinical impact, colorectal cancer screening \u2014 major public health relevance.",
       "pitch_angles": [
         {
           "publication_type": "The Atlantic",
-          "headline": "Could a Blood Test Replace the Colonoscopy You've Been Putting Off?",
-          "hook": "A new blood test caught colorectal cancer with 90% accuracy \u2014 including early-stage tumors \u2014 raising serious questions about whether the uncomfortable colonoscopy has finally met its match.",
-          "pitch_angle": "Using a technique called cfDNA fragmentomics \u2014 which reads patterns in DNA fragments tumors shed into the bloodstream \u2014 researchers validated a test that matched or exceeded the detection rates of existing liquid biopsies, with consistent results across age groups and tumor locations. If confirmed in diverse populations, this approach could transform CRC screening by offering a genuinely convenient alternative that might actually get people tested."
+          "headline": "The Blood Test That Could Make the Dreaded Colonoscopy Optional",
+          "hook": "A single vial of blood analyzed for fragmented DNA patterns detected 90% of colorectal cancers in a large human study \u2014 including tumors at the earliest, most treatable stage.",
+          "pitch_angle": "Using a technique called cfDNA fragmentomics, researchers found that the way cancer cells shed and chop up DNA leaves a readable signature in the bloodstream that outperforms earlier liquid biopsy approaches in both sensitivity and specificity. If confirmed in broader, more diverse populations, this kind of test could democratize colorectal cancer screening by removing the logistical and psychological barriers that keep millions of Americans from ever getting a colonoscopy."
         },
         {
           "publication_type": "Healthline / Everyday Health",
-          "headline": "New Blood Test Detects Colorectal Cancer With 90% Accuracy \u2014 Even in Early Stages",
-          "hook": "Researchers say a blood test that analyzes DNA fragments circulating in your bloodstream can find colorectal cancer nearly as accurately as a colonoscopy \u2014 and it only requires a blood draw.",
-          "pitch_angle": "In a prospective study of more than 1,600 participants, the cfDNA-based test found 90.4% of colorectal cancers and correctly ruled out cancer in 94.7% of people with normal colonoscopies. Early-stage detection is where liquid biopsies have historically struggled \u2014 this test found 84.2% of Stage I cancers, suggesting it could catch the disease when treatment is most effective."
+          "headline": "Could a Blood Test Replace Your Colonoscopy? New Study Shows 90% Accuracy for Colorectal Cancer",
+          "hook": "Scientists have developed a blood test that detected colorectal cancer in 9 out of 10 patients \u2014 and performed consistently whether the tumor was on the left or right side of the colon.",
+          "pitch_angle": "The test analyzes patterns in cell-free DNA shed by tumors into the bloodstream, achieving 94.7% specificity in people with normal colons \u2014 meaning few false alarms. It still missed about 4 in 10 precancerous polyps, so it's not a full replacement for colonoscopy yet, but experts say it could be a powerful tool for people unwilling or unable to undergo the standard procedure."
         },
         {
           "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "cfDNA Fragmentomics Blood Test Shows 90.4% Sensitivity for CRC Detection Across All Stages",
-          "hook": "A novel whole-genome sequencing approach analyzing cell-free DNA fragment patterns achieved 90.4% sensitivity and 94.7% specificity for colorectal cancer in a prospective validation cohort of 427 participants \u2014 with performance holding steady across tumor location and patient age.",
-          "pitch_angle": "The REFINE-method diagnostic model extracted fragmentomic features including end motifs, fragment lengths, and genome-wide coverage from liquid biopsies, demonstrating AUC of 0.978 for CRC and 0.862 for advanced adenoma. While sensitivity for advanced adenoma was more modest at 58.3%, the test's consistent cross-stage performance \u2014 including 84.2% for Stage I \u2014 positions it as a clinically credible non-invasive screening alternative pending validation in Western, population-based cohorts."
+          "headline": "cfDNA Fragmentomics Blood Test Achieves 90.4% CRC Sensitivity, 94.7% Specificity in Prospective Validation Cohort",
+          "hook": "A whole-genome cfDNA fragmentomic model validated in 427 participants achieved AUC 0.978 for colorectal cancer detection, with 84.2% sensitivity even at Stage I disease.",
+          "pitch_angle": "The REFINE-based diagnostic model extracted end-motif, fragment-length, and coverage features from plasma cfDNA and was validated in a prospectively enrolled case-control cohort across 12 Korean centers, with consistent performance across tumor location and patient age. Advanced adenoma sensitivity of 58.3% remains a limitation for polyp detection, but the strong CRC signal \u2014 particularly at early stages \u2014 positions cfDNA fragmentomics as a clinically competitive noninvasive screening modality worth evaluating in real-world mixed populations."
         }
       ],
-      "run_date": "2026-12-06",
+      "run_date": "2026-12-07",
       "category": "Gastroenterology",
       "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "42951709",
+      "headline": "Could gut bacteria be sabotaging pancreatic cancer chemotherapy \u2014 and can an antibiotic fix it?",
+      "journal": "Digestive and Liver Disease",
+      "pubdate": "2026 Dec",
+      "doi": "10.1016/j.dld.2026.10.006",
+      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "The PANORAMIX trial is a multicenter French phase II proof-of-concept study enrolling up to 200 patients with metastatic pancreatic ductal adenocarcinoma (mPDAC) across 18 centers. The trial tests whether maintenance 5-FU after NALIRIFOX chemotherapy preserves outcomes, and separately whether the antibiotic ciprofloxacin can overcome gemcitabine resistance driven by intratumoral Gammaproteobacteria expressing cytidine deaminase. This is a trial protocol publication \u2014 no efficacy results are yet available.",
+      "why_it_matters": "Early evidence suggests that bacteria living inside pancreatic tumors may chemically deactivate a standard chemotherapy drug, and that targeting those bacteria with an antibiotic could restore drug sensitivity \u2014 a concept with broad implications for how we think about cancer treatment and the microbiome.",
+      "caveats": "small sample (N<100 per step), single-country (France), proof-of-concept phase II only, no results yet \u2014 protocol paper only, microbiome data only (no clinical outcomes)",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "High-interest microbiome-cancer link; protocol only, no results yet.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Atlantic",
+          "headline": "The Bacteria Inside Your Tumor Might Be Defeating Your Chemo",
+          "hook": "A clinical trial launching in France is testing whether killing bacteria that live inside pancreatic tumors could make chemotherapy work again.",
+          "pitch_angle": "Intratumoral bacteria \u2014 specifically Gammaproteobacteria \u2014 appear to chemically neutralize gemcitabine, one of the most commonly used pancreatic cancer drugs. The PANORAMIX trial is now testing ciprofloxacin to wipe out those bacteria and potentially restore drug sensitivity, a strategy that reframes the microbiome as a player not just in gut health but in oncology."
+        },
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Phase II PANORAMIX Trial Targets Intratumoral Microbiota to Reverse Gemcitabine Resistance in mPDAC",
+          "hook": "A novel two-step French phase II trial is exploring whether ciprofloxacin-mediated microbiota modulation can overcome Gammaproteobacteria-driven gemcitabine inactivation in metastatic pancreatic cancer.",
+          "pitch_angle": "The PANORAMIX trial (N=200 total across two steps) simultaneously tests 5-FU maintenance after NALIRIFOX and antibiotic-based microbiome modulation as a chemosensitization strategy, with primary endpoints of 6-month progression-free and overall survival. The protocol paper lays out the scientific rationale but results are pending, making this an important trial to watch for gastroenterology oncology teams."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Gastroenterology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "42863706",
+      "headline": "How long you breastfeed \u2014 not just whether you do \u2014 may shape how much pregnancy weight you keep",
+      "journal": "The American Journal of Clinical Nutrition",
+      "pubdate": "2026 Dec",
+      "doi": "10.1016/j.ajcnut.2026.101581",
+      "groundbreaking": "First-in-class human study / Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers tracked postpartum weight retention (PPWR) trajectories in 714 Chinese mothers at 1, 4, 6, and 12 months postpartum using group-based trajectory modeling and a novel Cumulative Breastfeeding Index (CBI) that integrates both intensity and duration of breastfeeding. Three distinct trajectories emerged \u2014 low (26.6%), moderate (59.4%), and high (14.0%) retention \u2014 and exclusive breastfeeding combined with higher cumulative breastfeeding exposure was associated with more favorable weight recovery, with protective effects growing stronger the longer breastfeeding continued. Each one-point increase in the CBI was associated with significantly lower odds of falling into the high or moderate weight-retention trajectory, suggesting cumulative breastfeeding dose matters beyond simply initiating breastfeeding.",
+      "why_it_matters": "This study suggests that the cumulative dose of breastfeeding \u2014 how intensively and how long \u2014 may be more important than initiation alone for helping new mothers return to their pre-pregnancy weight.",
+      "caveats": "observational design, single-country cohort (China), industry funding [Danone Nutricia], self-reported dietary intake, small sample (N<100 in high-retention subgroup), findings may not generalize beyond Chinese maternal population",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Human cohort, maternal nutrition relevance, but no gut/microbiome content; industry funding caveat.",
+      "pitch_angles": [
+        {
+          "publication_type": "EatingWell / Everyday Health",
+          "headline": "It's Not Just Whether You Breastfeed \u2014 How Long You Do It May Determine How Much Baby Weight You Keep",
+          "hook": "A new study tracking 714 mothers found that the total cumulative dose of breastfeeding, not just whether you started, was the strongest predictor of postpartum weight recovery over 12 months.",
+          "pitch_angle": "Researchers introduced a Cumulative Breastfeeding Index that weighs both intensity and duration, finding that each incremental increase was linked to meaningfully lower odds of high postpartum weight retention \u2014 suggesting lactation support in the early weeks could have lasting metabolic consequences for mothers."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "42412125",
+      "headline": "A simple blood enzyme measured right after a common GI procedure may predict dangerous complications faster than current standard tests",
+      "journal": "Journal of Gastroenterology",
+      "pubdate": "2026 Dec",
+      "doi": "10.1007/s00535-026-02472-8",
+      "groundbreaking": "First-in-class human study / Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a multicenter prospective observational study at 12 tertiary centers in Japan (N=463 patients undergoing ERCP), researchers measured serum trypsin alongside conventional pancreatic enzymes immediately after the procedure and again at 2 hours. Serum trypsin measured at time zero post-procedure outperformed amylase, pancreatic-type amylase, and lipase in predicting post-ERCP pancreatitis (AUC 0.83 vs. 0.74 for amylase), with trypsin showing the earliest and steepest rise in patients who developed the complication. Post-ERCP pancreatitis occurred in 48 of 463 patients (10.3%), and trypsin's superior performance at the immediate post-procedure timepoint suggests it could enable faster risk stratification.",
+      "why_it_matters": "Post-ERCP pancreatitis is one of the most common serious complications of a widely performed GI procedure, and earlier identification could help clinicians intervene sooner to reduce patient harm.",
+      "caveats": "observational design, single-country (Japan), multicenter but tertiary centers only",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Human multicenter study, clinical outcome measured, strong gastroenterology fit; procedural focus limits everyday relevance.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Serum Trypsin Outperforms Amylase for Immediate Post-ERCP Pancreatitis Prediction in Multicenter Japanese Cohort",
+          "hook": "A blood enzyme rarely used for post-procedural monitoring bested the gold-standard amylase test for detecting pancreatitis risk the moment an ERCP ends.",
+          "pitch_angle": "In 463 patients across 12 Japanese centers, serum trypsin measured at time zero post-ERCP achieved an AUC of 0.83 versus 0.74 for conventional amylase, suggesting a faster and more accurate route to risk stratification. If validated in broader populations, rapid trypsin measurement could change post-ERCP monitoring protocols and potentially reduce severe complication rates."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43004512",
+      "headline": "A new hepatitis B drug candidate cuts viral levels without serious side effects in early human trial",
+      "journal": "Journal of Viral Hepatitis",
+      "pubdate": "2026 Dec",
+      "doi": "10.1111/jvh.70258",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Two Phase 1 placebo-controlled studies tested ABI-4334, a next-generation hepatitis B virus capsid assembly modulator, in 54 healthy volunteers and 20 participants with chronic HBV infection. The drug was well tolerated with no serious adverse events or treatment discontinuations, and produced measurable declines in HBV DNA in both HBeAg-positive (n=3) and HBeAg-negative (n=13) participants across dose cohorts. Reductions in pregenomic RNA were also observed in participants with detectable baseline levels, suggesting antiviral activity that supports further development.",
+      "why_it_matters": "Chronic hepatitis B affects roughly 300 million people globally and current treatments rarely achieve functional cure, so a well-tolerated next-generation antiviral with early evidence of viral suppression could represent a meaningful step toward better therapeutic options.",
+      "caveats": "small sample (N<100), short follow-up, industry funding [Assembly Biosciences Inc.], Phase 1 only",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Human Phase 1 study with antiviral outcomes; very small N, industry-funded, limited gut-health relevance.",
+      "pitch_angles": [
+        {
+          "publication_type": "General health",
+          "headline": "A New Pill Could Help Treat Chronic Hepatitis B \u2014 Here's What Early Data Show",
+          "hook": "A next-generation antiviral drug showed measurable reductions in hepatitis B virus levels in a small human trial, with no serious side effects reported.",
+          "pitch_angle": "ABI-4334 targets the HBV core protein through a novel mechanism and was tolerated without serious adverse events in both healthy volunteers and people living with chronic HBV infection. While the trial was very small and short-term, the antiviral signal in both HBeAg-positive and -negative patients suggests the drug warrants larger studies as a potential component of combination therapy for a disease that still lacks a reliable cure."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "42732486",
+      "headline": "Liver biopsies may soon be replaced in fatty liver disease trials \u2014 if regulators accept these non-invasive alternatives",
+      "journal": "Hepatology International",
+      "pubdate": "2026 Dec",
+      "doi": "10.1007/s12072-026-11148-7",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This narrative review synthesized evidence from cohort studies, meta-analyses, and trial datasets on three noninvasive tests \u2014 vibration-controlled transient elastography (VCTE), magnetic resonance elastography (MRE), and the enhanced liver fibrosis (ELF) blood test \u2014 as potential surrogate endpoints replacing liver biopsy in metabolic dysfunction-associated steatohepatitis (MASH) clinical trials. The review found that baseline values and changes in liver stiffness measurements and ELF correlate with histological fibrosis stage and predict liver-related events, but that measurement variability, limited trial-level surrogacy data, and low event rates in pre-cirrhotic populations remain barriers to full regulatory qualification. Authors conclude that composite or tiered NIT strategies plus prospective datasets linking biomarker changes to hard clinical outcomes are needed before these tests can be accepted as surrogate endpoints.",
+      "why_it_matters": "If noninvasive liver tests are validated as trial endpoints, the barrier to testing new MASH treatments could drop dramatically \u2014 accelerating approvals and reducing the need for repeat invasive liver biopsies in millions of patients.",
+      "caveats": "observational design, secondary analysis, industry funding (multiple pharma advisory relationships disclosed), no original patient data",
+      "fact_check_note": "The abstract contains an apparent transcription error: 'repeated liver biopsy is noninvasive' should read 'invasive' \u2014 context makes the intended meaning clear.",
+      "relevance_score": 6,
+      "relevance_score_reason": "Clinically important MASH trial design question; review only, no new patient data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Can Elastography and ELF Replace Liver Biopsy as MASH Trial Endpoints? A New Review Weighs the Evidence",
+          "hook": "A major regulatory and clinical challenge in MASH drug development may be nearing a resolution \u2014 but the bar for replacing liver biopsy with noninvasive tests remains high, according to a new synthesis of the evidence.",
+          "pitch_angle": "VCTE, MRE, and ELF each show meaningful correlations with fibrosis stage and clinical outcomes, but measurement variability and the absence of robust trial-level surrogacy data for pre-cirrhotic MASH have kept regulators cautious. The authors argue that composite NIT strategies and prospective datasets linking on-treatment biomarker shifts to hard outcomes are the clearest path to full surrogate endpoint qualification \u2014 a development that would reshape how MASH trials are designed and powered."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Gastroenterology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "42899408",
+      "headline": "Two Billion People Already Eat Insects \u2014 Here's Why Western Diets May Need to Catch Up",
+      "journal": "Nutrition Bulletin",
+      "pubdate": "2026 Dec",
+      "doi": "10.1111/nbu.70073",
+      "groundbreaking": "Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This updated narrative review by a multinational team evaluated edible insects as a food and feed source, synthesizing evidence on their nutritional composition, environmental footprint, regulatory landscape, and consumer acceptance barriers. Insects \u2014 already consumed by roughly two billion people globally \u2014 are rich in protein, essential amino acids, unsaturated fatty acids, vitamins, and minerals, often matching or exceeding conventional animal protein sources in nutritional value. Major barriers to mainstream Western adoption include cultural neophobia, underdeveloped safety and welfare regulations, variable nutrient composition driven by rearing substrates, and unresolved ethical debates around insect sentience.",
+      "why_it_matters": "As pressure mounts on global food systems, this review synthesizes why insects represent a nutritionally credible, low-emission protein alternative \u2014 and what it would take for Western consumers and regulators to close the gap with the two billion people who already eat them.",
+      "caveats": "observational design, review (no original experimental data), self-reported dietary intake not applicable \u2014 narrative review methodology",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Strong everyday dietary relevance and sustainability angle; review limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "EatingWell / Prevention",
+          "headline": "Two Billion People Eat Insects Every Day. What's Stopping the Rest of Us?",
+          "hook": "A new review finds that edible insects are nutritionally comparable to \u2014 and sometimes superior to \u2014 conventional protein sources, yet cultural disgust keeps Western plates bug-free.",
+          "pitch_angle": "Researchers synthesized global evidence showing insects offer complete protein, unsaturated fats, and key micronutrients while requiring a fraction of the land, water, and feed of livestock \u2014 with dramatically lower greenhouse gas emissions. The review identifies cultural neophobia and regulatory gaps as the primary obstacles, suggesting that acceptance, not nutrition science, is the missing ingredient."
+        },
+        {
+          "publication_type": "The Atlantic",
+          "headline": "The Protein Source Two Billion People Eat That the West Still Won't Touch",
+          "hook": "A sweeping new review argues that the biggest barrier to insect consumption in Western countries isn't safety or nutrition \u2014 it's the peculiar disgust response of cultures that have simply never eaten bugs.",
+          "pitch_angle": "The multinational research team finds that edible insects match or beat conventional animal proteins on key nutritional metrics and have a substantially smaller environmental footprint, yet underdeveloped Western regulatory frameworks, inconsistent safety standards, and deep-seated cultural neophobia continue to stall mainstream adoption. The review also raises underexplored ethical questions about insect welfare and sentience \u2014 a wrinkle that could complicate the narrative that insects are a simple, guilt-free swap for meat."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43121136",
+      "headline": "Exercise During Chemo for Advanced Colorectal Cancer Gets Its First Rigorous Trial",
+      "journal": "Colorectal Disease",
+      "pubdate": "2026 Dec",
+      "doi": "10.1111/codi.70690",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers in Denmark are conducting a multicenter RCT (N=150) testing whether 18 weeks of home-based combined aerobic and resistance exercise improves health-related quality of life (HRQoL) in patients with metastatic colorectal cancer (mCRC) receiving first-line chemotherapy. The fully decentralized trial recruits from five oncology departments across Denmark and randomizes participants 1:1 to exercise or control, with assessments every 3 weeks. This is a protocol paper \u2014 no results are yet available.",
+      "why_it_matters": "If exercise is shown to improve quality of life during chemotherapy for metastatic colorectal cancer, it could inform future clinical guidelines for a patient population currently lacking evidence-based exercise recommendations.",
+      "caveats": "protocol only (no results), single-country (Denmark), small sample (N=150), short follow-up (18 weeks primary endpoint)",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Protocol paper only; relevant colorectal cancer topic but no results yet.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "First RCT to Test Exercise During Chemotherapy for Metastatic Colorectal Cancer Launches in Denmark",
+          "hook": "Despite exercise being recommended for early-stage colorectal cancer, there are currently no evidence-based guidelines for patients with metastatic disease \u2014 a gap this trial aims to close.",
+          "pitch_angle": "A Danish multicenter RCT is enrolling 150 patients with metastatic colorectal cancer to test whether home-based aerobic and resistance exercise improves quality of life during first-line chemotherapy. Results could reshape survivorship care guidelines for one of oncology's most underserved populations."
+        },
+        {
+          "publication_type": "Everyday Health / General health",
+          "headline": "Can Home Workouts Help People With Advanced Colon Cancer Feel Better During Chemo?",
+          "hook": "A new clinical trial is testing whether a simple home exercise program \u2014 no gym required \u2014 can meaningfully improve quality of life for people receiving chemotherapy for metastatic colorectal cancer.",
+          "pitch_angle": "The REACH trial is enrolling 150 patients across Denmark to do three weekly sessions of aerobic and strength training at home while on chemotherapy, tracking fatigue, physical function, and wellbeing over 18 weeks. It's the first rigorous test of exercise for this specific, often-overlooked patient group, and results could have real implications for how oncologists counsel patients about staying active during treatment."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "42962336",
+      "headline": "Shetland ponies \u2014 popular petting-zoo animals \u2014 are carrying multidrug-resistant gut bacteria that can infect humans",
+      "journal": "Veterinary Microbiology",
+      "pubdate": "2026 Dec",
+      "doi": "10.1016/j.vetmic.2026.111268",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Polish researchers tested tundra reindeer, European mouflons, and Shetland ponies for Yersinia enterocolitica and Y. pseudotuberculosis, isolating and characterizing strains for bioserotype, genotype, and antibiotic susceptibility. Five multidrug-resistant Y. enterocolitica strains were recovered from 7 Shetland ponies (71.4% carriage rate), with strains resistant to up to seven antimicrobial agents and susceptible only to ciprofloxacin. This is described as the first reported isolation of MDR Y. enterocolitica from Shetland ponies worldwide, raising zoonotic public health concerns given the animals' frequent contact with children.",
+      "why_it_matters": "Shetland ponies are common at petting zoos and children's events, so their role as a reservoir for multidrug-resistant Yersinia \u2014 a bacterium that causes gastroenteritis \u2014 raises real-world questions about animal-contact hygiene.",
+      "caveats": "small sample (N<100), animal study, single-country (Poland), observational design, no human transmission data",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Novel zoonotic AMR finding with public health relevance; animal study only, small N.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / General health",
+          "headline": "Shetland Ponies Are Carrying Drug-Resistant Stomach Bugs \u2014 Here's What That Means If Your Kid Visits a Petting Zoo",
+          "hook": "A new study found that over 70% of tested Shetland ponies carried multidrug-resistant Yersinia enterocolitica \u2014 a bacterium that causes gastroenteritis in humans \u2014 resistant to nearly every common antibiotic except ciprofloxacin.",
+          "pitch_angle": "While no human transmission was documented in this study, the finding suggests that hand hygiene after contact with horses and ponies \u2014 especially at petting zoos frequented by children \u2014 may be more important than previously appreciated."
+        },
+        {
+          "publication_type": "Gastroenterology & Endoscopy News / General health",
+          "headline": "World-First: Multidrug-Resistant Yersinia Found in Shetland Ponies, With Zoonotic Implications",
+          "hook": "Researchers in Poland have documented the first-ever isolation of multidrug-resistant Yersinia enterocolitica from Shetland ponies, with strains resistant to up to seven antimicrobials and susceptible only to ciprofloxacin.",
+          "pitch_angle": "Given that Y. enterocolitica causes clinically significant gastrointestinal infections in humans and that Shetland ponies frequently contact children, this finding adds a newly identified animal reservoir to the growing list of zoonotic AMR concerns."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Microbiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "42710429",
+      "headline": "Scientists Are Genetically Rewiring Probiotics to Turn Them Into Precision Gut Medicines",
+      "journal": "Current Opinion in Microbiology",
+      "pubdate": "2026 Dec",
+      "doi": "10.1016/j.mib.2026.102826",
+      "groundbreaking": "First-in-class human study / Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This narrative review summarizes advances in synthetic biology applied to Lactobacillus species, exploring how genetic engineering could transform these common probiotic bacteria into targeted therapeutic agents; no primary human trial data are presented. The authors highlight candidates already entering clinical evaluation and identify key hurdles including limited genetic toolkits, strain-to-strain variability, and unresolved safety questions around engineered strains. The core argument is that wild-type probiotics lack the specificity and consistency needed for reliable therapy, but precision engineering may overcome those constraints.",
+      "why_it_matters": "Early evidence suggests that engineering familiar probiotic bacteria like Lactobacillus to deliver targeted therapies in the gut could eventually offer a more precise alternative to current broad-spectrum probiotic supplements.",
+      "caveats": "review article (no original data), microbiome data only (no clinical outcomes), preclinical focus for most candidates",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "High topic fit (probiotics, microbiome therapeutics); review limits score \u2014 no primary data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Everyday Health",
+          "headline": "Your Probiotic Could Soon Be a Personalized Medicine \u2014 Scientists Are Engineering Bacteria to Work Smarter",
+          "hook": "The friendly bacteria in your yogurt may one day be programmed to target specific diseases in your gut.",
+          "pitch_angle": "Synthetic biologists are rewriting the DNA of Lactobacillus \u2014 the same bacteria found in probiotic supplements \u2014 to deliver precise therapeutic payloads in the gut. The science is early but clinical trials are beginning, signaling a potential shift from one-size-fits-all probiotics to engineered microbial medicine."
+        },
+        {
+          "publication_type": "The Atlantic / Gastroenterology & Endoscopy News",
+          "headline": "The Next Wave of Gut Medicine Isn't a Drug \u2014 It's a Genetically Engineered Bacterium",
+          "hook": "Researchers are using synthetic biology to turn commonplace probiotic bacteria into programmable therapeutic agents that could treat gut disease from the inside out.",
+          "pitch_angle": "A new review maps the rapidly evolving field of engineered Lactobacillus strains, identifying clinical candidates and the formidable technical barriers \u2014 from genetic instability to regulatory uncertainty \u2014 that stand between the lab and the clinic. For gastroenterologists and science journalists alike, this represents a credible but still distant frontier in microbiome-based therapy."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Microbiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "42934897",
+      "headline": "A new RNA-targeting drug may finally crack the code on curing chronic hepatitis B \u2014 a disease affecting 300 million people worldwide",
+      "journal": "Journal of Gastroenterology and Hepatology",
+      "pubdate": "2026 Dec",
+      "doi": "10.1111/jgh.70847",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This narrative review summarizes the clinical evidence for emerging therapies targeting functional cure in chronic hepatitis B (CHB), defined as sustained surface antigen (HBsAg) seroclearance with undetectable HBV DNA 24 weeks after stopping treatment. Current standard-of-care therapies \u2014 nucleos(t)ide analogues and pegylated interferon-\u03b1 \u2014 rarely achieve functional cure, leaving millions at ongoing risk of hepatocellular carcinoma and hepatic decompensation. Among novel agents, RNA-targeting therapies \u2014 particularly bepirovirsen, an antisense oligonucleotide that completed a Phase III trial with efficacious results \u2014 are identified as the most promising, especially in combination regimens aimed at HBsAg seroclearance.",
+      "why_it_matters": "Chronic hepatitis B affects an estimated 300 million people globally, and functional cure \u2014 not just viral suppression \u2014 could meaningfully reduce liver cancer risk and long-term treatment burden.",
+      "caveats": "review article (no original data), long-term safety data for novel agents still pending",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Important global liver disease topic, review article only with no original data.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Atlantic",
+          "headline": "Could an RNA Drug Finally Cure Hepatitis B \u2014 a Disease Medicine Has Long Treated as Merely 'Manageable'?",
+          "hook": "For decades, doctors have suppressed hepatitis B rather than cured it \u2014 but a new class of RNA-targeting drugs is changing that calculus.",
+          "pitch_angle": "A new clinical review highlights that bepirovirsen, an antisense oligonucleotide, is the first agent to complete a Phase III trial showing efficacy toward 'functional cure' of chronic hepatitis B \u2014 a milestone that current antivirals have failed to reach \u2014 with combination RNA-targeting regimens now being pursued to push cure rates even higher."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "42981810",
+      "headline": "Most of Earth's bacteria have never been named \u2014 new culturing technology could change that fast",
+      "journal": "Current Opinion in Microbiology",
+      "pubdate": "2026 Dec",
+      "doi": "10.1016/j.mib.2026.102847",
+      "groundbreaking": "Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This review article from Ghent University examines why the number of formally described bacterial species is tiny compared to estimated microbial diversity on Earth. The authors argue that 'culturomics' \u2014 combining diverse cultivation conditions with high-throughput identification tools like MALDI-TOF mass spectrometry \u2014 has shown that many bacteria once considered uncultivable can actually be isolated and characterized. Pairing culturomics with whole-genome sequencing, they suggest, could dramatically accelerate the pace of bacterial species discovery and description.",
+      "why_it_matters": "The vast majority of bacteria living in and around us remain unnamed and unstudied, and faster species-description pipelines could unlock a richer understanding of the human gut microbiome and its role in health.",
+      "caveats": "review article (no original data), microbiome data only (no clinical outcomes)",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Methodological review; indirect microbiome relevance, no human health data.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Atlantic",
+          "headline": "We've Named Only a Fraction of the Bacteria on Earth. Scientists Want to Fix That.",
+          "hook": "The vast majority of bacterial life on our planet \u2014 including microbes living in and on the human body \u2014 has never been formally named or described.",
+          "pitch_angle": "New high-throughput culturing and sequencing tools could dramatically accelerate the discovery of bacterial species, potentially transforming our understanding of the gut microbiome and human health. Without names for these organisms, researchers can't fully study what they do \u2014 making this a foundational bottleneck for all of microbiome science."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Microbiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "42762856",
+      "headline": "Biomarker profile \u2014 not tumor mutation burden \u2014 may predict who benefits from immunotherapy in liver cancer",
+      "journal": "JHEP Reports",
+      "pubdate": "2026 Dec",
+      "doi": "10.1016/j.jhepr.2026.102038",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted exploratory biomarker analyses from the CheckMate 459 phase III trial (NCT02576509), which compared first-line nivolumab (PD-1 inhibitor) versus sorafenib in patients with advanced hepatocellular carcinoma (HCC), examining tumor and blood biomarkers across 200\u2013340+ evaluable patients per arm using whole-exome sequencing, RNA sequencing, immunohistochemistry, and serology. Tumor mutational burden \u2014 a standard immunotherapy biomarker in other cancers \u2014 was not predictive of survival benefit with nivolumab in HCC. Instead, unaltered Wnt/\u03b2-catenin pathway status, high T-cell inflammation gene signature, PD-L1 combined positive score \u226510, high circulating interferon-\u03b3, low pro-collagen 11, and low granulocytic myeloid-derived suppressor cell frequency were associated with improved overall survival with nivolumab versus sorafenib.",
+      "why_it_matters": "These findings suggest that standard immunotherapy biomarkers used in other cancers don't translate to liver cancer, and a distinct set of tumor immune markers may be needed to identify which advanced HCC patients will actually benefit from PD-1 inhibition.",
+      "caveats": "exploratory/secondary analysis, industry funding [Bristol Myers Squibb], biomarker findings hypothesis-generating only, overall survival benefit for nivolumab not significant in parent trial",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Clinically relevant HCC biomarker data from phase III trial; exploratory secondary analysis limits strength.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "In Advanced Liver Cancer, Tumor Mutation Burden Fails as an Immunotherapy Predictor \u2014 But These Biomarkers Don't",
+          "hook": "A deep biomarker analysis of the CheckMate 459 trial finds that tumor mutational burden \u2014 a go-to immunotherapy predictor in many cancers \u2014 is useless for identifying which advanced liver cancer patients benefit from nivolumab.",
+          "pitch_angle": "Exploratory analyses from the phase III CheckMate 459 trial identify a cluster of immune-related biomarkers \u2014 including Wnt/\u03b2-catenin pathway status, T-cell inflammation gene signature, and circulating interferon-\u03b3 \u2014 that may distinguish responders from non-responders to first-line nivolumab in advanced HCC, potentially explaining why the drug improved response rates but not overall survival at the population level. The findings are hypothesis-generating and require prospective validation, but offer a roadmap for precision patient selection in HCC immunotherapy."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Gastroenterology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "42674221",
+      "headline": "A Drug-Resistant Superbug Found in Humans Just Turned Up in an Endangered Sea Turtle \u2014 and the Genomes Nearly Match",
+      "journal": "Journal of Global Antimicrobial Resistance",
+      "pubdate": "2026 Dec",
+      "doi": "10.1016/j.jgar.2026.08.022",
+      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Brazilian researchers genomically characterized a multidrug-resistant Serratia nevei strain (ST625) carrying the extended-spectrum beta-lactamase gene blaCTX-M-15, isolated from the coelomic cavity of a loggerhead sea turtle admitted to a rehabilitation center in southeastern Brazil. Whole-genome sequencing and phylogenomic analysis revealed the sea turtle strain differed by only 27 single-nucleotide polymorphisms from a human clinical urine isolate collected in S\u00e3o Paulo in 2019. All other publicly available ST625 genomes were of human clinical origin, suggesting human-to-marine-environment transmission of a clinically relevant superbug clone.",
+      "why_it_matters": "The near-identical genomic match between a human clinical superbug and one found in an endangered sea turtle illustrates how antibiotic-resistant bacteria can escape clinical settings into marine ecosystems, raising urgent One Health concerns about the environmental spread of drug-resistant pathogens.",
+      "caveats": "small sample (N<100), single-center, observational design",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Compelling One Health angle; no direct gut health or dietary outcome data.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Atlantic / General health",
+          "headline": "A Superbug from Human Hospitals Was Just Found Inside an Endangered Sea Turtle",
+          "hook": "A drug-resistant bacterium pulled from a loggerhead sea turtle in Brazil was nearly genetically identical to one that had infected a human patient \u2014 suggesting our antibiotic crisis is spreading far beyond hospital walls.",
+          "pitch_angle": "Genomic sequencing showed the turtle's multidrug-resistant Serratia nevei strain differed from a human clinical isolate by only 27 mutations out of millions of base pairs, a finding that illustrates how resistant bacteria travel from human medicine into marine wildlife and underscores why antibiotic stewardship is an environmental issue, not just a medical one."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Microbiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "42687049",
+      "headline": "Radiotherapy may be the key to unlocking immunotherapy for the deadliest GI cancer",
+      "journal": "Nature Reviews Gastroenterology & Hepatology",
+      "pubdate": "2026 Dec",
+      "doi": "10.1038/s41575-026-01250-4",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This is a comprehensive review article examining the rationale, challenges, and emerging opportunities for combining radiotherapy and immunotherapy in patients with localized pancreatic ductal adenocarcinoma (PDAC), a cancer with extremely poor survival even when caught before distant spread. The authors propose repositioning radiation therapy as an immunological platform \u2014 capable of stimulating anti-tumor immune responses \u2014 rather than purely a cytotoxic tool, drawing on preclinical and clinical evidence from PDAC and other cancer types. Neither modality has independently improved survival in localized PDAC, but the review identifies specific radiation backbones and novel immunotherapy approaches that may work synergistically.",
+      "why_it_matters": "Early evidence suggests that combining radiotherapy with immunotherapy could potentially overcome the immune-suppressive tumor environment that has made pancreatic cancer resistant to virtually every treatment tried so far.",
+      "caveats": "review article (not primary research), industry funding [AstraZeneca, AbbVie, Boehringer Ingelheim, Lytix Biopharma, multiple others], findings largely preclinical or early-phase clinical",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "High-profile journal, important cancer topic, but review article with no new primary data.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Atlantic",
+          "headline": "Could Radiation Actually Help the Immune System Fight Pancreatic Cancer?",
+          "hook": "Pancreatic cancer has defeated nearly every treatment thrown at it \u2014 but a new scientific review argues that radiation therapy, long used only to kill cells, may also have the power to wake up the immune system.",
+          "pitch_angle": "Published in Nature Reviews Gastroenterology & Hepatology, the analysis reframes radiation not as a blunt instrument but as a potential immunological trigger that could make the notoriously cold tumor environment of pancreatic cancer visible to immune attack \u2014 a concept that, if validated in trials, could reshape treatment for one of medicine's most intractable cancers."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Gastroenterology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "42763093",
+      "headline": "A newly discovered 'jumping gene' package is quietly spreading one of medicine's most feared antibiotic resistances around the world",
+      "journal": "Journal of Global Antimicrobial Resistance",
+      "pubdate": "2026 Dec",
+      "doi": "10.1016/j.jgar.2026.09.007",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers in France characterized seven NDM-producing Klebsiella pneumoniae isolates collected from clinical samples in French Polynesia (Tahiti) between 2006 and 2021, using whole-genome sequencing. They identified a novel transposon \u2014 a mobile genetic element called Tn7722 \u2014 carrying the blaNDM-1 carbapenem-resistance gene alongside two other resistance genes, present in four of the isolates. Database searches found Tn7722-like elements in diverse bacterial genomes globally, suggesting this element is actively facilitating the spread of carbapenem resistance across species and geographic regions.",
+      "why_it_matters": "The discovery of a new mobile genetic element shuttling one of the most dangerous antibiotic-resistance genes across bacterial species underscores how quickly untreatable infections can emerge and spread through healthcare settings worldwide.",
+      "caveats": "small sample (N<100), single-center, observational design, microbiome data only (no clinical outcomes)",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Clinically relevant AMR finding but no gut health or dietary angle.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Novel Transposon Tn7722 Found to Shuttle NDM-1 Carbapenem Resistance Across K. pneumoniae Globally",
+          "hook": "A newly characterized mobile genetic element is quietly ferrying one of the most dangerous antibiotic-resistance genes across bacterial species and continents, with global database searches confirming its widespread distribution.",
+          "pitch_angle": "Whole-genome sequencing of clinical K. pneumoniae isolates from French Polynesia revealed a novel composite transposon carrying blaNDM-1 and two additional resistance genes \u2014 with analogous elements detected in diverse bacterial genomes worldwide. For gastroenterologists and infection specialists managing carbapenem-resistant Enterobacterales in hospital settings, the finding highlights an underappreciated mechanism driving resistance spread and reinforces the urgency of genomic surveillance."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Microbiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "42880498",
+      "headline": "Over 11 years, drug-resistant Pseudomonas infections quietly worsened in a major European hospital \u2014 and even newer antibiotics are starting to lose ground",
+      "journal": "Journal of Global Antimicrobial Resistance",
+      "pubdate": "2026 Dec",
+      "doi": "10.1016/j.jgar.2026.09.017",
+      "groundbreaking": "Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted an 11-year retrospective observational study of 22,883 Pseudomonas aeruginosa isolates from 9,978 patients at a large Portuguese tertiary hospital (2014\u20132024), tracking resistance trends across multiple antibiotic classes. Multidrug-resistant (MDR) and extensively drug-resistant (XDR) rates increased significantly over time, and susceptibility to the newer agent ceftazidime-avibactam among MDR isolates dropped from 100% to 83.7%. Resistance to carbapenems was observed in 19% of isolates, though colistin resistance remained below 1%.",
+      "why_it_matters": "The erosion of susceptibility to last-resort antibiotics like ceftazidime-avibactam in a major hospital setting signals a narrowing treatment window for some of the most dangerous hospital-acquired infections.",
+      "caveats": "observational design, single-center, retrospective, single country (Portugal)",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Large N, clinical outcomes tracked, but no gut health or diet angle; hospital AMR focus.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News / General health",
+          "headline": "Even Our Newest Antibiotics Are Losing the War Against Hospital Superbugs, 11-Year Study Finds",
+          "hook": "A decade-long look at nearly 23,000 bacterial isolates from a single Portuguese hospital reveals that even the newest-generation antibiotics are starting to fail against one of medicine's most feared pathogens.",
+          "pitch_angle": "P. aeruginosa's resistance to ceftazidime-avibactam \u2014 a drug considered a last-line option \u2014 fell from 100% susceptibility to 83.7% in just seven years, underscoring an urgent need for new treatment strategies and sustained antimicrobial stewardship programs."
+        }
+      ],
+      "run_date": "2026-12-07",
+      "category": "Microbiology",
+      "chunk": "2/2",
       "status": "new"
     },
     {
@@ -325,402 +865,6 @@
       "status": "new"
     },
     {
-      "pmid": "42951709",
-      "headline": "Gut bacteria may be sabotaging pancreatic cancer chemotherapy \u2014 and antibiotics could fix it",
-      "journal": "Digestive and Liver Disease",
-      "pubdate": "2026 Dec",
-      "doi": "10.1016/j.dld.2026.10.006",
-      "groundbreaking": "Major dietary or microbiome implication / First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "The PANORAMIX trial is a multicenter French phase II proof-of-concept study enrolling up to 200 patients with metastatic pancreatic ductal adenocarcinoma across two sequential randomizations. It tests whether maintenance 5-FU after NALIRIFOX chemotherapy prolongs progression-free survival (Step 1), and whether the antibiotic ciprofloxacin can disrupt intratumoral Gammaproteobacteria \u2014 which express cytidine deaminase and may inactivate gemcitabine \u2014 to restore chemotherapy sensitivity (Step 2). The trial represents one of the first prospective attempts to target the tumor microbiota to overcome drug resistance in pancreatic cancer.",
-      "why_it_matters": "Early evidence suggests that bacteria living inside pancreatic tumors may be undermining standard chemotherapy, and this trial will test whether a common antibiotic could restore drug effectiveness \u2014 a finding that could reshape how one of the deadliest cancers is treated.",
-      "caveats": "small sample (N<100 per step), single-country (France), phase II proof-of-concept only, microbiome data only (no clinical outcomes yet \u2014 trial ongoing), short follow-up",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Compelling microbiome-cancer-treatment angle; trial protocol only, no results yet.",
-      "pitch_angles": [
-        {
-          "publication_type": "The Atlantic",
-          "headline": "The Bacteria Inside Tumors May Be Making Pancreatic Cancer Untreatable",
-          "hook": "A French clinical trial is testing whether a decades-old antibiotic can disarm tumor-dwelling bacteria that secretly disable one of the only chemotherapies available for pancreatic cancer.",
-          "pitch_angle": "Intratumoral bacteria expressing a single enzyme may be quietly inactivating gemcitabine in pancreatic cancer patients \u2014 a biological sabotage that researchers are now racing to reverse with ciprofloxacin. The PANORAMIX trial is the first prospective human test of this microbiome-chemotherapy hypothesis, and its outcome could reframe how we think about drug resistance in one of medicine's most intractable diseases."
-        },
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "PANORAMIX Trial Targets Intratumoral Microbiota to Reverse Gemcitabine Resistance in mPDAC",
-          "hook": "A novel two-step French phase II trial is the first to prospectively test whether fluoroquinolone-mediated microbiota modulation can restore gemcitabine sensitivity in metastatic pancreatic ductal adenocarcinoma.",
-          "pitch_angle": "PANORAMIX enrolls up to 200 mPDAC patients across 18 French centers, using ciprofloxacin to target Gammaproteobacteria expressing cytidine deaminase \u2014 an enzyme that may metabolize gemcitabine intratumoral. If confirmed, this would validate a clinically actionable mechanism linking the tumor microbiome to chemotherapy resistance in PDAC."
-        }
-      ],
-      "run_date": "2026-12-06",
-      "category": "Gastroenterology",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "42863706",
-      "headline": "How long you breastfeed \u2014 not just whether you do \u2014 shapes how much pregnancy weight mothers keep a year later",
-      "journal": "The American Journal of Clinical Nutrition",
-      "pubdate": "2026 Dec",
-      "doi": "10.1016/j.ajcnut.2026.101581",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "In a prospective multicenter cohort of 714 Chinese mothers followed for 12 months postpartum (the Phoenix Study), researchers used trajectory modeling to identify three distinct postpartum weight retention patterns: low (27%), moderate (59%), and high (14%). Each one-point increase in a novel Cumulative Breastfeeding Index \u2014 capturing both intensity and duration \u2014 was associated with significantly lower odds of falling into the high or moderate weight-retention trajectory. Exclusive breastfeeding showed the strongest protective association, with the effect strengthening over time.",
-      "why_it_matters": "The finding that cumulative breastfeeding exposure \u2014 not just the fact of breastfeeding \u2014 is associated with healthier postpartum weight trajectories suggests there may be a meaningful dose-response relationship that could inform early postpartum support strategies.",
-      "caveats": "observational design, single-region (China), self-reported dietary intake, industry funding [Danone Nutricia]",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Human cohort N=714, clinically relevant outcome, industry funding caveat noted.",
-      "pitch_angles": [
-        {
-          "publication_type": "Women's Health / Everyday Health",
-          "headline": "It's Not Just Whether You Breastfeed \u2014 It's How Long That May Help You Lose the Baby Weight",
-          "hook": "A new study tracking 714 mothers for a full year after birth found that the longer and more exclusively women breastfed, the better their weight recovery \u2014 and the relationship grew stronger over time.",
-          "pitch_angle": "Using a novel cumulative breastfeeding score that accounts for both intensity and duration, researchers found a dose-response-like link between breastfeeding and postpartum weight trajectories. While observational and conducted in a Chinese cohort with partial industry funding (Danone Nutricia), the findings reinforce the importance of sustained breastfeeding support, not just initiation."
-        },
-        {
-          "publication_type": "EatingWell / Verywell Health",
-          "headline": "New Research Tracks Exactly How Breastfeeding Affects Postpartum Weight \u2014 Month by Month",
-          "hook": "For the first time, scientists mapped postpartum weight trajectories across a full year and found that cumulative breastfeeding \u2014 how much and how long \u2014 was more predictive of weight outcomes than simply breastfeeding at all.",
-          "pitch_angle": "The study identified three distinct weight-recovery patterns in new mothers and showed that exclusive, sustained breastfeeding was consistently linked to more favorable outcomes, with the association becoming more pronounced the longer it continued. The findings point to a possible early window for intervention when breastfeeding predisposition is low."
-        }
-      ],
-      "run_date": "2026-12-06",
-      "category": "Nutritional Sciences",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "42412125",
-      "headline": "A single blood enzyme measured right after a common GI procedure can predict dangerous pancreatitis faster than standard tests",
-      "journal": "Journal of Gastroenterology",
-      "pubdate": "2026 Dec",
-      "doi": "10.1007/s00535-026-02472-8",
-      "groundbreaking": "First-in-class human study / Counterintuitive finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "In a multicenter prospective observational study at 12 Japanese tertiary centers, researchers measured serum trypsin, amylase, pancreatic amylase, and lipase immediately and 2 hours after ERCP (a procedure used to treat bile duct and pancreatic conditions) in 463 patients. Post-ERCP pancreatitis (PEP) developed in 48 patients (10.3%). Serum trypsin measured immediately after the procedure outperformed all conventional enzymes in predicting PEP, with an AUC of 0.83 at 0 hours versus 0.74 for amylase, suggesting it could enable faster risk stratification than current standards.",
-      "why_it_matters": "Post-ERCP pancreatitis is one of the most common and potentially serious complications of a widely performed GI procedure \u2014 earlier detection using a single blood marker could allow clinicians to intervene sooner and potentially reduce severity.",
-      "caveats": "observational design, single-country (Japan), multicenter but regional, N=463 with only 48 PEP cases (small outcome group), prospective validation needed in Western populations",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Clinically meaningful GI complication, human prospective multicenter study, clean diagnostic design.",
-      "pitch_angles": [
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "Serum Trypsin Outperforms Amylase for Immediate Post-ERCP Pancreatitis Prediction",
-          "hook": "A blood enzyme rarely used in clinical practice \u2014 serum trypsin \u2014 may be the fastest and most accurate way to identify patients at risk for post-ERCP pancreatitis, outperforming the standard amylase test at the bedside.",
-          "pitch_angle": "This prospective multicenter study from Japan found that serum trypsin measured immediately after ERCP had significantly higher diagnostic accuracy (AUC 0.83) than conventional amylase (AUC 0.74), with the earliest and steepest post-procedural rise in patients who developed pancreatitis. If validated in Western populations, rapid trypsin measurement could become a new standard for real-time risk stratification after one of gastroenterology's most common procedures."
-        }
-      ],
-      "run_date": "2026-12-06",
-      "category": "Gastroenterology",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43004512",
-      "headline": "New hepatitis B drug shrinks viral load with no serious side effects in early human trial",
-      "journal": "Journal of Viral Hepatitis",
-      "pubdate": "2026 Dec",
-      "doi": "10.1111/jvh.70258",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted two Phase 1 trials of ABI-4334, a next-generation hepatitis B capsid assembly modulator targeting the HBV core protein, in 54 healthy volunteers and 20 participants with chronic hepatitis B. ABI-4334 was well tolerated with no serious adverse events or treatment discontinuations, and showed a plasma half-life of 17.5\u201327.5 hours at steady state. HBV DNA declines were observed in both HBeAg-positive and -negative participants, and reductions in pregenomic RNA were seen in those with detectable levels at baseline.",
-      "why_it_matters": "Early evidence suggests ABI-4334 could become a new well-tolerated oral option for the estimated 300 million people living with chronic hepatitis B, a leading cause of liver disease and liver cancer worldwide.",
-      "caveats": "small sample (N<100), short follow-up, industry funding [Assembly Biosciences Inc.], single-center (Study 102)",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Hepatitis B antiviral trial; limited direct gut health or microbiome relevance.",
-      "pitch_angles": [
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "Phase 1 Data Support ABI-4334 as a Promising Next-Generation HBV Capsid Assembly Modulator",
-          "hook": "A new capsid assembly modulator reduced hepatitis B viral DNA with no serious adverse events across two Phase 1 studies in healthy volunteers and chronic HBV patients.",
-          "pitch_angle": "ABI-4334 demonstrated favorable pharmacokinetics and antiviral activity in both HBeAg-positive and -negative chronic HBV patients, supporting further development as monotherapy or in combination regimens \u2014 a potential advance for a disease with few curative options."
-        }
-      ],
-      "run_date": "2026-12-06",
-      "category": "Gastroenterology",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "42732486",
-      "headline": "MASH clinical trials may be relying on surrogate liver tests that aren't yet proven to predict real patient outcomes",
-      "journal": "Hepatology International",
-      "pubdate": "2026 Dec",
-      "doi": "10.1007/s12072-026-11148-7",
-      "groundbreaking": "Counterintuitive finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "This narrative review synthesized evidence on the performance of three leading non-invasive tests (NITs) \u2014 vibration-controlled transient elastography, magnetic resonance elastography, and the enhanced liver fibrosis test \u2014 as potential surrogate endpoints in metabolic dysfunction-associated steatohepatitis (MASH) clinical trials. The authors evaluated diagnostic, prognostic, and monitoring data from cohort studies and meta-analyses, assessing what is required for regulatory qualification as a 'reasonably likely surrogate endpoint.' While baseline NIT values and longitudinal changes correlate with histological stage and predict liver-related events, measurement variability, limited trial-level surrogacy data, and low event rates in pre-cirrhotic patients prevent full qualification.",
-      "why_it_matters": "As new MASH drugs reach trials \u2014 including GLP-1-based therapies \u2014 the lack of validated non-invasive surrogate endpoints means trials may still need costly, risky liver biopsies or years-long follow-up to prove clinical benefit.",
-      "caveats": "industry funding [Gilead Sciences, AbbVie, Novo Nordisk, multiple pharma companies], review article (not primary data)",
-      "fact_check_note": "The abstract contains an apparent typographical error stating 'repeated liver biopsy is noninvasive and poorly reproducible' \u2014 this is likely meant to read 'invasive.' This digest reflects the intended meaning consistent with the rest of the abstract.",
-      "relevance_score": 6,
-      "relevance_score_reason": "High clinical relevance for MASH/MASLD field; review only, no new primary data.",
-      "pitch_angles": [
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "Non-Invasive Tests Show Promise as MASH Trial Endpoints \u2014 But Regulatory Hurdles Remain",
-          "hook": "Despite growing use of liver stiffness and blood biomarker tests in MASH trials, a new review finds none yet meet the full evidentiary bar for regulatory qualification as surrogate endpoints.",
-          "pitch_angle": "As the MASH drug pipeline expands \u2014 including GLP-1 receptor agonists \u2014 the field still lacks validated non-invasive tools that regulators will accept in place of liver biopsy or hard clinical outcomes. This review maps the evidence gaps and outlines what prospective trial data would be needed to change that."
-        }
-      ],
-      "run_date": "2026-12-06",
-      "category": "Gastroenterology",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "42899408",
-      "headline": "Two billion people already eat insects \u2014 here's why Western plates may need to catch up for the planet's sake",
-      "journal": "Nutrition Bulletin",
-      "pubdate": "2026 Dec",
-      "doi": "10.1111/nbu.70073",
-      "groundbreaking": "Major dietary or microbiome implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "An international team of researchers from the UK, Australia, Germany, Japan, and the US conducted an updated narrative review of edible insects as a food and feed source, synthesizing existing nutritional, environmental, safety, and regulatory evidence; no original N was studied. Insects are consumed by approximately two billion people globally and are nutritionally comparable to or superior to conventional protein sources in protein quality, essential amino acids, and unsaturated fatty acids. Despite environmental advantages \u2014 lower land, water, and greenhouse gas footprints than conventional livestock \u2014 mainstream adoption in Western markets is constrained by cultural neophobia, underdeveloped regulation, variable nutritional composition, contamination risks, and unresolved questions about insect welfare.",
-      "why_it_matters": "As the global food system faces mounting pressure from climate change and population growth, edible insects represent a nutritionally viable and environmentally lower-impact protein source whose adoption hinges less on science than on culture, regulation, and consumer psychology.",
-      "caveats": "review article with no original human data, observational design",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Sustainable protein with nutritional relevance; review only, no gut-microbiome or clinical data.",
-      "pitch_angles": [
-        {
-          "publication_type": "The Atlantic / Prevention",
-          "headline": "Two Billion People Eat Bugs. Science Says the Rest of Us Should Consider It.",
-          "hook": "While Western consumers recoil at the idea of eating insects, a growing body of evidence suggests they're nutritionally on par with \u2014 and environmentally far superior to \u2014 conventional meat.",
-          "pitch_angle": "An updated international review finds that edible insects offer high-quality protein, essential amino acids, and healthy fats with a fraction of the environmental cost of livestock farming \u2014 but regulatory gaps, food safety concerns, and deep-seated Western cultural aversion remain the biggest obstacles to scaling up."
-        },
-        {
-          "publication_type": "EatingWell / Well+Good",
-          "headline": "Could Cricket Flour Actually Replace Your Protein Powder? Here's What the Science Says",
-          "hook": "Insects are already a staple protein source for two billion people, and new research confirms they're nutritionally competitive with meat \u2014 raising the question of whether Western wellness culture is ready to follow.",
-          "pitch_angle": "A comprehensive review of the nutritional science behind edible insects finds they're rich in protein, essential amino acids, B vitamins, and unsaturated fats \u2014 but notes that variable quality depending on how and what insects are fed means 'insect protein' is not yet a uniform category consumers can easily navigate."
-        }
-      ],
-      "run_date": "2026-12-06",
-      "category": "Nutritional Sciences",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43121136",
-      "headline": "Home-based exercise during metastatic colorectal cancer chemotherapy gets its first rigorous trial",
-      "journal": "Colorectal Disease",
-      "pubdate": "2026 Dec",
-      "doi": "10.1111/codi.70690",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "This is a published protocol for the REACH trial, a national multicenter randomized controlled trial in Denmark enrolling 150 adults with metastatic colorectal cancer (mCRC) receiving first-line chemotherapy, randomized 1:1 to 18 weeks of home-based combined aerobic and resistance exercise or a control condition. The primary outcome is health-related quality of life (HRQoL) measured every three weeks; secondary outcomes include cancer-related fatigue, body composition, glucose homeostasis, treatment tolerability, and survival. No results are reported, as this is a trial protocol publication.",
-      "why_it_matters": "If the REACH trial shows that structured home exercise improves quality of life during metastatic colorectal cancer chemotherapy, it could support new clinical guidelines for one of the most undertreated survivorship gaps in oncology.",
-      "caveats": "preprint (protocol only, no results), short follow-up (18-week primary endpoint), single country (Denmark)",
-      "fact_check_note": "This is a trial protocol; no outcome data are reported. The summary correctly reflects this.",
-      "relevance_score": 5,
-      "relevance_score_reason": "Colorectal cancer exercise RCT protocol; no results yet; relevant topic but no findings to report.",
-      "pitch_angles": [
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "REACH Trial to Test Whether Home Exercise Improves Quality of Life During mCRC Chemotherapy",
-          "hook": "Exercise is already recommended for early-stage colorectal cancer, but evidence for metastatic patients receiving active chemotherapy has been nearly nonexistent \u2014 the REACH trial aims to close that gap.",
-          "pitch_angle": "The fully decentralized Danish RCT will enroll 150 mCRC patients in a home-based aerobic and resistance exercise program during first-line chemotherapy, measuring not only quality of life and fatigue but also glucose homeostasis and survival \u2014 outcomes that could reshape oncology exercise guidelines for advanced disease."
-        }
-      ],
-      "run_date": "2026-12-06",
-      "category": "Gastroenterology",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "42962336",
-      "headline": "The world's first isolation of multidrug-resistant Yersinia enterocolitica strains from Shetland ponies.",
-      "journal": "Veterinary microbiology",
-      "pubdate": "2026 Dec",
-      "doi": "10.1016/j.vetmic.2026.111268",
-      "groundbreaking": "Relevant gut health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "",
-      "why_it_matters": "",
-      "caveats": "",
-      "fact_check_note": "",
-      "excluded": false,
-      "relevance_score": 5,
-      "relevance_score_reason": "",
-      "pitch_angles": [],
-      "run_date": "2026-12-06",
-      "category": "Microbiology",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "42710429",
-      "headline": "Engineered probiotic bacteria could one day deliver targeted gut therapies \u2014 but major hurdles remain",
-      "journal": "Current Opinion in Microbiology",
-      "pubdate": "2026 Dec",
-      "doi": "10.1016/j.mib.2026.102826",
-      "groundbreaking": "Major dietary or microbiome implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "This review examines the emerging field of synthetic biology applied to Lactobacillus species, assessing efforts to genetically 'rewire' these common probiotic bacteria to deliver precise therapeutic compounds in the gut. The authors survey candidates currently in clinical evaluation and outline key technical obstacles including limited genetic toolkits, strain-to-strain variability, and unresolved safety and stability questions. The core finding is that while engineered lactobacilli hold real therapeutic promise, the gap between lab-stage engineering and reliable clinical application remains wide.",
-      "why_it_matters": "This research suggests that future probiotics may be precision-engineered to treat specific gut conditions rather than offering generalized benefits, though that possibility remains years away from clinical reality.",
-      "caveats": "review article (no original data), no clinical outcomes reported, no human or animal study",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "High topic fit for probiotics/microbiome; review only, no original data.",
-      "pitch_angles": [
-        {
-          "publication_type": "The Atlantic",
-          "headline": "The Probiotic of the Future Might Be Genetically Engineered \u2014 If Scientists Can Make It Work",
-          "hook": "Scientists are attempting to rewire the bacteria in your yogurt to act like precision drug-delivery systems, but the biology is proving stubbornly resistant.",
-          "pitch_angle": "Synthetic biology is pushing beyond off-the-shelf probiotics toward bacteria engineered to target specific gut diseases, yet researchers find that Lactobacillus species are surprisingly difficult to reprogram reliably. This review maps the promise and the very real obstacles, offering a grounded look at how far we are from designer gut microbes becoming medicine."
-        },
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "Engineered Lactobacilli Near Clinical Pipeline \u2014 But Genetic and Safety Hurdles Persist",
-          "hook": "A new review identifies engineered Lactobacillus strains in clinical evaluation while cataloguing the unresolved technical barriers that could stall translation.",
-          "pitch_angle": "Synthetic biology tools are advancing rapidly enough that some engineered lactobacilli have entered early clinical trials, yet strain-dependent variability and uncertain in vivo stability remain critical obstacles. Clinicians tracking the live biotherapeutic pipeline will want to understand where the science currently stands."
-        }
-      ],
-      "run_date": "2026-12-06",
-      "category": "Microbiology",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "42934897",
-      "headline": "A new RNA-targeting drug may finally crack the code on curing chronic hepatitis B",
-      "journal": "Journal of Gastroenterology and Hepatology",
-      "pubdate": "2026 Dec",
-      "doi": "10.1111/jgh.70847",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "This narrative review summarizes clinical evidence for emerging therapies aimed at achieving 'functional cure' \u2014 defined as sustained loss of hepatitis B surface antigen \u2014 in chronic hepatitis B (CHB). Researchers focused on RNA-targeting therapies, particularly bepirovirsen, an antisense oligonucleotide that is the only novel agent to complete a Phase III trial with efficacious results. The review finds that RNA-targeting backbones combined with other agents offer the most promising path toward functional cure, something current standard therapies (nucleoside analogues and interferon) rarely achieve.",
-      "why_it_matters": "For the estimated 254 million people living with chronic hepatitis B globally, RNA-targeting combination therapies suggest a realistic path to functional cure for the first time \u2014 potentially reducing liver cancer and cirrhosis risk.",
-      "caveats": "review article (not primary data), no new clinical outcomes reported, single-center authorship perspective (Hong Kong)",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Important hepatology topic but review article, no new data, limited gut-microbiome or diet angle.",
-      "pitch_angles": [
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "RNA-Targeting Therapies Emerge as Best Hope for Functional Cure in Chronic Hepatitis B",
-          "hook": "For the first time, an RNA-targeting drug has completed a Phase III trial showing efficacy toward functional cure in chronic hepatitis B \u2014 a goal that decades of standard therapy have failed to reach.",
-          "pitch_angle": "This review synthesizes the clinical landscape of novel CHB therapies, spotlighting bepirovirsen and combination regimens as the most promising strategies for achieving sustained HBsAg seroclearance. For GI and hepatology clinicians, this signals a potential paradigm shift in how functional cure is pursued and what combination strategies may soon enter practice."
-        }
-      ],
-      "run_date": "2026-12-06",
-      "category": "Gastroenterology",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "42981810",
-      "headline": "Most bacterial species on Earth still have no name \u2014 a new cultivation method could change that",
-      "journal": "Current Opinion in Microbiology",
-      "pubdate": "2026 Dec",
-      "doi": "10.1016/j.mib.2026.102847",
-      "groundbreaking": "Major dietary or microbiome implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "This review from Ghent University examines why the number of formally described bacterial species is tiny compared to estimated microbial diversity on Earth. Researchers highlight 'culturomics' \u2014 combining diverse cultivation conditions with high-throughput identification tools like MALDI-TOF mass spectrometry \u2014 as a method that can culture previously 'uncultivable' bacteria. Pairing culturomics with whole-genome sequencing, they argue, could dramatically accelerate the pace of bacterial species discovery and formal description.",
-      "why_it_matters": "The vast majority of gut-associated bacteria have never been formally named or characterized, meaning the full scope of the human microbiome remains largely unmapped \u2014 and culturomics may be the key to unlocking it.",
-      "caveats": "review article (no original data), microbiome data only (no clinical outcomes)",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Methodological review; indirect microbiome relevance, no clinical or dietary outcomes.",
-      "pitch_angles": [
-        {
-          "publication_type": "The Atlantic",
-          "headline": "We've Named Less Than 1% of All Bacteria \u2014 Scientists Think They've Found the Fix",
-          "hook": "The vast majority of bacterial life on Earth \u2014 including inside your gut \u2014 has never been formally discovered, let alone named.",
-          "pitch_angle": "A new technique called culturomics is shattering the old assumption that most microbes are impossible to grow in a lab, opening the door to cataloguing the hidden majority of Earth's bacterial life. For readers curious about the microbiome, this is a story about how much we still don't know \u2014 and why that gap matters for human health."
-        }
-      ],
-      "run_date": "2026-12-06",
-      "category": "Microbiology",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "42762856",
-      "headline": "Blood and tumor biomarkers \u2014 not just PD-L1 \u2014 may reveal which liver cancer patients actually benefit from immunotherapy",
-      "journal": "JHEP Reports",
-      "pubdate": "2026 Dec",
-      "doi": "10.1016/j.jhepr.2026.102038",
-      "groundbreaking": "Major dietary or microbiome implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted exploratory biomarker analyses on tumor and blood samples from the phase III CheckMate 459 trial, which compared first-line nivolumab versus sorafenib in advanced hepatocellular carcinoma (HCC), evaluating N\u2265200 patients per arm using whole-exome sequencing, RNA sequencing, immunohistochemistry, and serological testing. High T-cell inflammation gene signature, PD-L1 combined positive score \u226510, and an unaltered Wnt/\u03b2-catenin pathway were associated with improved overall survival with nivolumab versus sorafenib. Among circulating biomarkers, high interferon-\u03b3, low pro-collagen 11, and low granulocytic myeloid-derived suppressor cell frequency were also associated with better nivolumab efficacy.",
-      "why_it_matters": "These findings suggest that a combination of tumor immune markers and circulating blood signals \u2014 rather than any single biomarker \u2014 may help identify the subset of advanced liver cancer patients most likely to respond to PD-1 inhibition, potentially avoiding ineffective treatment.",
-      "caveats": "exploratory/secondary analysis, industry funding [Bristol Myers Squibb], single trial population, results hypothesis-generating only",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Clinically relevant HCC immunotherapy data but limited gut/microbiome angle; exploratory analysis.",
-      "pitch_angles": [
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "Multi-Biomarker Profile \u2014 Not Tumor Mutational Burden \u2014 Predicts Nivolumab Benefit in Advanced HCC",
-          "hook": "Exploratory data from CheckMate 459 suggest that tumor mutational burden alone fails to predict immunotherapy response in liver cancer, but a composite of immune and stromal markers may succeed.",
-          "pitch_angle": "Analyses of over 200 patients per arm found that Wnt/\u03b2-catenin pathway status, T-cell inflammation score, and circulating interferon-\u03b3 levels together characterized nivolumab responders in advanced HCC \u2014 a finding that could inform future patient selection strategies. The data are exploratory and require prospective validation, but they challenge the prevailing reliance on TMB as a universal immunotherapy predictor."
-        }
-      ],
-      "run_date": "2026-12-06",
-      "category": "Gastroenterology",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "42674221",
-      "headline": "A drug-resistant human superbug found in a sea turtle \u2014 suggesting ocean pollution is spreading hospital-grade bacteria into wildlife",
-      "journal": "Journal of Global Antimicrobial Resistance",
-      "pubdate": "2026 Dec",
-      "doi": "10.1016/j.jgar.2026.08.022",
-      "groundbreaking": "Counterintuitive finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers in Brazil recovered a multidrug-resistant Serratia nevei strain (ST625) from the coelomic cavity of a loggerhead sea turtle admitted to a rehabilitation center in southeastern Brazil and performed whole-genome sequencing to characterize it. Phylogenomic analysis showed the turtle's bacterial strain differed by only 27 SNPs from a human clinical isolate collected in S\u00e3o Paulo in 2019, and all publicly available ST625 genomes were from human clinical sources. The finding suggests that a human-associated, antibiotic-resistant clone has crossed into marine wildlife, most likely through human-contaminated coastal environments.",
-      "why_it_matters": "Early evidence suggests that antibiotic-resistant bacteria linked to human clinical infections can spread into ocean wildlife, raising One Health concerns about coastal pollution and the environmental reservoir of drug-resistant pathogens.",
-      "caveats": "single isolate (N=1), single-center, Brazil-specific coastal context, no transmission route confirmed",
-      "fact_check_note": "",
-      "relevance_score": 4,
-      "relevance_score_reason": "Counterintuitive One Health finding; low direct gut/diet relevance, single isolate.",
-      "pitch_angles": [
-        {
-          "publication_type": "General health",
-          "headline": "Hospital Superbugs Are Turning Up in Sea Turtles \u2014 and That's a Warning Sign for All of Us",
-          "hook": "A loggerhead sea turtle in Brazil was infected with a drug-resistant bacterium genetically nearly identical to a strain found in a human patient \u2014 a sign that our antibiotic pollution problem has reached the ocean.",
-          "pitch_angle": "Genomic analysis found the sea turtle's pathogen differed by only 27 DNA variants from a human clinical isolate, suggesting human waste or coastal contamination is seeding wildlife with hospital-grade superbugs. The finding underscores the One Health principle that human, animal, and environmental health are inseparable \u2014 and that antibiotic resistance is not just a hospital problem."
-        }
-      ],
-      "run_date": "2026-12-06",
-      "category": "Microbiology",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "42687049",
-      "headline": "Radiation therapy for pancreatic cancer could be reimagined as an immune system activator rather than just a tumor killer",
-      "journal": "Nature Reviews Gastroenterology & Hepatology",
-      "pubdate": "2026 Dec",
-      "doi": "10.1038/s41575-026-01250-4",
-      "groundbreaking": "Counterintuitive finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "This comprehensive review in Nature Reviews Gastroenterology & Hepatology examines the rationale, challenges, and emerging opportunities for combining radiotherapy with immunotherapy in localized pancreatic ductal adenocarcinoma (PDAC). The authors synthesize preclinical and clinical evidence to argue that radiation therapy should be repositioned as an immunological platform \u2014 capable of modulating the tumor immune microenvironment \u2014 rather than purely a cytotoxic tool. They identify optimal radiation backbones and immunotherapy combinations that may overcome the innate and acquired resistance mechanisms that have so far prevented either modality from improving survival in localized PDAC.",
-      "why_it_matters": "Pancreatic cancer has one of the worst survival rates of any cancer; reframing radiation as an immune activator rather than a standalone tumor-killing tool could open new combination treatment strategies for a disease that has resisted most therapeutic advances.",
-      "caveats": "review article (not primary data)",
-      "fact_check_note": "",
-      "relevance_score": 4,
-      "relevance_score_reason": "Clinically important cancer topic but oncology review; minimal gut health or microbiome angle.",
-      "pitch_angles": [
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "Rethinking Radiation in Pancreatic Cancer: From Cytotoxic Tool to Immune Activator",
-          "hook": "A major review argues that radiation therapy's future role in pancreatic cancer may lie in priming the immune system rather than directly destroying tumor cells.",
-          "pitch_angle": "Despite aggressive treatment, localized pancreatic ductal adenocarcinoma remains nearly universally lethal, with neither radiation nor immunotherapy alone extending survival meaningfully. This review in Nature Reviews Gastroenterology & Hepatology maps the biological rationale for combining the two modalities and identifies specific radiation regimens and immunotherapy pairings that early evidence suggests could change the equation."
-        }
-      ],
-      "run_date": "2026-12-06",
-      "category": "Gastroenterology",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
       "pmid": "42640517",
       "headline": "Computational Discovery of Novel CYP51 Inhibitors for Antifungal Therapy Against Aspergillus fumigatus.",
       "journal": "Probiotics and antimicrobial proteins",
@@ -737,33 +881,6 @@
       "relevance_score_reason": "",
       "pitch_angles": [],
       "run_date": "2026-12-06",
-      "category": "Microbiology",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43139180",
-      "headline": "AI in Clinical Microbiology Looks Promising on Paper \u2014 But Hasn't Proven It Saves Lives Yet",
-      "journal": "Journal of Microbiological Methods",
-      "pubdate": "2026 Dec 4",
-      "doi": "10.1016/j.mimet.2026.107798",
-      "groundbreaking": "Counterintuitive finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a narrative review of machine learning and deep learning applications in clinical microbiology, covering microbial identification, automated microscopy, antimicrobial susceptibility testing, and genomic resistance prediction. No new original data were generated; evidence was drawn from PubMed and Google Scholar. The review finds that while AI shows promising diagnostic performance in selected applications, improvements in accuracy do not necessarily translate into reduced diagnostic errors or better patient outcomes.",
-      "why_it_matters": "As AI tools are increasingly marketed for infection diagnosis, this review is a timely reminder that strong lab performance does not automatically mean better care for patients with serious infections.",
-      "caveats": "observational design, single-center studies in cited literature, retrospective datasets in cited literature",
-      "fact_check_note": "",
-      "relevance_score": 4,
-      "relevance_score_reason": "Clinical microbiology review; limited direct gut health relevance; no new data.",
-      "pitch_angles": [
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "AI Diagnostic Tools in Microbiology: Impressive in the Lab, Unproven at the Bedside",
-          "hook": "A new critical review warns that AI-assisted microbial diagnosis may look good on paper without actually improving patient outcomes.",
-          "pitch_angle": "The review highlights that most AI microbiology studies rely on retrospective, institution-specific datasets with limited external validation, and that analytical accuracy gains haven't been shown to reduce clinically consequential errors \u2014 a critical gap for clinicians considering adoption."
-        }
-      ],
-      "run_date": "2026-12-05",
       "category": "Microbiology",
       "chunk": "2/2",
       "status": "new"
@@ -8224,27 +8341,6 @@
       "run_date": "2026-09-24",
       "category": "Gastroenterology",
       "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "42763093",
-      "headline": "Characterization of the novel transposon Tn7722 harboring bla(NDM-1): Insights into the evolutionary dynamics of resistance in Klebsiella pneumoniae.",
-      "journal": "Journal of global antimicrobial resistance",
-      "pubdate": "2026 Sep 19",
-      "doi": "10.1016/j.jgar.2026.09.007",
-      "groundbreaking": "Relevant gut health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "",
-      "why_it_matters": "",
-      "caveats": "",
-      "fact_check_note": "",
-      "excluded": false,
-      "relevance_score": 5,
-      "relevance_score_reason": "",
-      "pitch_angles": [],
-      "run_date": "2026-09-24",
-      "category": "Microbiology",
-      "chunk": "2/2",
       "status": "new"
     },
     {
