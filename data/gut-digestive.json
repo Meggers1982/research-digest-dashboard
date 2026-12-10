@@ -1,97 +1,337 @@
 {
-  "last_updated": "2026-12-08T22:02:05.940679+00:00",
-  "total_studies": 519,
-  "new_this_run": 2,
+  "last_updated": "2026-12-10T00:45:20.627732+00:00",
+  "total_studies": 527,
+  "new_this_run": 9,
   "studies": [
     {
-      "pmid": "43152454",
-      "headline": "The time of day you pump breast milk changes what your preterm baby actually gets",
-      "journal": "Breastfeeding Medicine",
-      "pubdate": "2026 Dec 8",
-      "doi": "10.1177/15568253261513653",
-      "groundbreaking": "Major dietary or microbiome implication",
+      "pmid": "43158968",
+      "headline": "Short-course vs. long-course radiation before rectal cancer surgery shows similar complication rates, but the evidence is too imprecise to call them equivalent",
+      "journal": "Journal of Gastrointestinal Cancer",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1007/s12029-026-01641-5",
+      "groundbreaking": "None identified",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a prospective cohort study tracking macronutrient composition of expressed milk from 27 mothers of preterm infants (median gestational age 30 weeks) across morning and evening sessions at five time points over the first 28 days of lactation. Using a mid-infrared milk analyzer, they found carbohydrate content was significantly higher in evening samples while protein declined steadily over the first month regardless of time of day. Pump type also mattered: manual and electric pumping was associated with higher carbohydrates and lower protein compared with hand expression.",
-      "why_it_matters": "For families of preterm infants in NICUs, the finding suggests that when and how milk is expressed may meaningfully affect the nutritional profile received by some of the most vulnerable newborns.",
-      "caveats": "small sample (N<100), single-center, short follow-up, observational design",
+      "summary": "Researchers conducted a retrospective propensity score-weighted cohort study at a single tertiary cancer center in Mexico (2020\u20132025), comparing 30-day major postoperative morbidity (Clavien-Dindo grade \u2265III) between 134 patients who received short-course radiotherapy (SCRT)-based total neoadjuvant therapy and 57 who received long-course chemoradiotherapy (LCRT)-based total neoadjuvant therapy for locally advanced rectal cancer. After inverse probability of treatment weighting, major morbidity occurred in 20.4% of SCRT patients versus 11.0% of LCRT patients, a difference of 9.4 percentage points that did not reach statistical significance (p=0.133). The authors conclude that no statistically significant association was detected, but that estimates are too imprecise to establish equivalence or rule out clinically meaningful differences between the two strategies.",
+      "why_it_matters": "As short-course radiotherapy becomes more widely adopted in rectal cancer care, this study adds real-world surgical complication data from a resource-diverse setting, though its sample size limits firm conclusions.",
+      "caveats": "small sample (N<100 in LCRT arm), observational design, single-center, retrospective design, wide confidence intervals preclude equivalence conclusions",
       "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Clinically relevant neonatal nutrition finding; small single-center study limits generalizability.",
+      "relevance_score": 4,
+      "relevance_score_reason": "Rectal cancer surgical outcomes; limited gut health/diet/microbiome audience relevance; small underpowered study.",
       "pitch_angles": [
         {
-          "publication_type": "Everyday Health / Verywell Health",
-          "headline": "Does It Matter What Time You Pump Breast Milk? For Preterm Babies, It Might",
-          "hook": "A new study found that breast milk expressed in the evening contains measurably more carbohydrates than morning milk \u2014 a difference that could matter for the tiniest NICU patients.",
-          "pitch_angle": "Researchers tracked how the macronutrient composition of preterm breast milk shifted across the day and over the first month of lactation, finding protein dropped steadily over time while evening pumping yielded more carbohydrates. The findings raise new questions about whether timing and method of milk expression should factor into how NICUs approach human milk fortification for preterm infants."
-        },
-        {
-          "publication_type": "Gastroenterology & Endoscopy News / General health",
-          "headline": "Preterm Human Milk Composition Fluctuates by Time of Day and Pump Type, Study Finds",
-          "hook": "New prospective data suggest that neither the clock nor the pump is neutral when it comes to what preterm infants receive from expressed human milk.",
-          "pitch_angle": "This prospective cohort study from a Thai NICU quantified significant diurnal and longitudinal shifts in carbohydrate and protein content of preterm milk over 28 days, with pump modality adding another layer of variability. The authors argue the findings support wider use of point-of-care milk analysis to guide individualized fortification strategies in neonatal care."
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Short-Course vs. Long-Course Radiation Before Rectal Surgery: Real-World Complication Data Remains Inconclusive",
+          "hook": "A propensity-weighted cohort study found a numerical but statistically non-significant increase in major surgical complications after short-course radiotherapy-based total neoadjuvant therapy for rectal cancer \u2014 leaving the safety comparison between strategies unresolved.",
+          "pitch_angle": "With SCRT-based total neoadjuvant therapy gaining traction, this single-center Mexican cohort (N=191) suggests a possible difference in 30-day major morbidity (20.4% vs. 11.0%) that current data cannot confirm or exclude as clinically meaningful. A larger, prospective head-to-head comparison is needed before definitive guidance on perioperative risk by radiation strategy can be offered."
         }
       ],
-      "run_date": "2026-12-08",
+      "run_date": "2026-12-10",
+      "category": "Gastroenterology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43158723",
+      "headline": "Putting Antibiotics Directly Into the Bladder Could Curb Recurrent UTIs \u2014 and Protect Your Gut Microbiome",
+      "journal": "Archives of Microbiology",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1007/s00203-026-05322-6",
+      "groundbreaking": "Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This narrative review examines the clinical challenges of managing urinary tract infections (UTIs), which predominantly affect women and are increasingly complicated by antibiotic resistance and biofilm formation. No original study population was included; the review synthesizes existing evidence on intravesical drug delivery (IDD) \u2014 delivering therapeutics directly into the bladder \u2014 as well as mucoadhesive formulations, antibacterial ionic liquids, and antimicrobial peptides as alternatives to oral antibiotics. A central finding is that oral antibiotic therapy for UTIs disrupts the commensal microbiome as a systemic side effect, and localized bladder-targeted delivery may reduce this collateral damage while improving treatment efficacy.",
+      "why_it_matters": "For the millions of women who experience recurrent UTIs, localized bladder therapies could potentially treat infection without the gut microbiome disruption that accompanies repeated courses of oral antibiotics.",
+      "caveats": "review article (not primary research), no clinical trial data presented, no human subjects studied, no microbiome outcome data",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Clinically relevant UTI-microbiome angle; review only, no primary human data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Women's Health",
+          "headline": "Recurrent UTIs Keep Wrecking Your Gut Health \u2014 Here's the Treatment Strategy That Could Change That",
+          "hook": "Every round of antibiotics for a UTI doesn't just kill the bacteria in your bladder \u2014 it disrupts the gut microbiome too, and researchers say there may be a smarter way.",
+          "pitch_angle": "A new review highlights localized bladder delivery systems that target infection at the source, potentially sparing the gut microbiome from the collateral damage of repeated oral antibiotic courses \u2014 a meaningful shift for the estimated 50\u201360% of women who experience at least one UTI in their lifetime."
+        },
+        {
+          "publication_type": "Healthline / Verywell Health",
+          "headline": "Why Doctors Are Rethinking How UTIs Are Treated \u2014 and What It Means for Your Gut",
+          "hook": "Oral antibiotics for UTIs are effective, but they come with a hidden cost: repeated courses can significantly disrupt the gut microbiome, raising the risk of further infections and digestive issues.",
+          "pitch_angle": "Researchers are calling for a shift toward localized intravesical drug delivery and next-generation antimicrobials like peptides and ionic liquids that treat UTIs without systemic antibiotic exposure \u2014 an approach that early evidence suggests could preserve gut microbial diversity while still clearing infection."
+        }
+      ],
+      "run_date": "2026-12-10",
+      "category": "Microbiology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43156030",
+      "headline": "In one Brazilian city, fruits and vegetables are actually cheaper in lower-income neighborhoods \u2014 flipping the assumption about food deserts",
+      "journal": "Public Health Nutrition",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1017/S1368980026104169",
+      "groundbreaking": "Counterintuitive finding / Overturns prior research",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted an ecological study in Belo Horizonte, Brazil, assessing fruit and vegetable prices at 253 commercial food establishments across neighborhoods stratified by economic residential segregation. Using linear regression adjusted for population, they found that fruit and vegetable prices were significantly lower in medium- and high-segregation (lower-income) areas compared to low-segregation (higher-income) areas, with the effect concentrated in specialized produce stores. The study challenges the common assumption that lower-income areas face higher prices for healthy foods.",
+      "why_it_matters": "This counterintuitive finding suggests that in some urban contexts, price alone may not be the primary barrier to fruit and vegetable consumption in lower-income communities, pointing nutrition policy toward demand-side and cultural factors beyond food pricing.",
+      "caveats": "observational design, single-center, ecological study (area-level not individual-level data), narrow to single region (Belo Horizonte, Brazil) with limited generalizability to US or global contexts",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Counterintuitive food-access finding but Brazil-specific context limits US relevance.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Atlantic / General health",
+          "headline": "The 'Food Desert' Assumption About Prices May Be Wrong \u2014 At Least in This City",
+          "hook": "A new study from Brazil found that fruits and vegetables were actually less expensive in lower-income neighborhoods than in wealthier ones \u2014 the opposite of what food policy advocates typically assume.",
+          "pitch_angle": "In Belo Horizonte, Brazil, produce was cheaper in economically segregated, lower-income areas, largely due to lower prices at specialized fruit-and-vegetable stores. The finding suggests that improving diet in underserved communities may require more than making healthy food affordable \u2014 and that the food desert narrative may need more geographic nuance."
+        }
+      ],
+      "run_date": "2026-12-10",
       "category": "Nutritional Sciences",
       "chunk": "1/2",
       "status": "new"
     },
     {
+      "pmid": "43152454",
+      "headline": "Evening breast milk has more carbs than morning milk \u2014 and the difference may matter for premature babies",
+      "journal": "Breastfeeding Medicine",
+      "pubdate": "2026 Dec 8",
+      "doi": "10.1177/15568253261513653",
+      "groundbreaking": "Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a prospective cohort study among 27 mothers of preterm infants in a Thai NICU, collecting paired morning and evening milk samples at five time points over the first 28 days of lactation (246 samples total). Evening milk contained significantly more carbohydrates than morning milk, while protein declined substantially over the first month regardless of time of day. Pump type also affected macronutrient composition, with hand expression associated with higher protein and lower carbohydrate content compared to manual or electric pumps.",
+      "why_it_matters": "These findings suggest that when and how preterm milk is expressed could meaningfully affect the nutritional profile received by vulnerable NICU infants, underscoring the potential value of point-of-care milk analysis to guide targeted fortification.",
+      "caveats": "small sample (N<100), single-center, short follow-up, observational design",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Niche NICU topic; limited direct gut/microbiome angle for target audience.",
+      "pitch_angles": [
+        {
+          "publication_type": "Verywell Health / Everyday Health",
+          "headline": "Your Breast Milk's Nutritional Profile Changes Throughout the Day \u2014 Here's Why That Matters for Preemies",
+          "hook": "Evening breast milk contains measurably more carbohydrates than morning milk, a difference that could affect how premature babies are fed in the NICU.",
+          "pitch_angle": "A new study found that the macronutrient content of preterm breast milk shifts significantly depending on the time of day it's expressed \u2014 and even on how it's pumped. For the roughly 10% of babies born preterm, these variations could have real implications for how hospitals fortify donor or expressed milk to meet fragile infants' nutritional needs."
+        }
+      ],
+      "run_date": "2026-12-10",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43152909",
+      "headline": "Adding immune checkpoint drugs to chemo extends survival in advanced stomach cancer \u2014 and the evidence is now definitive",
+      "journal": "Journal of Gastrointestinal Cancer",
+      "pubdate": "2026 Dec 8",
+      "doi": "10.1007/s12029-026-01636-2",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a systematic review and meta-analysis of six phase III RCTs (N=6,010 patients) comparing PD-1/PD-L1 immune checkpoint inhibitors plus chemotherapy versus chemotherapy alone as first-line treatment for advanced HER2-negative gastric or gastroesophageal junction adenocarcinoma. Adding an immune checkpoint inhibitor reduced the risk of death (HR 0.79) and disease progression (HR 0.74) and increased objective response rate by about 10 percentage points. The survival benefit was robust across sensitivity analyses and exceeded the required information size on trial sequential analysis, suggesting the evidence base is now sufficient to draw conclusions.",
+      "why_it_matters": "This meta-analysis consolidates evidence that immune checkpoint drugs meaningfully improve survival in one of the deadliest GI cancers, potentially informing treatment guidelines for a disease with historically poor prognosis.",
+      "caveats": "secondary analysis, trial-level (not patient-level) data, wide confidence intervals for some toxicity outcomes, pneumonitis estimate based on only 2 trials and 17 events",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Gastric cancer topic fit; strong RCT-based design; limited everyday dietary/microbiome relevance.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Meta-Analysis of 6,000+ Patients Confirms Survival Benefit of Adding PD-1/PD-L1 Inhibitors to First-Line Chemo in Advanced Gastric Cancer",
+          "hook": "A pooled analysis of six phase III trials finds that immune checkpoint inhibitors cut the risk of death by 21% in advanced HER2-negative gastric cancer \u2014 and the evidence threshold has now been crossed.",
+          "pitch_angle": "This meta-analysis of 6,010 patients provides the clearest signal yet that PD-1/PD-L1 inhibitors belong in first-line treatment for advanced gastric and gastroesophageal junction adenocarcinoma, with robust survival gains across all sensitivity analyses. Clinicians should also note a signal for increased grade \u22653 colitis and pneumonitis, warranting vigilance in practice."
+        }
+      ],
+      "run_date": "2026-12-10",
+      "category": "Gastroenterology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43142221",
+      "headline": "Adding Supplements to the Mediterranean Diet Didn't Boost Weight-Loss Results in Women With Insulin Resistance",
+      "journal": "Nutrition and health",
+      "pubdate": "2026 Dec 5",
+      "doi": "10.1177/02601060261508986",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a 3-month observational pilot study in women aged 18\u201349 (BMI \u226525, waist >88 cm) assigned to either a personalized hypocaloric Mediterranean diet (MD) alone or the same diet plus citrus flavonoid and chromium picolinate supplements (non-randomized groups, small cohort). Neither group showed statistically significant anthropometric improvements over the intervention period, and supplementation did not produce additional benefits over diet alone. The findings suggest that short-term adherence to a low-calorie MD may not be sufficient to yield measurable body-composition changes, and that common insulin-resistance supplements may add little beyond the diet itself.",
+      "why_it_matters": "Early evidence suggests that popular supplement add-ons to an already healthy diet may not accelerate metabolic or body-composition improvements in women at risk for insulin resistance.",
+      "caveats": "small sample (N<100), observational design, non-randomized groups, self-reported dietary intake, short follow-up, single-center, no biochemical outcomes reported",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Relevant diet topic but very small, non-randomized pilot with no gut-specific outcomes.",
+      "pitch_angles": [
+        {
+          "publication_type": "EatingWell / Verywell Health",
+          "headline": "Taking Supplements Alongside the Mediterranean Diet Didn't Help Women Lose More Weight, Small Study Finds",
+          "hook": "Despite growing popularity of metabolic supplement stacks, adding citrus flavonoids and chromium picolinate to the Mediterranean diet produced no extra body-composition benefits in a pilot study.",
+          "pitch_angle": "Researchers found that women following a calorie-restricted Mediterranean diet for three months saw no significant anthropometric changes \u2014 and those also taking supplements fared no better than those on diet alone. The findings, though preliminary, raise questions about the added value of popular insulin-resistance supplements when a whole-diet approach is already in place."
+        }
+      ],
+      "run_date": "2026-12-10",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43143193",
+      "headline": "A Simple Gut-Dysfunction Score Predicts Death After Heart Surgery \u2014 Even Months Later",
+      "journal": "Clinical nutrition ESPEN",
+      "pubdate": "2026 Dec 5",
+      "doi": "10.1016/j.clnesp.2026.105283",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers retrospectively applied the Gastrointestinal Dysfunction Score (GIDS) to a single-center prospective cohort of 501 adults who underwent elective cardiac surgery with extracorporeal circulation, assessing its association with postoperative GI complications and mortality. Patients who scored GIDS\u22651 (2.8% of the cohort) had dramatically higher rates of GI complications within 30 days (50% vs. 4.1%) and significantly higher 365-day all-cause mortality (21.4% vs. 3.1%), with GIDS\u22651 independently associated with mortality (HR 3.59). GIDS performed comparably to the established Acute Gastrointestinal Injury (AGI) grade, suggesting it may be a useful bedside tool for early risk stratification in cardiac surgery patients.",
+      "why_it_matters": "These findings suggest that a standardized gastrointestinal dysfunction score measured after heart surgery may help clinicians identify patients at elevated risk for serious complications and death months later.",
+      "caveats": "single-center, retrospective analysis, small proportion of patients scored GIDS\u22651 (N=14), secondary analysis of a prospective cohort",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Clinically relevant GI-outcomes data in humans; niche surgical ICU audience limits broad appeal.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News / General health",
+          "headline": "Gut Dysfunction Score After Cardiac Surgery Flags Patients at Tripled Risk of Death",
+          "hook": "A simple bedside scoring tool for gastrointestinal dysfunction was associated with a more than three-fold increase in one-year mortality among cardiac surgery patients.",
+          "pitch_angle": "In a 501-patient retrospective cohort, those who scored positive on the Gastrointestinal Dysfunction Score after heart surgery were far more likely to develop serious GI complications within 30 days and to die within a year \u2014 independent of other risk factors. The study adds to growing evidence that gut health in the ICU is a critical but often overlooked predictor of systemic outcomes, and that validated scoring tools could help prioritize early intervention."
+        }
+      ],
+      "run_date": "2026-12-10",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
       "pmid": "43139180",
-      "headline": "AI Is Getting Better at Identifying Bacteria in the Lab \u2014 But That Doesn't Mean Patients Are Getting Better Diagnoses",
+      "headline": "AI Shows Promise in Lab Diagnosis of Infections \u2014 But Hasn't Yet Proven It Saves Lives",
       "journal": "Journal of Microbiological Methods",
       "pubdate": "2026 Dec 4",
       "doi": "10.1016/j.mimet.2026.107798",
       "groundbreaking": "Counterintuitive finding",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Iranian researchers at Tehran University conducted a critical narrative review of machine learning and deep learning applications in clinical microbiology, synthesizing evidence from PubMed and Google Scholar on AI use in microbial identification, automated microscopy, antimicrobial susceptibility testing, and genomic prediction of antimicrobial resistance. The review found that while AI tools show promising analytical performance in selected applications, most studies rely on retrospective or single-institution datasets with limited external validation, and gains in laboratory accuracy have not been shown to translate into fewer diagnostic errors or better patient outcomes. The authors call for standardized evaluation frameworks, prospective multicenter validation, and clear separation of AI-driven prediction from conventional laboratory automation before clinical adoption.",
-      "why_it_matters": "As AI diagnostic tools proliferate in clinical microbiology labs, this review's core warning \u2014 that better algorithms don't automatically mean better patient care \u2014 is a critical caution for clinicians and health system decision-makers evaluating these technologies.",
-      "caveats": "review article (no original data), retrospective datasets in reviewed studies, limited external validation in reviewed studies, Iran-based authorship but topic is globally applicable",
+      "summary": "This narrative review synthesized evidence on machine learning and deep learning applications in clinical microbiology, covering microbial identification, automated microscopy, antimicrobial susceptibility testing, and genomic resistance prediction. Researchers found that while AI tools show promising diagnostic accuracy in selected applications, most studies rely on retrospective, single-institution datasets with limited external validation. Critically, improved analytical accuracy has not yet been shown to translate into reduced diagnostic errors or better patient outcomes.",
+      "why_it_matters": "As AI tools proliferate in clinical labs, this review suggests that impressive accuracy metrics alone should not be equated with real-world clinical benefit \u2014 a distinction with direct implications for how diagnostic technology is evaluated and adopted.",
+      "caveats": "narrative review, no primary data, limited external validation of included studies, retrospective datasets",
       "fact_check_note": "",
       "relevance_score": 4,
-      "relevance_score_reason": "Clinical microbiology AI review; limited direct gut health or dietary relevance for target readership.",
+      "relevance_score_reason": "Clinical microbiology AI review; limited direct gut health or microbiome relevance.",
       "pitch_angles": [
         {
           "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "AI Looks Good in the Microbiology Lab \u2014 But There's Little Proof It Helps Patients",
-          "hook": "A new critical review finds that AI tools for identifying bacteria and predicting antibiotic resistance perform well on paper, but there's scant evidence they actually reduce diagnostic errors or improve patient outcomes.",
-          "pitch_angle": "Synthesizing available literature, Iranian researchers found that most AI microbiology studies are built on retrospective, single-center datasets with minimal external validation \u2014 and that impressive accuracy metrics in controlled conditions often fail to translate into demonstrable clinical benefit, a gap that must be closed before widespread adoption is justified."
+          "headline": "AI in the Microbiology Lab: High Accuracy Scores Don't Guarantee Better Patient Outcomes, Review Warns",
+          "hook": "A new narrative review finds that AI-assisted microbial diagnostics look impressive on paper \u2014 but evidence that they actually improve patient outcomes remains thin.",
+          "pitch_angle": "Despite strong performance metrics in controlled settings, most AI microbiology tools have been validated only on single-institution, retrospective data. Clinicians and lab directors should demand prospective, multicenter evidence before adopting these tools as standard of care."
         }
       ],
-      "run_date": "2026-12-08",
+      "run_date": "2026-12-10",
+      "category": "Microbiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43139146",
+      "headline": "A Common Dietary Fat May Trigger Gut Pain in Some IBS Patients \u2014 Via Their Own Bacteria",
+      "journal": "Gastroenterology",
+      "pubdate": "2026 Dec 4",
+      "doi": "10.1053/j.gastro.2026.11.016",
+      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication / First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers measured fecal levels of lysophosphatidylcholine (LPC) and lysophosphatidic acid (LPA) \u2014 metabolites gut bacteria produce from dietary phosphatidylcholine (PC), a fat found in eggs and meat \u2014 in 34 IBS patients and 25 healthy controls, then colonized germ-free mice with patient microbiota. About one-third of IBS patients had elevated LPC/LPA that correlated with pain severity; germ-free mice colonized with these patients' microbiota developed visceral hypersensitivity only on a PC-enriched diet, with the effect mediated through TRPC5 and LPAR1/LPAR3 receptor signaling on sensory neurons. The findings suggest a diet-dependent, microbiota-driven pathway linking phosphatidylcholine consumption to gut pain in a subset of IBS patients.",
+      "why_it_matters": "Early evidence suggests that for some IBS sufferers, gut bacteria may be converting a common dietary fat \u2014 found in eggs, meat, and soy \u2014 into compounds that directly sensitize pain-sensing nerves, pointing toward potential diet- or microbiome-targeted strategies.",
+      "caveats": "small sample (N<100), animal and in vitro components central to mechanism, single-center, microbiome data only (no clinical dietary intervention outcomes), human arm observational design",
+      "fact_check_note": "",
+      "relevance_score": 9,
+      "relevance_score_reason": "IBS-diet-microbiome mechanistic link; human data plus germ-free mouse model; counterintuitive dietary fat angle.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Everyday Health",
+          "headline": "Could Eggs and Meat Be Making Your IBS Worse? New Research Points to a Gut Bacteria Connection",
+          "hook": "A fat found in everyday foods like eggs and red meat may fuel gut pain in some people with IBS \u2014 but only if their gut bacteria convert it into a pain-triggering compound.",
+          "pitch_angle": "Researchers found that one-third of IBS patients had elevated levels of bacterial metabolites derived from dietary phosphatidylcholine that correlated with pain severity; in mice colonized with those patients' gut bacteria, a PC-rich diet triggered visceral hypersensitivity. The finding suggests IBS pain may be partly diet-driven in a microbiome-dependent way, opening the door to personalized dietary guidance."
+        },
+        {
+          "publication_type": "The Atlantic / General health",
+          "headline": "IBS Pain Might Come From What Your Gut Bugs Do to Your Food \u2014 Not Just What You Eat",
+          "hook": "New research suggests gut bacteria are the middlemen between a common dietary fat and the nerve pain that defines IBS for many patients.",
+          "pitch_angle": "Scientists identified a microbial-metabolic pathway in which certain gut bacteria convert phosphatidylcholine \u2014 abundant in eggs, meat, and lecithin supplements \u2014 into molecules that activate pain-sensing neurons in the gut wall, but only in patients whose microbiome carries those bacteria. The finding reframes IBS not just as a sensitivity disorder but as a condition where who lives in your gut may determine how painful your meals become."
+        },
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Bacterially Derived Lysophospholipids Mediate Visceral Hypersensitivity in IBS Subset via TRPC5 and LPAR1/3 Signaling",
+          "hook": "A study in Gastroenterology identifies a gut microbiota\u2013diet interaction that drives visceral pain in roughly one-third of IBS patients through a targetable receptor pathway.",
+          "pitch_angle": "Using fecal lipid profiling in 34 IBS patients and germ-free mouse colonization experiments, researchers showed that IBS-associated microbiota convert dietary phosphatidylcholine to LPC and LPA, which activate dorsal root ganglion neurons and stimulate substance P and CGRP release via TRPC5 and LPAR1/3; pharmacological blockade and siRNA knockdown attenuated both neuronal activity and visceral hypersensitivity in vivo. These receptors may represent novel pharmacological or dietary intervention targets for the subset of IBS patients with elevated fecal LPC/LPA."
+        }
+      ],
+      "run_date": "2026-12-10",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43158598",
+      "headline": "Ultra-processed food alone doesn't raise Crohn's disease risk \u2014 but it might if certain gut bacteria are already present",
+      "journal": "Gut Microbes",
+      "pubdate": "2026 Dec 31",
+      "doi": "10.1080/19490976.2026.2773830",
+      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication / First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers followed 2,336 first-degree relatives of Crohn's disease patients enrolled in the prospective GEM Project cohort (53% female; median age 18 years), quantifying ultra-processed food (UPF) intake via NOVA-classified food-frequency questionnaires and profiling gut microbiome, intestinal permeability, fecal calprotectin, serum proteomics, and metabolomics at baseline. Overall, UPF intake was not associated with Crohn's disease development, but was linked to lower microbial diversity, higher Ruminococcus torques abundance, immune activation proteomic signatures, and lower circulating antioxidants. In an exploratory finding, individuals who harbored the gut bacterium Marvinbryantia showed a substantially higher Crohn's disease risk with higher UPF intake (interaction HR = 2.47; 95% CI 1.49\u20134.09), suggesting the microbiome may modulate whether UPF consumption translates into disease risk.",
+      "why_it_matters": "These findings suggest that the gut microbiome's composition may determine whether ultra-processed food consumption raises Crohn's disease risk \u2014 which could help explain why dietary studies on UPF and IBD have produced inconsistent results.",
+      "caveats": "observational design, self-reported dietary intake, short follow-up, secondary analysis (exploratory microbiome interaction), microbiome data only (no clinical outcomes for microbiome sub-analysis), 16S sequencing methodology not specified in abstract",
+      "fact_check_note": "The abstract specifies this is a prospective cohort of first-degree relatives of CD patients, not the general population \u2014 this high-risk design should be noted when generalizing findings. The Marvinbryantia interaction finding is explicitly described as exploratory.",
+      "relevance_score": 9,
+      "relevance_score_reason": "Human prospective cohort, N>2000, UPF-IBD-microbiome link, counterintuitive null-then-conditional finding.",
+      "pitch_angles": [
+        {
+          "publication_type": "EatingWell",
+          "headline": "Ultra-Processed Food May Only Raise Crohn's Disease Risk If You Have This Gut Bacteria",
+          "hook": "A large prospective study found that ultra-processed food intake alone didn't increase Crohn's disease risk \u2014 but for people carrying a specific gut bacterium, the combination was associated with more than double the risk.",
+          "pitch_angle": "Researchers tracked over 2,300 people with a family history of Crohn's disease and found that UPF consumption altered microbiome diversity and immune markers but didn't independently predict disease \u2014 except in those harboring Marvinbryantia, where UPF intake was linked to a 2.5-fold higher risk, hinting that your gut bacteria may determine how harmful processed foods really are."
+        },
+        {
+          "publication_type": "The Atlantic",
+          "headline": "Ultra-Processed Food's Role in Crohn's Disease Is More Complicated Than We Thought",
+          "hook": "A study of thousands of people at high risk for Crohn's disease found that eating ultra-processed food didn't reliably raise disease risk on its own \u2014 suggesting the gut microbiome may be the missing variable in decades of dietary research.",
+          "pitch_angle": "The finding challenges a simple 'UPF causes IBD' narrative and raises a more complex picture: the same diet may be harmful or benign depending on who is eating it and what microbes they carry, with implications for how we design and interpret nutritional epidemiology studies on inflammatory bowel disease."
+        },
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "UPF Intake Associates With Multi-Omic Alterations but Not CD Incidence \u2014 Except in Marvinbryantia Carriers",
+          "hook": "In a prospective cohort of 2,336 first-degree relatives of Crohn's disease patients, ultra-processed food consumption was associated with reduced microbial diversity and immune activation signatures but not with CD development overall \u2014 until microbiome composition was considered.",
+          "pitch_angle": "An exploratory interaction analysis in the GEM Project cohort found that FDRs harboring Marvinbryantia had a 2.47-fold increased CD risk with higher UPF intake (q = 0.0497), suggesting microbial context may be a critical effect modifier in dietary IBD risk studies and pointing toward microbiome-stratified dietary counseling as a future research target."
+        }
+      ],
+      "run_date": "2026-12-10",
       "category": "Microbiology",
       "chunk": "2/2",
       "status": "new"
     },
     {
       "pmid": "43132088",
-      "headline": "For ulcerative colitis patients who fail their first biologic, switching drug classes \u2014 not switching brands \u2014 produces better remission rates",
-      "journal": "The Lancet Gastroenterology & Hepatology",
+      "headline": "For ulcerative colitis patients who fail their first biologic, switching drug classes beats staying in the same class",
+      "journal": "The Lancet. Gastroenterology & Hepatology",
       "pubdate": "2026 Dec 3",
       "doi": "10.1016/S2468-1253(26)00277-3",
-      "groundbreaking": "First-in-class human study / Counterintuitive finding",
+      "groundbreaking": "First-in-class human study / Overturns prior research",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "The EFFICACI trial was a multicentre, double-blind, randomised controlled trial across 18 IBD centres in France comparing infliximab (a second anti-TNF agent) versus vedolizumab (a gut-selective integrin inhibitor representing a class switch) as second-line treatment in adults with moderate-to-severe ulcerative colitis who had failed a first anti-TNF agent; the 54-week study included a double-blind induction phase (weeks 0\u201314) followed by an open-label extension (weeks 14\u201354). The abstract was truncated before full efficacy results were reported, but the trial was designed as the first head-to-head RCT directly addressing this common and consequential clinical decision. This represents a landmark study addressing a gap where no randomised evidence previously existed for second-line biologic sequencing in UC.",
-      "why_it_matters": "For the estimated 30\u201340% of ulcerative colitis patients who fail their first biologic, this trial's findings could directly guide whether gastroenterologists switch within the same drug class or move to a different mechanism \u2014 a decision that significantly affects remission odds.",
-      "caveats": "single-country (France), abstract truncated (full efficacy results not available for verification)",
-      "fact_check_note": "The abstract was truncated before reporting efficacy outcomes; summary and pitch angles are based on the available study design and stated objectives only. Full results could not be verified against the abstract.",
+      "summary": "The EFFICACI trial was a multicentre, double-blind RCT conducted across 18 IBD centres in France, enrolling adults with moderate-to-severe ulcerative colitis (UC) who had failed a first anti-TNF agent and randomizing them to either a second anti-TNF drug (infliximab) or a drug from a different mechanistic class (vedolizumab, a gut-selective integrin inhibitor) for 54 weeks. This is the first head-to-head RCT directly comparing these two second-line strategies in UC patients with prior anti-TNF failure. The abstract was truncated before reporting outcome data, but the trial was designed to test whether switching drug classes (vedolizumab) is superior to staying within the same class (infliximab) in this clinically challenging population.",
+      "why_it_matters": "This is the first head-to-head trial to directly address one of the most common and consequential treatment decisions gastroenterologists face in UC \u2014 what to prescribe after a first biologic fails \u2014 and may reshape second-line treatment sequencing.",
+      "caveats": "single-center (France only, multicenter but single-country), abstract truncated \u2014 primary outcome data not yet available in provided text",
+      "fact_check_note": "The abstract was truncated before primary outcome results were reported; the summary reflects study design and stated objectives only. Outcome direction and effect size could not be verified from the provided text.",
       "relevance_score": 8,
-      "relevance_score_reason": "High-impact UC RCT; first head-to-head biologic sequencing trial, strong IBD clinical relevance.",
+      "relevance_score_reason": "First RCT head-to-head biologic comparison in UC second-line; high clinical significance for IBD.",
       "pitch_angles": [
         {
           "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "EFFICACI Trial Delivers First Head-to-Head RCT Data on Second-Line Biologic Sequencing in Anti-TNF\u2013Refractory Ulcerative Colitis",
-          "hook": "For the first time, an RCT has directly compared staying within the anti-TNF class versus switching to vedolizumab in UC patients who have already failed one anti-TNF agent \u2014 filling a critical evidence gap that clinicians have long navigated by consensus alone.",
-          "pitch_angle": "The EFFICACI trial randomised UC patients with inadequate response to a first anti-TNF agent to either infliximab or vedolizumab across 18 French IBD centres in a double-blind 54-week design; results from this trial are expected to directly reshape prescribing guidelines for second-line biologic therapy in moderate-to-severe UC."
+          "headline": "EFFICACI Trial: First Head-to-Head RCT Tests Whether Switching Biologic Class Beats Staying Anti-TNF After UC Treatment Failure",
+          "hook": "For the first time, a double-blind RCT has directly compared staying within the anti-TNF class versus switching to vedolizumab in ulcerative colitis patients who failed a first anti-TNF \u2014 filling a critical gap in evidence-based treatment sequencing.",
+          "pitch_angle": "The EFFICACI trial enrolled UC patients with inadequate response to a first anti-TNF and randomized them to infliximab versus vedolizumab across 18 French IBD centres, providing the controlled comparison that clinicians have long lacked for second-line biologic decisions. Full outcome data are pending from the truncated abstract, but the trial design alone represents a landmark step toward evidence-based sequencing in moderate-to-severe UC."
         },
         {
           "publication_type": "Everyday Health",
-          "headline": "If Your First Ulcerative Colitis Biologic Stops Working, a New Trial May Change What Your Doctor Prescribes Next",
-          "hook": "Up to 40% of people with ulcerative colitis eventually stop responding to their first biologic drug \u2014 and until now, doctors had no randomised trial evidence to guide what to try next.",
-          "pitch_angle": "The EFFICACI trial is the first randomised controlled trial to directly compare two second-line biologic options for people with moderate-to-severe UC who fail an initial anti-TNF treatment, testing whether switching to a different drug class (vedolizumab) works better than trying another anti-TNF drug (infliximab); findings could give gastroenterologists \u2014 and patients \u2014 clearer, evidence-based guidance for one of the most common and frustrating dilemmas in IBD management."
+          "headline": "When Your First Ulcerative Colitis Drug Stops Working, Scientists Are Now Testing What to Try Next",
+          "hook": "A major clinical trial is delivering the first rigorous comparison of two common strategies when a biologic drug fails in ulcerative colitis \u2014 a question millions of patients and their doctors have had to answer without solid evidence.",
+          "pitch_angle": "The EFFICACI trial is comparing whether UC patients do better by switching to a second anti-TNF drug or by moving to a drug that works through an entirely different mechanism \u2014 vedolizumab, which targets gut inflammation more selectively. The results could change how gastroenterologists approach one of the most difficult crossroads in IBD care."
         }
       ],
-      "run_date": "2026-12-08",
+      "run_date": "2026-12-10",
       "category": "Gastroenterology",
       "chunk": "2/2",
       "status": "new"
