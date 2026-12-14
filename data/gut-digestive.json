@@ -1,33 +1,372 @@
 {
-  "last_updated": "2026-12-13T01:56:34.401452+00:00",
-  "total_studies": 552,
-  "new_this_run": 6,
+  "last_updated": "2026-12-14T01:42:47.098477+00:00",
+  "total_studies": 558,
+  "new_this_run": 9,
   "studies": [
     {
       "pmid": "43160373",
-      "headline": "Blood tumor markers that stay elevated through chemotherapy predict early cancer recurrence after stomach cancer surgery",
+      "headline": "A Simple Blood Test Taken Before and After Chemo May Predict Which Stomach Cancer Patients Relapse Within a Year",
       "journal": "Journal of Gastrointestinal Surgery",
       "pubdate": "2026 Dec 9",
       "doi": "10.1016/j.gassur.2026.102701",
-      "groundbreaking": "Major dietary or microbiome implication",
+      "groundbreaking": "Counterintuitive finding",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "In a two-center retrospective cohort of 770 patients with locally advanced gastric cancer (524 primary, 246 external validation), researchers tracked changes in CEA and CA 19-9 levels before and after neoadjuvant chemotherapy, then assessed first-year oncological failure after R0 gastrectomy. Patients whose tumor markers remained persistently elevated had an adjusted recurrence-or-death risk roughly 15\u201320 percentage points higher than those whose markers normalized. The findings held in an independent external cohort, supporting the use of peri-neoadjuvant marker transitions as a risk-stratification tool.",
-      "why_it_matters": "Routinely available blood tests taken before and after chemotherapy may help identify gastric cancer patients at highest risk of relapse within the first year after surgery, potentially guiding intensified postoperative monitoring or trial enrollment.",
-      "caveats": "observational design, retrospective cohort, single-country (China), small sample (N<100 for some subgroups), short follow-up (12 months only)",
+      "summary": "Researchers analyzed paired CEA and CA 19-9 tumor marker measurements \u2014 taken before and after neoadjuvant therapy \u2014 in 524 patients with locally advanced gastric cancer at a primary center and 246 patients at an external center, all of whom underwent R0 gastrectomy. Patients whose markers remained persistently abnormal across the neoadjuvant period had an adjusted first-year recurrence or death risk of ~30% (primary cohort) and ~37% (external cohort), compared to ~14% and ~17% for those whose markers normalized. The risk difference between persistent abnormality and normalization was approximately 15\u201320 percentage points across both cohorts.",
+      "why_it_matters": "Tracking how routine tumor markers shift \u2014 not just their absolute values \u2014 during pre-surgery chemotherapy may help identify gastric cancer patients at the highest near-term risk of recurrence, potentially informing more personalized post-surgery monitoring strategies.",
+      "caveats": "observational design, retrospective, single-country (China), self-selected patient population undergoing neoadjuvant therapy",
       "fact_check_note": "",
       "relevance_score": 5,
-      "relevance_score_reason": "Clinically relevant GI oncology finding but retrospective, region-specific, limited gut health angle.",
+      "relevance_score_reason": "Clinically relevant gastric cancer finding; retrospective, China-based, no microbiome/diet angle.",
       "pitch_angles": [
         {
           "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "CEA and CA 19-9 Trajectory Through Neoadjuvant Chemo Flags High-Risk Gastric Cancer Patients Before Surgery",
-          "hook": "Patients whose CEA and CA 19-9 remained elevated after neoadjuvant chemotherapy faced a 15\u201320 percentage point higher risk of recurrence or death within 12 months of gastrectomy compared to those whose markers normalized.",
-          "pitch_angle": "This two-cohort retrospective study suggests that tracking tumor marker transitions \u2014 a step already embedded in routine clinical reassessment \u2014 could serve as a low-cost enrichment tool for risk-adapted postoperative strategies in locally advanced gastric cancer, though prospective validation is needed before clinical adoption."
+          "headline": "Tumor Marker Trajectory During Neoadjuvant Chemo Flags Stomach Cancer Patients at High Risk of Early Relapse",
+          "hook": "Patients with locally advanced gastric cancer whose CEA and CA 19-9 levels stay elevated throughout neoadjuvant chemotherapy face roughly double the first-year recurrence risk of those whose markers normalize.",
+          "pitch_angle": "This two-center retrospective study of 770 patients suggests that tracking the direction of change \u2014 not just the final value \u2014 in routine pre-surgical blood markers could serve as a practical enrichment tool for trials of risk-adapted post-operative strategies."
         }
       ],
-      "run_date": "2026-12-13",
+      "run_date": "2026-12-14",
       "category": "Gastroenterology",
       "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43158723",
+      "headline": "Putting Antibiotics Directly in the Bladder Could Fight Recurrent UTIs Without Wrecking Your Gut",
+      "journal": "Archives of Microbiology",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1007/s00203-026-05322-6",
+      "groundbreaking": "Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This narrative review synthesizes the clinical challenges of urinary tract infections (UTIs) \u2014 predominantly caused by E. coli and complicated by antimicrobial resistance \u2014 and evaluates emerging localized treatment strategies. Rather than studying a cohort, the authors survey evidence for intravesical drug delivery (IDD), mucoadhesive formulations, antibacterial ionic liquids, and antimicrobial peptides as alternatives to systemic oral antibiotics. A key argument is that conventional antibiotic therapy disrupts the commensal gut and urogenital microbiome and drives multidrug resistance, whereas targeted bladder delivery could preserve microbiome integrity while improving therapeutic outcomes.",
+      "why_it_matters": "For the large share of women who experience recurrent UTIs, the idea that bypassing systemic antibiotics might protect gut microbiome health while still clearing infection highlights a potentially significant trade-off in standard care.",
+      "caveats": "review article (no original trial data), no primary human cohort, single-center authorship, clinical translation of IDD strategies remains early-stage",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Gut microbiome disruption angle relevant; review only, no clinical outcome data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Everyday Health",
+          "headline": "Could Treating UTIs Locally Instead of With Oral Antibiotics Save Your Gut Microbiome?",
+          "hook": "Every round of antibiotics for a UTI may be quietly reshaping your gut microbiome \u2014 and researchers say there's a better way to deliver treatment.",
+          "pitch_angle": "A new review argues that putting antibiotics or antimicrobial peptides directly into the bladder could knock out recurrent UTIs without the systemic collateral damage that standard oral antibiotics inflict on gut and vaginal microbiomes. For the millions of women who cycle through repeated antibiotic courses each year, this localized approach represents a meaningful shift in how UTI management intersects with long-term microbiome health."
+        },
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Intravesical Drug Delivery for UTIs: Sparing the Gut Microbiome While Tackling Resistance",
+          "hook": "Systemic antibiotic exposure from recurrent UTI treatment is an underappreciated driver of gut dysbiosis and resistance \u2014 a new review maps the case for localized bladder-targeted therapies.",
+          "pitch_angle": "This review outlines how intravesical delivery of mucoadhesive formulations, ionic liquids, and antimicrobial peptides could circumvent the microbiome disruption and multidrug-resistance selection pressure associated with repeated oral antibiotic courses for UTIs. For clinicians managing patients with recurrent infections, the microbiome-sparing potential of these approaches adds a new dimension to the antibiotic-stewardship conversation."
+        }
+      ],
+      "run_date": "2026-12-14",
+      "category": "Microbiology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43157904",
+      "headline": "Eating the 'Save the Planet' Diet May Also Lower Your Risk of Depression and Anxiety",
+      "journal": "British Journal of Nutrition",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1017/S0007114526109672",
+      "groundbreaking": "Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a large cross-sectional study of 3,235 Iranian healthcare workers aged 18\u201355, researchers assessed adherence to the EAT-Lancet Planetary Health Diet Index (PHDI) using a validated 106-item food frequency questionnaire and evaluated depression, anxiety, and psychological distress using validated scales (HADS and GHQ). Those in the highest PHDI quartile had 12% lower prevalence of depression and 23% lower prevalence of anxiety compared to those in the lowest quartile; the association with overall psychological distress did not reach statistical significance. Because the design is cross-sectional, temporality and causation cannot be established.",
+      "why_it_matters": "The finding suggests that the EAT-Lancet diet \u2014 designed to simultaneously improve human health and reduce environmental impact \u2014 may also be associated with better mental health, linking planetary and psychological wellbeing in a large adult sample.",
+      "caveats": "observational design, cross-sectional (no causality), self-reported dietary intake, single-center, Iran-based healthcare worker population (may limit generalizability), no microbiome data",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Large N, whole dietary pattern, mental health link, strong everyday relevance; cross-sectional limits causal inference.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Prevention",
+          "headline": "The Diet Designed to Save the Planet Might Also Be Good for Your Mental Health",
+          "hook": "A study of more than 3,000 adults found that people who most closely followed the EAT-Lancet 'planetary health' diet had significantly lower rates of depression and anxiety.",
+          "pitch_angle": "Researchers found that higher adherence to the planet-friendly EAT-Lancet dietary pattern \u2014 rich in plants, legumes, and nuts, low in red meat and ultra-processed foods \u2014 was associated with 12\u201323% lower prevalence of depression and anxiety in a large cross-sectional study. While causation can't be proven from this design, the finding adds a mental-health dimension to an already compelling argument for sustainable eating."
+        },
+        {
+          "publication_type": "The Atlantic",
+          "headline": "Could Eating for the Planet Also Heal Your Mind?",
+          "hook": "The EAT-Lancet diet was engineered to prevent ecological collapse \u2014 but a new study of 3,235 adults suggests it may also be quietly reducing anxiety and depression.",
+          "pitch_angle": "The study is observational and conducted in Iran, so its results can't be causally applied to global populations, but the alignment between environmental sustainability and mental health outcomes raises a provocative question: what if the food system that's good for the Earth is also the one that's best for the brain? Further longitudinal research is needed to untangle diet from mental health outcomes."
+        }
+      ],
+      "run_date": "2026-12-14",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43152454",
+      "headline": "The Time of Day a Mother Pumps Breast Milk Changes Its Nutritional Composition for Premature Babies",
+      "journal": "Breastfeeding Medicine",
+      "pubdate": "2026 Dec 8",
+      "doi": "10.1177/15568253261513653",
+      "groundbreaking": "Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a prospective cohort study at a Thai tertiary NICU, researchers collected paired morning (6\u20139 AM) and evening (6\u20139 PM) expressed milk samples from 27 mothers of preterm infants (median gestational age 30 weeks) on days 2\u20133, 7, 14, 21, and 28 of lactation, analyzing macronutrients with a mid-infrared milk analyzer. Evening samples contained significantly higher carbohydrates than morning samples, while protein declined steadily over the first four weeks regardless of time of day. Pump type also influenced composition: manual and electric pumps were associated with higher carbohydrate and lower protein content compared with hand expression.",
+      "why_it_matters": "For the most vulnerable newborns in NICUs, knowing that breast milk's nutritional profile shifts meaningfully by time of day and pumping method suggests that targeted fortification strategies could better meet premature infants' specific growth needs.",
+      "caveats": "small sample (N<100), single-center, observational design, Thailand-based NICU population",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Human study, clinical neonatal nutrition relevance; small N, single-center limits generalizability.",
+      "pitch_angles": [
+        {
+          "publication_type": "Everyday Health / Verywell Health",
+          "headline": "When You Pump Matters: Evening Breast Milk Has More Carbs \u2014 and That Could Affect Premature Babies",
+          "hook": "A new study finds that expressed breast milk collected in the evening has measurably higher carbohydrate levels than morning milk \u2014 a difference that may matter most for premature infants in the NICU.",
+          "pitch_angle": "Researchers tracked the macronutrient composition of preterm mothers' milk across the first month of lactation and found significant variation by time of day and even by pump type. The findings suggest that routine milk analysis and targeted fortification \u2014 rather than one-size-fits-all protocols \u2014 could better support the growth of the most vulnerable newborns."
+        }
+      ],
+      "run_date": "2026-12-14",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43152909",
+      "headline": "Adding Immunotherapy to Chemo Extends Survival in Advanced Stomach Cancer \u2014 With a Colitis Warning",
+      "journal": "Journal of Gastrointestinal Cancer",
+      "pubdate": "2026 Dec 8",
+      "doi": "10.1007/s12029-026-01636-2",
+      "groundbreaking": "Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This systematic review and meta-analysis pooled six phase III RCTs (6,010 patients) of PD-1/PD-L1 inhibitors added to first-line chemotherapy versus chemotherapy alone in advanced HER2-negative gastric or gastroesophageal junction adenocarcinoma. Adding immunotherapy significantly improved overall survival (HR 0.79), progression-free survival (HR 0.74), and objective response rate (absolute increase ~10 percentage points), with the benefit appearing stronger at higher PD-L1 expression levels. However, grade \u22653 colitis occurred significantly more often with immunotherapy (Peto OR 2.41), and grade \u22653 pneumonitis was also elevated, though the pneumonitis finding was based on only two trials.",
+      "why_it_matters": "For the sizable population of patients with advanced stomach cancer, this large pooled analysis confirms that immunotherapy-chemo combinations extend life \u2014 but the elevated risk of serious colitis is a clinically meaningful gastrointestinal side effect that gastroenterologists will need to monitor.",
+      "caveats": "secondary analysis, trial-level data only (no individual patient data), wide confidence intervals for some toxicity outcomes, PD-L1 subgroup analysis hypothesis-generating only",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Strong RCT-based meta-analysis; GI cancer relevance, colitis side-effect angle for GI specialists.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Immunotherapy Boosts Survival in Gastric Cancer \u2014 But Triples the Risk of Severe Colitis",
+          "hook": "A pooled analysis of more than 6,000 patients confirms that adding immune checkpoint inhibitors to standard chemotherapy extends survival in advanced stomach cancer \u2014 but significantly raises the risk of grade 3 or higher colitis.",
+          "pitch_angle": "The meta-analysis found a 21% reduction in the risk of death and a 26% reduction in disease progression, but gastroenterologists should be alert to immune-mediated colitis as a real and significantly elevated complication requiring prompt recognition and management."
+        }
+      ],
+      "run_date": "2026-12-14",
+      "category": "Gastroenterology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "41494805",
+      "headline": "Endoscopic full-thickness resection may offer a less invasive path forward for watch-and-wait rectal cancer patients",
+      "journal": "Gut",
+      "pubdate": "2026 Dec 7",
+      "doi": "10.1136/gutjnl-2025-336549",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers at Zhongshan Hospital, Fudan University (Shanghai) conducted a pilot study testing endoscopic full-thickness resection (EFTR) as a refinement to the watch-and-wait strategy for low rectal cancer patients who had undergone neoadjuvant chemoradiotherapy. The study examined a small cohort of patients with early-stage low rectal cancer. Early findings suggest EFTR may allow more precise tissue sampling and local resection compared to standard watch-and-wait surveillance, potentially reducing the need for radical surgery.",
+      "why_it_matters": "If confirmed in larger trials, EFTR could give rectal cancer patients a minimally invasive alternative that avoids colostomy or radical surgery after chemoradiotherapy.",
+      "caveats": "small sample (N<100), single-center, pilot study, short follow-up",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Colorectal cancer relevance, but pilot study with limited detail on N and outcomes.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "EFTR May Sharpen Watch-and-Wait Decision-Making in Low Rectal Cancer After Chemoradiotherapy",
+          "hook": "A Shanghai pilot study suggests endoscopic full-thickness resection could refine surveillance and reduce unnecessary radical surgery in low rectal cancer patients.",
+          "pitch_angle": "Researchers tested EFTR as an add-on to the watch-and-wait approach post-chemoradiotherapy, finding early promise for more precise local disease control. If replicated, this technique could shift how gastroenterologists manage patients caught between active surveillance and surgical intervention."
+        }
+      ],
+      "run_date": "2026-12-14",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43175079",
+      "headline": "A Gut-Linked Compound in Pregnant Women's Blood May Shape Their Baby's Brain Development",
+      "journal": "Nutrients",
+      "pubdate": "2026 Dec 7",
+      "doi": "10.3390/nu18234114",
+      "groundbreaking": "Major dietary or microbiome implication / First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers analyzed plasma levels of TMAO (a gut-microbiome-derived metabolite) and its dietary precursors \u2014 choline, betaine, and carnitine \u2014 in early pregnancy among 2,088 women in the Shanghai Birth Cohort, then assessed neurodevelopment in their children at 6 and 12 months using standardized questionnaires. Higher maternal choline concentrations were associated with better personal-social scores at 12 months, and higher carnitine concentrations were associated with better gross motor scores at 6 months. TMAO itself was not associated with neurodevelopmental outcomes at either age point.",
+      "why_it_matters": "These findings suggest that maternal dietary intake of choline- and carnitine-rich foods in early pregnancy may be associated with infant brain and motor development, adding to the growing evidence linking the gut-microbiome metabolic axis to fetal programming.",
+      "caveats": "observational design, single-center, self-reported dietary intake, microbiome data only (no clinical outcomes), short follow-up, study population limited to Shanghai cohort (findings may not generalize)",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Human cohort N>2000; gut-linked metabolite ties to neurodevelopment; observational limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Everyday Health",
+          "headline": "What You Eat in Early Pregnancy Could Shape Your Baby's Brain, New Research Suggests",
+          "hook": "A gut-linked metabolite found in red meat, eggs, and fish may connect a pregnant woman's diet to her infant's motor and social development.",
+          "pitch_angle": "A large cohort study found that higher maternal blood levels of choline and carnitine \u2014 nutrients metabolized in part by gut bacteria \u2014 were associated with better neurodevelopmental scores in babies at 6 and 12 months. The findings underscore how the gut-diet axis during pregnancy may have ripple effects on the next generation, though experts caution the study is observational and conducted in a Shanghai population."
+        },
+        {
+          "publication_type": "The Atlantic / General health",
+          "headline": "The Gut Metabolite TMAO Gets All the Attention \u2014 But It's Choline and Carnitine That May Actually Shape Infant Brains",
+          "hook": "TMAO has been cast as a dietary villain tied to heart disease risk, but a new birth cohort study finds TMAO itself is a neurodevelopmental non-factor \u2014 it's its precursors that matter.",
+          "pitch_angle": "Researchers tracked TMAO and its dietary building blocks in over 2,000 pregnant women and found that TMAO had no link to infant brain development, while choline and carnitine did \u2014 a nuance that complicates the popular narrative around this gut-microbiome metabolite and raises new questions about prenatal nutrition guidelines."
+        }
+      ],
+      "run_date": "2026-12-14",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43158598",
+      "headline": "Whether Ultra-Processed Foods Raise Your Crohn's Disease Risk May Depend on Which Bacteria Live in Your Gut",
+      "journal": "Gut Microbes",
+      "pubdate": "2026 Dec 31",
+      "doi": "10.1080/19490976.2026.2773830",
+      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers followed 2,336 first-degree relatives of Crohn's disease patients enrolled in the prospective GEM Project cohort, using NOVA-classified food-frequency questionnaires to quantify ultra-processed food (UPF) intake and profiling gut microbiome, intestinal permeability, fecal calprotectin, serum proteomics, and metabolomics at baseline. Overall, higher UPF intake was not independently associated with developing Crohn's disease, but was linked to lower microbial diversity, higher abundance of Ruminococcus torques, immune-activation proteomic signatures, and reduced circulating antioxidants. Critically, an exploratory analysis found that among participants harboring the gut bacterium Marvinbryantia, higher UPF intake was associated with a 2.47-fold increased Crohn's disease risk, suggesting the microbiome may modulate dietary risk.",
+      "why_it_matters": "These findings suggest that ultra-processed food's potential to raise Crohn's disease risk may not be universal but could depend on an individual's gut microbial makeup \u2014 an early but important clue for future personalized dietary strategies in high-risk families.",
+      "caveats": "observational design, self-reported dietary intake, exploratory interaction analysis (hypothesis-generating only), microbiome data largely without confirmed clinical outcomes at the multi-omic level, predominantly young cohort (median age 18 years)",
+      "fact_check_note": "",
+      "relevance_score": 9,
+      "relevance_score_reason": "Human prospective cohort, IBD risk, UPF-microbiome interaction, strong topic fit.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Everyday Health",
+          "headline": "Your Gut Bacteria Might Determine Whether Ultra-Processed Food Raises Your Crohn's Disease Risk",
+          "hook": "A large study of people with a family history of Crohn's disease found that ultra-processed food didn't uniformly raise disease risk \u2014 but for those harboring a specific gut microbe, it more than doubled it.",
+          "pitch_angle": "Researchers tracked over 2,300 first-degree relatives of Crohn's patients and found that the link between ultra-processed food and disease risk appears to be filtered through which bacteria live in the gut, early evidence that one-size-fits-all dietary advice may not apply to everyone at risk for inflammatory bowel disease."
+        },
+        {
+          "publication_type": "EatingWell",
+          "headline": "Eating Ultra-Processed Foods May Affect Crohn's Disease Risk Differently Depending on Your Gut Microbiome",
+          "hook": "New research suggests the microbes already living in your gut may determine how harmful ultra-processed foods actually are for Crohn's disease risk.",
+          "pitch_angle": "A prospective study of 2,336 people with a family history of Crohn's disease found that high ultra-processed food intake changed gut bacterial diversity and triggered immune-related molecular changes, but only raised Crohn's risk significantly in individuals who carried a specific gut bacterium called Marvinbryantia \u2014 a finding that could reshape how dietary risk is communicated to high-risk families."
+        },
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "UPF Intake Associates With Multi-Omic Alterations in CD-Susceptible Cohort, but Microbiome Context Shapes Disease Risk",
+          "hook": "In the GEM Project prospective cohort, ultra-processed food intake did not independently predict Crohn's disease development but drove significant microbiome, proteomic, and metabolomic shifts \u2014 and a Marvinbryantia-dependent interaction nearly doubled disease hazard.",
+          "pitch_angle": "Among 2,336 first-degree relatives of Crohn's disease patients, baseline UPF consumption was associated with reduced microbial diversity, elevated Ruminococcus torques, immune-activation proteomic signatures, and depleted antioxidant metabolites, but not with altered lactulose-to-mannitol ratio or fecal calprotectin; an exploratory microbiome-interaction model (HR 2.47 for Marvinbryantia carriers) suggests the gut ecosystem may be a key effect modifier that warrants prospective validation."
+        }
+      ],
+      "run_date": "2026-12-14",
+      "category": "Microbiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43172639",
+      "headline": "Bedside gut ultrasound for IBD is gaining ground in U.S. clinics \u2014 here's what gastroenterologists need to know",
+      "journal": "Clinical Gastroenterology and Hepatology",
+      "pubdate": "2026 Dec 11",
+      "doi": "10.1016/j.cgh.2026.11.005",
+      "groundbreaking": "Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Gastroenterologists from Mayo Clinic Arizona and Florida, along with a European collaborator, published a clinical practice review on point-of-care intestinal ultrasound (IUS) for inflammatory bowel disease (IBD), covering clinical applications, logistics, and implementation in real-world practice. The paper is a practice-focused guidance piece rather than a primary research study, with no primary patient cohort. It addresses how IUS can serve as a non-invasive, repeatable monitoring tool for Crohn's disease and ulcerative colitis at the bedside.",
+      "why_it_matters": "Point-of-care intestinal ultrasound could reduce the burden of repeat colonoscopies for IBD patients and enable more responsive disease monitoring in gastroenterology clinics.",
+      "caveats": "review/practice guidance (no primary data), no clinical outcomes reported",
+      "fact_check_note": "Abstract provides no primary study data; this is a clinical practice and logistics review. Summary reflects that accurately.",
+      "relevance_score": 6,
+      "relevance_score_reason": "IBD topic fit and clinical relevance; no primary data limits scoring.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Point-of-Care Intestinal Ultrasound Is Ready for the IBD Clinic \u2014 A Practical Guide",
+          "hook": "Mayo Clinic gastroenterologists say bedside intestinal ultrasound is a viable, non-invasive alternative to frequent scoping for IBD monitoring \u2014 and outline exactly how to implement it.",
+          "pitch_angle": "A new clinical practice review from Mayo Clinic and a European center lays out how point-of-care intestinal ultrasound can be integrated into IBD care for real-time disease assessment. The authors address training, logistics, and patient selection, positioning IUS as a tool that could meaningfully reduce colonoscopy burden for Crohn's and ulcerative colitis patients."
+        },
+        {
+          "publication_type": "Everyday Health / Verywell Health",
+          "headline": "Could a Simple Ultrasound Replace Some Colonoscopies for People with IBD?",
+          "hook": "For people managing Crohn's disease or ulcerative colitis, a bedside ultrasound \u2014 no prep, no sedation \u2014 may soon become a routine part of monitoring their condition.",
+          "pitch_angle": "Gastroenterologists at Mayo Clinic are advocating for wider use of intestinal ultrasound as a point-of-care tool for IBD, saying it can track inflammation and disease activity without the burden of repeated colonoscopies. This review helps pave the way for broader adoption of a less invasive monitoring approach for the estimated 3 million Americans living with IBD."
+        }
+      ],
+      "run_date": "2026-12-14",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43170402",
+      "headline": "A rare genetic disorder mimics severe IBD in children \u2014 and diagnosis takes nearly a decade on average",
+      "journal": "Journal of Pediatric Gastroenterology and Nutrition",
+      "pubdate": "2026 Dec 11",
+      "doi": "10.1002/jpn3.70727",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "European researchers retrospectively analyzed 7 pediatric patients with genetically confirmed CD55 deficiency \u2014 a rare disorder causing uncontrolled complement activation and severe protein-losing enteropathy \u2014 from three centers in France, the Netherlands, and Belgium. All patients were born to consanguineous parents, presented with severe hypoalbuminemia and growth failure, and diagnosis was frequently delayed due to nonspecific symptoms. Four patients treated with eculizumab (a complement inhibitor) showed good clinical and biochemical responses, though treatment began a mean of 8.5 years after symptom onset.",
+      "why_it_matters": "The finding that diagnosis of this treatable condition is delayed nearly a decade on average suggests that CD55 deficiency may be systematically missed in children presenting with severe gastrointestinal protein loss, and that earlier genetic testing could prevent prolonged suffering.",
+      "caveats": "small sample (N<100), retrospective design, multi-center but very rare disease (N=7), observational design",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Rare pediatric GI disease; human data but very small N and narrow disease scope.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "CD55 Deficiency Diagnosis Delayed Nearly 9 Years Despite Effective Treatment Existing \u2014 Multicenter Study",
+          "hook": "A multicenter European study found that children with a rare but treatable complement disorder causing severe gut protein loss waited an average of 8.5 years for a diagnosis \u2014 and effective therapy.",
+          "pitch_angle": "Researchers tracked seven children with CD55 deficiency, a genetic disorder that causes uncontrolled complement activation and presents with severe protein-losing enteropathy, hypoalbuminemia, and growth failure. The study highlights a critical diagnostic gap: eculizumab shows clear efficacy once started, but the condition's nonspecific presentation means patients go years without the correct diagnosis or treatment."
+        }
+      ],
+      "run_date": "2026-12-14",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43170824",
+      "headline": "Eating More Red Meat Raised Iron Levels in Active Women \u2014 but Supplements Worked Better",
+      "journal": "European Journal of Nutrition",
+      "pubdate": "2026 Dec 11",
+      "doi": "10.1007/s00394-026-04176-4",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a 12-week RCT conducted in Ireland (N=33), physically-active women (training \u22654\u00d7/week) with suboptimal iron status were randomized to habitual diet (control), oral iron supplementation (325 mg ferrous sulphate on alternate days), or increased lean red meat intake (120 g uncooked portions on alternate days). Both red meat and supplementation significantly raised serum ferritin, but supplementation produced a substantially larger increase; notably, the red meat group showed improvements in mood-related outcomes (tension, depression, anger, confusion) not seen in other groups, and lipid profiles were unchanged across all groups.",
+      "why_it_matters": "For active women \u2014 a group at high risk of iron deficiency \u2014 the finding that increasing red meat intake modestly improves both iron levels and mood, without adversely affecting cholesterol, adds nuance to nutrition guidance that often discourages red meat consumption.",
+      "caveats": "small sample (N<100), short follow-up, single-center, self-reported dietary intake",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "RCT design, clear dietary intervention, relevant counterintuitive mood-iron finding; small N limits.",
+      "pitch_angles": [
+        {
+          "publication_type": "Women's Health / EatingWell",
+          "headline": "Red Meat Actually Helped Active Women's Iron Levels \u2014 and Their Mood Too",
+          "hook": "A clinical trial found that eating lean red meat on alternate days raised iron levels in active women who were iron-deficient \u2014 and unexpectedly improved their mood, without touching their cholesterol.",
+          "pitch_angle": "The 12-week RCT found that while iron supplements were more effective at raising ferritin, women who increased red meat intake saw meaningful drops in tension, depression, anger, and confusion \u2014 benefits not seen in the supplement group. The findings complicate the narrative around red meat and offer a food-first conversation worth having with dietitians."
+        },
+        {
+          "publication_type": "Gastroenterology & Endoscopy News / General health",
+          "headline": "Iron Supplementation Outperforms Red Meat for Ferritin Recovery in Iron-Deficient Female Athletes \u2014 but Mood Data Tell a Different Story",
+          "hook": "A randomized trial pitting oral iron supplementation against increased lean red meat intake found supplementation wins on ferritin numbers, but only the red meat group showed significant mood improvements.",
+          "pitch_angle": "The study enrolled 33 physically active women with suboptimal iron status and followed them for 12 weeks, finding both interventions raised serum ferritin but supplementation did so more robustly. The mood-related benefit observed exclusively in the meat group raises questions about non-iron bioactive components of red meat that warrant investigation in longer trials."
+        }
+      ],
+      "run_date": "2026-12-14",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43171325",
+      "headline": "Two types of the same colon cancer subtype behave like completely different diseases depending on where they form",
+      "journal": "Digestion",
+      "pubdate": "2026 Dec 10",
+      "doi": "10.1159/000548705",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Japanese researchers analyzed 33 surgically resected specimens of colorectal serrated adenocarcinoma (SAC) diagnosed at Juntendo University between 2013 and 2022, comparing immunohistochemical and molecular features between proximal (N=25) and distal (N=8) colon lesions. Proximal SACs were predominantly found in women, more often harbored BRAF mutations and MLH1 expression loss, and showed higher MUC5AC positivity, while distal SACs were male-predominant and more frequently carried KRAS mutations with p53 overexpression. The findings suggest that proximal and distal SACs follow biologically distinct carcinogenic pathways \u2014 the sessile serrated and traditional serrated pathways, respectively.",
+      "why_it_matters": "Understanding that the same histological cancer subtype follows different molecular pathways depending on its colon location could eventually inform more targeted screening and treatment strategies for a rare but aggressive colorectal cancer variant.",
+      "caveats": "small sample (N<100), single-center, observational design, retrospective",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Colorectal cancer topic fit; limited by very small N and single-center retrospective design.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Proximal and Distal Serrated Adenocarcinomas Are Molecularly Distinct Diseases, Small Study Suggests",
+          "hook": "A Tokyo study found that serrated adenocarcinomas in the right colon and left colon carry fundamentally different genetic signatures \u2014 BRAF vs. KRAS \u2014 and even differ by patient sex.",
+          "pitch_angle": "Researchers profiled 33 serrated adenocarcinoma specimens and found that location in the colon predicts distinct molecular subtypes, mutation profiles, and immunohistochemical patterns. Though limited by small sample size, the findings raise questions about whether these tumors warrant separate clinical classification and surveillance protocols."
+        }
+      ],
+      "run_date": "2026-12-14",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
       "status": "new"
     },
     {
@@ -85,60 +424,6 @@
       "status": "new"
     },
     {
-      "pmid": "43152454",
-      "headline": "Preterm Breast Milk Changes Nutrient Profile Throughout the Day \u2014 and Over Time",
-      "journal": "Breastfeeding Medicine",
-      "pubdate": "2026 Dec 8",
-      "doi": "10.1177/15568253261513653",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "In a prospective cohort study of 27 mothers of preterm infants in a Thai NICU, researchers collected 246 paired morning and evening human milk samples across the first four weeks of lactation and analyzed macronutrients using a mid-infrared milk analyzer. Evening milk had significantly higher carbohydrate content than morning milk, while protein declined substantially over the first month. Pumping method also affected nutrient composition, with manual and electric pumps associated with higher carbohydrates and lower protein compared to hand expression.",
-      "why_it_matters": "Understanding that preterm human milk varies by time of day and lactation stage could help NICUs tailor milk fortification strategies to better meet the precise nutritional needs of extremely vulnerable infants.",
-      "caveats": "small sample (N<100), single-center, short follow-up, narrow population (preterm NICU infants in Thailand)",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Clinically relevant neonatal nutrition finding but small N, single-center, not gut-microbiome focused.",
-      "pitch_angles": [
-        {
-          "publication_type": "Verywell Health / General health",
-          "headline": "Your Breast Milk's Nutrient Mix Shifts Throughout the Day \u2014 Especially for Preemies",
-          "hook": "A new study finds that preterm human milk has measurably more carbohydrates in the evening than the morning \u2014 and significantly less protein as the first month of lactation progresses.",
-          "pitch_angle": "Researchers tracked macronutrient changes across the day and over four weeks in milk from mothers of premature infants, finding meaningful variation that current standard fortification protocols may not account for. The finding suggests that real-time milk analysis could one day help NICUs personalize nutrition for some of the most vulnerable newborns."
-        }
-      ],
-      "run_date": "2026-12-13",
-      "category": "Nutritional Sciences",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43152909",
-      "headline": "Adding immune checkpoint drugs to chemo extends survival in advanced stomach cancer \u2014 and the evidence is now definitive",
-      "journal": "Journal of Gastrointestinal Cancer",
-      "pubdate": "2026 Dec 8",
-      "doi": "10.1007/s12029-026-01636-2",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a systematic review and meta-analysis of 6 phase III RCTs (6,010 patients) testing PD-1/PD-L1 immune checkpoint inhibitors added to first-line chemotherapy versus chemotherapy alone in advanced HER2-negative gastric or gastroesophageal junction cancer. Adding an immune checkpoint inhibitor reduced the risk of death (HR 0.79) and disease progression (HR 0.74), with trial sequential analysis confirming the information threshold for OS was exceeded. Grade \u22653 colitis and pneumonitis occurred more frequently with immunotherapy, though hematologic toxicity was not significantly increased.",
-      "why_it_matters": "This meta-analysis provides the strongest available evidence that immune checkpoint inhibitors meaningfully extend survival in one of the deadliest GI cancers, while flagging specific immune-related side effects that clinicians should monitor.",
-      "caveats": "secondary analysis, trial-level (not patient-level) data, results not disaggregated by individual agent, PD-L1 subgroup findings hypothesis-generating only",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Strong clinical oncology finding but limited direct gut health, diet, or microbiome relevance.",
-      "pitch_angles": [
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "Meta-Analysis of 6 Phase III RCTs Confirms Survival Benefit of PD-1/PD-L1 Inhibitors in Advanced HER2-Negative Gastric Cancer",
-          "hook": "A definitive pooled analysis of more than 6,000 patients shows immune checkpoint inhibitors added to chemotherapy cut the risk of death by 21% in advanced gastric and gastroesophageal junction cancer.",
-          "pitch_angle": "This meta-analysis \u2014 the largest restricted to phase III RCTs in this indication \u2014 provides practice-reinforcing evidence for first-line immunotherapy in HER2-negative GC/GEJC, while raising vigilance flags for grade \u22653 colitis and pneumonitis that gastroenterologists managing these patients need to recognize early."
-        }
-      ],
-      "run_date": "2026-12-13",
-      "category": "Gastroenterology",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
       "pmid": "43154015",
       "headline": "Robotic rectal cancer surgery cuts complications and conversions compared to laparoscopy \u2014 but takes 39 minutes longer and doesn't clearly improve survival",
       "journal": "Journal of Gastrointestinal Surgery",
@@ -162,45 +447,6 @@
       ],
       "run_date": "2026-12-13",
       "category": "Gastroenterology",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43158598",
-      "headline": "Ultra-processed foods alone may not raise Crohn's risk \u2014 but your gut bacteria could change everything",
-      "journal": "Gut Microbes",
-      "pubdate": "2026 Dec 31",
-      "doi": "10.1080/19490976.2026.2773830",
-      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication / First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers followed 2,336 first-degree relatives (FDRs) of Crohn's disease patients enrolled in the prospective GEM Project cohort, using NOVA-classified food-frequency questionnaires to assess ultra-processed food (UPF) intake and linking it to gut microbiome, serum proteomics, metabolomics, intestinal permeability, and fecal calprotectin data. Overall, UPF intake was not associated with Crohn's disease development, but was associated with lower microbial diversity, higher Ruminococcus torques abundance, immune-activation proteomic signatures, and lower circulating antioxidants. Critically, an exploratory analysis found that among individuals harboring the bacterium Marvinbryantia in their gut, higher UPF intake was associated with a nearly 2.5-fold increased Crohn's risk (interaction HR = 2.47; 95% CI 1.49\u20134.09).",
-      "why_it_matters": "These findings suggest that the gut microbiome may act as a critical modifier of how ultra-processed foods influence Crohn's disease risk \u2014 meaning the same diet could carry meaningfully different consequences depending on a person's microbial makeup.",
-      "caveats": "observational design, self-reported dietary intake, exploratory interaction analysis (hypothesis-generating), short follow-up for some participants, microbiome data only (no clinical outcomes) for most biomarker analyses",
-      "fact_check_note": "",
-      "relevance_score": 9,
-      "relevance_score_reason": "Counterintuitive UPF-IBD null finding with microbiome-dependent risk modifier; large human prospective cohort.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good",
-          "headline": "Ultra-Processed Foods Might Not Raise Your Crohn's Risk \u2014 Unless You Have This Gut Bacteria",
-          "hook": "A major new study found that eating ultra-processed foods didn't increase Crohn's disease risk overall \u2014 but for people with a specific gut microbe, the risk nearly tripled.",
-          "pitch_angle": "Research tracking over 2,000 people with a family history of Crohn's disease found that the relationship between ultra-processed food and disease risk appears to depend heavily on which bacteria live in your gut. The finding points to a future where personalized dietary advice for IBD prevention might hinge on your microbiome profile."
-        },
-        {
-          "publication_type": "EatingWell",
-          "headline": "New Research Complicates the Ultra-Processed Food and Crohn's Connection",
-          "hook": "Scientists expected ultra-processed foods to predict Crohn's disease risk \u2014 but the answer turned out to be far more complicated, and your gut microbiome may be the deciding factor.",
-          "pitch_angle": "A prospective study of more than 2,300 people at elevated Crohn's risk found that UPF consumption alone didn't predict who developed the disease, but those with a particular gut bacterium (Marvinbryantia) faced significantly higher risk when eating more UPFs. The study adds a critical nuance to blanket advice about cutting ultra-processed foods for digestive health."
-        },
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "UPF Intake Predicts Multi-Omic Alterations but Not CD Incidence in GEM Cohort \u2014 Except in Marvinbryantia Carriers",
-          "hook": "In 2,336 first-degree relatives of Crohn's disease patients, ultra-processed food intake drove measurable proteomic and microbiome changes but failed to predict Crohn's incidence \u2014 unless patients harbored Marvinbryantia, which modified risk by 2.47-fold.",
-          "pitch_angle": "The GEM Project prospective cohort found that NOVA-classified UPF intake was associated with lower microbial diversity, elevated Ruminococcus torques, immune-activation proteomic signatures, and reduced antioxidant metabolites, but not with altered intestinal permeability or fecal calprotectin. An exploratory interaction analysis identified Marvinbryantia colonization as a potential microbiome modifier of UPF-associated Crohn's risk, suggesting future stratified prevention strategies in high-risk populations."
-        }
-      ],
-      "run_date": "2026-12-13",
-      "category": "Microbiology",
       "chunk": "2/2",
       "status": "new"
     },
@@ -514,33 +760,6 @@
       "run_date": "2026-12-12",
       "category": "Nutritional Sciences",
       "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43158723",
-      "headline": "Antibiotics for UTIs are disrupting the microbiome \u2014 and researchers say it's time to rethink treatment entirely",
-      "journal": "Archives of Microbiology",
-      "pubdate": "2026 Dec 9",
-      "doi": "10.1007/s00203-026-05322-6",
-      "groundbreaking": "Major dietary or microbiome implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "This narrative review examined the clinical challenges of managing urinary tract infections (UTIs), which predominantly affect women and are increasingly complicated by antibiotic resistance, biofilm formation, and recurrent infection cycles. The authors highlight that conventional oral antibiotics disrupt the commensal microbiome and may worsen long-term outcomes, and they evaluate emerging alternatives including intravesical (direct-to-bladder) drug delivery, mucoadhesive formulations, antibacterial ionic liquids, and antimicrobial peptides. No original patient or experimental data were generated; the review synthesizes existing literature to propose a framework for next-generation UTI treatment.",
-      "why_it_matters": "Because UTIs are among the most common infections in women and standard antibiotic treatment is associated with microbiome disruption and rising resistance, emerging localized therapies could offer a path to more targeted, microbiome-sparing treatment.",
-      "caveats": "observational design, small sample (N<100), microbiome data only (no clinical outcomes)",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Microbiome-UTI link relevant to women's health; review only, no new data.",
-      "pitch_angles": [
-        {
-          "publication_type": "Women's Health / Verywell Health / Everyday Health",
-          "headline": "Your UTI Antibiotic May Be Clearing the Infection \u2014 But Wrecking Your Microbiome in the Process",
-          "hook": "Every time you take antibiotics for a UTI, you may be disrupting the delicate microbial balance that helps protect you from the next one.",
-          "pitch_angle": "A new review highlights that standard oral antibiotics for urinary tract infections come with a hidden cost \u2014 microbiome disruption \u2014 and explores a pipeline of localized, microbiome-sparing alternatives like direct-to-bladder drug delivery and antimicrobial peptides. For the millions of women dealing with recurrent UTIs, these emerging approaches could eventually offer more targeted treatment with fewer systemic side effects."
-        }
-      ],
-      "run_date": "2026-12-11",
-      "category": "Microbiology",
-      "chunk": "1/2",
       "status": "new"
     },
     {
@@ -3699,33 +3918,6 @@
       ],
       "run_date": "2026-11-13",
       "category": "Nutritional Sciences",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "42986108",
-      "headline": "Wild birds carry far more antibiotic-resistance genes in their guts than farmed poultry \u2014 a finding with implications for how resistance spreads globally",
-      "journal": "mBio",
-      "pubdate": "2026 Nov 5",
-      "doi": "10.1128/mbio.02343-26",
-      "groundbreaking": "Counterintuitive finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Chinese researchers conducted a systematic review of metagenomic and metatranscriptomic sequencing data covering the gut microbiomes of 195 bird species, encompassing both wild birds and domesticated poultry. The review synthesized bacterial and viral taxa, antimicrobial resistance (AMR) gene diversity, and multidrug resistance patterns across species. Counterintuitively, wild birds \u2014 not antibiotic-treated poultry \u2014 harbored greater diversity of antimicrobial resistance types, raising questions about environmental reservoirs and migratory spread of resistance genes.",
-      "why_it_matters": "Wild birds may serve as underappreciated global vectors for antibiotic-resistance genes, suggesting that AMR surveillance focused mainly on livestock and clinical settings could be missing a significant environmental pathway.",
-      "caveats": "animal study, review article (no primary data), microbiome data only (no clinical outcomes), 16S and shotgun metagenomics methods pooled across studies with varying protocols",
-      "fact_check_note": "",
-      "relevance_score": 4,
-      "relevance_score_reason": "Counterintuitive AMR finding but animal/review only; no human or clinical data.",
-      "pitch_angles": [
-        {
-          "publication_type": "The Atlantic",
-          "headline": "Wild Birds, Not Factory Farms, May Be the Bigger Source of Antibiotic-Resistance Spread",
-          "hook": "A sweeping genomic review of 195 bird species finds that wild birds carry more diverse antibiotic-resistance genes in their guts than commercially raised poultry \u2014 upending a common assumption about where resistance originates.",
-          "pitch_angle": "While most antibiotic-resistance concerns focus on livestock given heavy agricultural antibiotic use, a new mBio review of avian gut metagenomics suggests wild birds are carrying \u2014 and potentially spreading \u2014 a broader arsenal of resistance genes as they migrate across continents. The finding points to a gap in global AMR surveillance that rarely tracks environmental wildlife reservoirs."
-        }
-      ],
-      "run_date": "2026-11-12",
-      "category": "Microbiology",
       "chunk": "2/2",
       "status": "new"
     },
