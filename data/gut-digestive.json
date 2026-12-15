@@ -1,32 +1,479 @@
 {
-  "last_updated": "2026-12-14T01:42:47.098477+00:00",
-  "total_studies": 558,
-  "new_this_run": 9,
+  "last_updated": "2026-12-15T07:29:24.296147+00:00",
+  "total_studies": 568,
+  "new_this_run": 13,
   "studies": [
     {
       "pmid": "43160373",
-      "headline": "A Simple Blood Test Taken Before and After Chemo May Predict Which Stomach Cancer Patients Relapse Within a Year",
+      "headline": "A simple blood test pattern before stomach cancer surgery may predict who will relapse within a year",
       "journal": "Journal of Gastrointestinal Surgery",
       "pubdate": "2026 Dec 9",
       "doi": "10.1016/j.gassur.2026.102701",
-      "groundbreaking": "Counterintuitive finding",
+      "groundbreaking": "Major dietary or microbiome implication",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers analyzed paired CEA and CA 19-9 tumor marker measurements \u2014 taken before and after neoadjuvant therapy \u2014 in 524 patients with locally advanced gastric cancer at a primary center and 246 patients at an external center, all of whom underwent R0 gastrectomy. Patients whose markers remained persistently abnormal across the neoadjuvant period had an adjusted first-year recurrence or death risk of ~30% (primary cohort) and ~37% (external cohort), compared to ~14% and ~17% for those whose markers normalized. The risk difference between persistent abnormality and normalization was approximately 15\u201320 percentage points across both cohorts.",
-      "why_it_matters": "Tracking how routine tumor markers shift \u2014 not just their absolute values \u2014 during pre-surgery chemotherapy may help identify gastric cancer patients at the highest near-term risk of recurrence, potentially informing more personalized post-surgery monitoring strategies.",
-      "caveats": "observational design, retrospective, single-country (China), self-selected patient population undergoing neoadjuvant therapy",
+      "summary": "Researchers retrospectively analyzed 524 patients (primary cohort) and 246 patients (external cohort) with locally advanced gastric cancer who underwent neoadjuvant therapy followed by R0 gastrectomy, tracking how CEA and CA19-9 tumor marker levels changed between pre- and post-neoadjuvant assessment. Patients whose markers remained persistently abnormal faced an adjusted first-year oncological failure risk of roughly 30\u201337%, compared with about 14\u201317% for those whose markers normalized. The adjusted risk difference between persistent abnormality and normalization was approximately 15\u201320 percentage points across both cohorts.",
+      "why_it_matters": "Tracking routine tumor marker trajectories through neoadjuvant therapy could help clinicians identify gastric cancer patients at highest risk of early relapse and potentially enrich future trials of intensified postoperative strategies.",
+      "caveats": "observational design, retrospective cohort, single-center primary cohort, two-center total, China-based population, self-reported dietary intake not applicable",
       "fact_check_note": "",
       "relevance_score": 5,
-      "relevance_score_reason": "Clinically relevant gastric cancer finding; retrospective, China-based, no microbiome/diet angle.",
+      "relevance_score_reason": "Clinically relevant gastric cancer finding but narrow surgical oncology scope; limited diet or microbiome angle.",
       "pitch_angles": [
         {
           "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "Tumor Marker Trajectory During Neoadjuvant Chemo Flags Stomach Cancer Patients at High Risk of Early Relapse",
-          "hook": "Patients with locally advanced gastric cancer whose CEA and CA 19-9 levels stay elevated throughout neoadjuvant chemotherapy face roughly double the first-year recurrence risk of those whose markers normalize.",
-          "pitch_angle": "This two-center retrospective study of 770 patients suggests that tracking the direction of change \u2014 not just the final value \u2014 in routine pre-surgical blood markers could serve as a practical enrichment tool for trials of risk-adapted post-operative strategies."
+          "headline": "Tumor Marker Trajectory Through Neoadjuvant Therapy Flags Gastric Cancer Patients at High Risk of First-Year Relapse",
+          "hook": "Patients whose CEA and CA19-9 stayed elevated after neoadjuvant chemotherapy faced roughly double the first-year recurrence risk of those whose markers normalized \u2014 suggesting a simple, already-available test could reshape postoperative surveillance.",
+          "pitch_angle": "In a two-cohort retrospective study of 770 patients, persistent tumor marker abnormality was associated with a 15\u201320 percentage point higher adjusted risk of recurrence or death within 12 months of R0 gastrectomy compared with normalization. The authors propose that this marker transition could serve as an enrichment criterion for trials testing risk-adapted postoperative regimens in locally advanced gastric cancer."
         }
       ],
-      "run_date": "2026-12-14",
+      "run_date": "2026-12-15",
       "category": "Gastroenterology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43161064",
+      "headline": "Identifying each IBD patient's unique 'bad actor' gut bacteria could unlock a new era of precision therapy, researchers propose",
+      "journal": "Gut",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1136/gutjnl-2026-340857",
+      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a perspective piece, researchers from The Chinese University of Hong Kong propose a framework for identifying patient-specific pathobionts \u2014 opportunistic gut bacteria that may drive inflammation \u2014 in inflammatory bowel disease (IBD), and argue this approach could enable precision microbiome-targeted therapies. The authors draw on existing microbiome research to argue that IBD is not driven by a single universal dysbiosis but by individual-specific microbial culprits, and that future therapy should target these personalized pathobionts rather than applying one-size-fits-all interventions. No new primary data are presented; this is a conceptual perspective/editorial.",
+      "why_it_matters": "If IBD is partly driven by individual-specific pathobionts rather than a universal microbial pattern, the microbiome field may need to fundamentally shift from population-level to patient-level diagnostic and therapeutic strategies.",
+      "caveats": "No primary data \u2014 perspective/editorial only, microbiome data only (no clinical outcomes), no sample size applicable",
+      "fact_check_note": "This is a perspective/commentary, not a primary research study. The conflict of interest disclosure is notable: SCN is co-founder and shareholder of GenieBiome Holdings Limited and MicroSigx Diagnostic Holdings Limited, and holds patents covering therapeutic and diagnostic use of the microbiome \u2014 directly relevant to the framework proposed.",
+      "relevance_score": 6,
+      "relevance_score_reason": "IBD-microbiome precision therapy framing is timely and high-interest; no original data, industry COI noted.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Atlantic",
+          "headline": "Your Gut's 'Bad Actor' Bacteria May Be Unique to You \u2014 and That Changes Everything About IBD Treatment",
+          "hook": "Scientists are proposing that inflammatory bowel disease isn't driven by one universal microbiome problem, but by a different bacterial culprit in every patient \u2014 a shift that could upend how we diagnose and treat IBD.",
+          "pitch_angle": "Researchers argue that decades of searching for a single IBD-causing dysbiosis have missed the point: each patient may harbor their own pathobiont that triggers and sustains intestinal inflammation. If validated, this 'precision microbiome' framework could transform IBD care from blunt interventions to individually tailored microbial therapies \u2014 though the idea remains theoretical and the researchers have financial ties to companies commercializing microbiome diagnostics."
+        },
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Patient-Specific Pathobionts May Be the Key to Precision IBD Therapy, Hong Kong Team Argues",
+          "hook": "A new conceptual framework from CUHK proposes that identifying the individual microbial 'culprit' driving each IBD patient's disease could replace current population-level microbiome approaches.",
+          "pitch_angle": "The perspective outlines a roadmap from pathobiont identification to targeted therapy in IBD, challenging the assumption that a universal dysbiosis signature underlies the disease. Clinicians should note that the lead author has significant financial interests in microbiome diagnostics companies, and no primary clinical data are presented to validate the framework."
+        }
+      ],
+      "run_date": "2026-12-15",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43161063",
+      "headline": "Decades-old classification of chronic hepatitis B may be misleading millions of patients worldwide, experts argue",
+      "journal": "Gut",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1136/gutjnl-2026-340901",
+      "groundbreaking": "Overturns prior research / Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a commentary responding to the KASL-EALA 2026 guideline, two hepatology experts argue that the longstanding model for classifying the natural history of chronic hepatitis B (CHB) is outdated and fails to capture the true complexity of disease progression. The authors contend that traditional phase-based classifications \u2014 including terms like 'immune-tolerant' \u2014 are scientifically misleading and have led to undertreament of significant patient subgroups. No new primary data are presented; this is a perspective/editorial piece drawing on existing evidence and new guideline recommendations.",
+      "why_it_matters": "If the natural history model underpinning chronic hepatitis B guidelines is fundamentally flawed, millions of people globally may be misclassified and denied timely antiviral treatment.",
+      "caveats": "No primary data \u2014 editorial/commentary only, no sample size applicable",
+      "fact_check_note": "This is an editorial/commentary, not a primary research study. No participant data or original findings; summary reflects the authors' argument as stated.",
+      "relevance_score": 5,
+      "relevance_score_reason": "Clinically significant hepatology debate; no original data, limited general audience appeal.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "It's Time to Retire the 'Immune-Tolerant' Phase: Experts Call for Rethinking Hepatitis B Natural History",
+          "hook": "Two leading hepatologists argue the decades-old framework for staging chronic hepatitis B is scientifically outdated and may be causing real harm by discouraging early treatment.",
+          "pitch_angle": "Drawing on the new KASL-EALA 2026 guideline, Kennedy and Zoulim make the case that phase-based classifications fail patients \u2014 particularly those previously labeled 'immune-tolerant' who may actually have active liver damage. The commentary signals a potential paradigm shift in how chronic HBV is monitored and treated worldwide."
+        }
+      ],
+      "run_date": "2026-12-15",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43158631",
+      "headline": "Every Beer Tested Had Pesticide Residues \u2014 But Craft Ales and Lagers Show Surprisingly Different Chemical Fingerprints",
+      "journal": "Food Additives & Contaminants. Part A",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1080/19440049.2026.2765938",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers screened 120 commercially available Czech beers for 68 pesticides using LC-MS/MS, dividing samples equally among macro-breweries, craft lager producers, and craft ale breweries. Every single beer contained at least one pesticide residue, with 19 compounds detected in total; 97% of concentrations were below 10 \u00b5g/L. Craft ales showed a strikingly different residue profile from lagers \u2014 lower in common fungicides but higher in certain insecticides \u2014 suggesting beer's pesticide fingerprint may trace the geographic origin of its hops.",
+      "why_it_matters": "The finding that craft ales and lagers carry chemically distinct pesticide profiles suggests that what goes into your beer glass is shaped by hop-farming geography, raising questions about agricultural chemical exposure through everyday beverages.",
+      "caveats": "single-center, single country (Czech Republic) \u2014 findings may not generalize to US or global beer markets, concentrations largely below regulatory thresholds",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Interesting food-safety finding but no gut-health or microbiome outcome measured.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / General health",
+          "headline": "Every Beer Tested Contained Pesticide Residues \u2014 Here's What That Actually Means",
+          "hook": "A new survey found pesticide residues in 100% of beers tested, but the chemicals varied dramatically depending on whether the beer was a craft ale or a lager.",
+          "pitch_angle": "Researchers found that craft ales and lagers carry entirely different pesticide fingerprints tied to how and where their hops were grown; while concentrations were largely below regulatory limits, the findings raise fresh questions about everyday chemical exposures through popular beverages."
+        }
+      ],
+      "run_date": "2026-12-15",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43160425",
+      "headline": "Ultra-Processed Foods Are Linked to Faster Biological Aging at the DNA Level \u2014 and Not All UPFs Age You Equally",
+      "journal": "Journal of the Academy of Nutrition and Dietetics",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1016/j.jand.2026.156955",
+      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Using data from 1,769 middle-aged and older U.S. adults in the Health and Retirement Study (mean age 70.7), researchers used linear regression to examine associations between ultra-processed food (UPF) consumption \u2014 assessed via food frequency questionnaire \u2014 and five validated epigenetic aging clocks (Horvath, Garagnani, PhenoAge, GrimAge2, DunedinPACE). Total UPF intake was associated with higher GrimAge2 (mortality-risk clock) and faster DunedinPACE (rate of physiological aging), while UPF animal products were linked to accelerated scores across four of five clocks. Notably, UPF dairy yogurt was associated with slower DunedinPACE, suggesting not all ultra-processed foods affect epigenetic aging the same way.",
+      "why_it_matters": "The finding that specific UPF categories \u2014 especially ultra-processed animal products and beverages \u2014 are linked to faster biological aging at the epigenetic level, while UPF yogurt shows the opposite pattern, adds molecular-level nuance to public health messaging about processed food and aging.",
+      "caveats": "observational design, cross-sectional (no causal inference), self-reported dietary intake (food frequency questionnaire), older adult sample only (may not generalize to younger adults), no gut microbiome data collected",
+      "fact_check_note": "",
+      "relevance_score": 8,
+      "relevance_score_reason": "Large U.S. cohort, UPF-aging link, counterintuitive yogurt finding, systemic aging outcome.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Women's Health",
+          "headline": "Ultra-Processed Foods Are Aging You Faster at the DNA Level \u2014 But One Surprising Category May Do the Opposite",
+          "hook": "A new study of nearly 1,800 older Americans found that eating more ultra-processed foods was linked to faster biological aging at the epigenetic level \u2014 but ultra-processed yogurt was associated with the reverse.",
+          "pitch_angle": "Using five validated epigenetic aging clocks, researchers found that total UPF consumption and ultra-processed animal products were most strongly linked to accelerated biological aging, while UPF dairy yogurt showed a protective association \u2014 a nuance that complicates blanket 'avoid all processed food' messaging and suggests fermentation or live cultures may matter."
+        },
+        {
+          "publication_type": "The Atlantic / General health",
+          "headline": "Ultra-Processed Food Doesn't Just Make You Sick \u2014 It May Literally Speed Up How Fast You Age",
+          "hook": "Scientists can now measure biological aging at the level of DNA methylation, and a new study suggests what you eat is written into your cells \u2014 with ultra-processed foods accelerating the clock.",
+          "pitch_angle": "By linking dietary data from a nationally representative U.S. cohort to five epigenetic aging clocks, researchers found that ultra-processed animal products and beverages consistently predicted faster physiological aging \u2014 raising the stakes of the ultra-processed food debate beyond weight and metabolic disease to the molecular machinery of aging itself."
+        },
+        {
+          "publication_type": "EatingWell / Everyday Health",
+          "headline": "New Research Links Ultra-Processed Foods to Faster Aging \u2014 But the Type of UPF You Eat Matters",
+          "hook": "Not all ultra-processed foods age your cells at the same rate: a large study found processed meats and sugary drinks were linked to faster biological aging, while ultra-processed yogurt was tied to slower aging.",
+          "pitch_angle": "Analyzing epigenetic data from nearly 1,800 Americans, researchers found that the category of ultra-processed food matters \u2014 ultra-processed animal products and beverages were most strongly linked to accelerated epigenetic aging, while yogurt showed the opposite pattern, hinting that live cultures or fermentation may partially offset the harms of heavy processing."
+        }
+      ],
+      "run_date": "2026-12-15",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43152454",
+      "headline": "The Timing of Pumping Matters: Preterm Breast Milk Changes Nutritionally from Morning to Evening",
+      "journal": "Breastfeeding Medicine",
+      "pubdate": "2026 Dec 8",
+      "doi": "10.1177/15568253261513653",
+      "groundbreaking": "Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a prospective cohort study of 27 mothers of preterm infants in a Thai NICU, researchers collected 246 paired morning and evening expressed breast milk samples across the first 28 days of lactation and analyzed macronutrients using mid-infrared spectroscopy. Carbohydrate content was significantly higher in evening samples than morning samples, protein declined steadily over the month, and fat remained relatively stable after the colostrum phase. Pumping method also mattered: manual and electric pumps were associated with higher carbohydrate and lower protein content compared to hand expression.",
+      "why_it_matters": "For the most vulnerable infants \u2014 premature babies in the NICU \u2014 understanding when and how milk is expressed could inform fortification strategies to meet precise nutritional targets.",
+      "caveats": "small sample (N<100), single-center, short follow-up, observational design",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Clinically relevant neonatal nutrition finding; small single-center sample limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Verywell Health / Everyday Health",
+          "headline": "If You're Pumping for a Preemie, the Time of Day Changes What's in Your Milk",
+          "hook": "A new study found that breast milk expressed in the evening contains more carbohydrates than morning milk \u2014 a difference that could matter enormously for premature infants in intensive care.",
+          "pitch_angle": "Researchers tracked the nutritional composition of preterm breast milk over a baby's first month and found meaningful diurnal and longitudinal shifts, including a steady protein decline and an evening carbohydrate rise. These findings suggest that point-of-care milk analysis and timing-aware fortification protocols could help ensure the most fragile infants get what they need."
+        }
+      ],
+      "run_date": "2026-12-15",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43152909",
+      "headline": "Adding immune checkpoint drugs to chemo improves survival in advanced stomach cancer \u2014 and the evidence now clears the statistical bar",
+      "journal": "Journal of Gastrointestinal Cancer",
+      "pubdate": "2026 Dec 8",
+      "doi": "10.1007/s12029-026-01636-2",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a systematic review and meta-analysis of six phase III RCTs (6,010 patients) comparing PD-1/PD-L1 inhibitors plus chemotherapy versus chemotherapy alone as first-line treatment for advanced HER2-negative gastric or gastroesophageal junction adenocarcinoma. Adding an immune checkpoint inhibitor reduced the risk of death (HR 0.79) and disease progression (HR 0.74) and increased objective response rate by about 10 percentage points. Trial sequential analysis confirmed the required information size for overall survival was exceeded, strengthening confidence in the conclusion; however, grade \u22653 colitis and pneumonitis appeared more frequently with the immunotherapy regimen.",
+      "why_it_matters": "For patients with one of the most lethal GI cancers, this pooled evidence suggests combining immunotherapy with standard chemotherapy meaningfully extends survival without significantly worsening blood-count toxicities, though immune-related side effects warrant close monitoring.",
+      "caveats": "secondary analysis, trial-level (not individual patient) data, heterogeneity in PD-L1 cut-offs across trials, pneumonitis estimate based on only 2 trials and 17 events",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Important oncology finding but limited gut-health/diet/microbiome everyday relevance for target readership.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Meta-Analysis Confirms Survival Benefit of Adding PD-1/PD-L1 Inhibitors to First-Line Chemo in Advanced HER2-Negative Gastric Cancer",
+          "hook": "A pooled analysis of six phase III trials now clears the statistical bar for overall survival benefit, putting immune checkpoint therapy on firmer footing for advanced stomach cancer.",
+          "pitch_angle": "The meta-analysis of 6,010 patients found that adding a PD-1/PD-L1 inhibitor to first-line chemotherapy reduced the risk of death by roughly 21% and disease progression by 26%, with trial sequential analysis confirming the evidence base is sufficient. Clinicians should note that grade \u22653 colitis and pneumonitis occurred more frequently with immunotherapy, underscoring the need for vigilant immune-related adverse event monitoring."
+        }
+      ],
+      "run_date": "2026-12-15",
+      "category": "Gastroenterology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43154217",
+      "headline": "Liver cancer treatment has quietly entered a new era \u2014 and surgery's role is being rewritten",
+      "journal": "Clinical Gastroenterology and Hepatology",
+      "pubdate": "2026 Dec 8",
+      "doi": "10.1016/j.cgh.2026.12.003",
+      "groundbreaking": "Overturns prior research",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a comprehensive clinical review, three hepatologists synthesize the rapidly evolving treatment landscape for hepatocellular carcinoma (HCC), noting that curative-intent options \u2014 historically limited to early-stage disease \u2014 are now being extended to some patients with intermediate or advanced tumors. The review highlights that immune checkpoint inhibitor combinations now achieve objective responses in up to 40% of patients with advanced HCC, with median survival approaching two years, and that selected patients beyond traditional Milan Criteria for liver transplantation can achieve acceptable outcomes after downstaging. This is a narrative review, not a primary data study; no new N is applicable.",
+      "why_it_matters": "For the growing number of people diagnosed with liver cancer at advanced stages, the expansion of curative-intent options and dramatically improved systemic therapy survival figures represent a meaningful shift in what outcomes may be possible.",
+      "caveats": "No primary data \u2014 narrative review only, no sample size applicable",
+      "fact_check_note": "This is a clinical narrative review, not a primary research study. The 40% objective response rate and ~2-year median survival figures are cited from existing trial data synthesized in the review.",
+      "relevance_score": 5,
+      "relevance_score_reason": "Clinically important HCC review; no original data, limited microbiome/diet angle.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Beyond Milan: Immune Checkpoint Inhibitors and Expanded Curative Options Are Redefining HCC Management",
+          "hook": "A new comprehensive review reveals that liver cancer treatment has undergone a quiet revolution \u2014 with immune checkpoint inhibitors delivering 40% response rates and curative surgery now reaching patients once considered ineligible.",
+          "pitch_angle": "The review maps how tumor downstaging, expanded transplant criteria, and immune checkpoint inhibitor combinations are collectively moving the goalposts for hepatocellular carcinoma, with median survival in advanced disease approaching two years. Clinicians are urged to embrace multidisciplinary frameworks \u2014 including the new CUSE decision-making structure \u2014 to navigate increasingly complex, individualized treatment decisions."
+        }
+      ],
+      "run_date": "2026-12-15",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43180767",
+      "headline": "AI-assisted liver cancer imaging looks promising \u2014 but every study testing it so far has been done in China and none have been validated prospectively",
+      "journal": "Journal of Hepatocellular Carcinoma",
+      "pubdate": "2026 Dec 8",
+      "doi": "10.2147/JHC.S654347",
+      "groundbreaking": "",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a scoping review and critical methodological appraisal of 36 studies (65\u2013978 patients each) evaluating habitat imaging \u2014 a computational technique that maps spatial heterogeneity within tumors using CT or MRI \u2014 for predicting treatment response, recurrence, and survival in hepatocellular carcinoma (HCC). All 36 studies were conducted in China, nearly all were retrospective, and none included a prospectively tested, locked predictive model. Median methodological quality scores were low-to-moderate, and most studies did not demonstrate that habitat imaging added value beyond simpler clinical or whole-tumor radiomics models.",
+      "why_it_matters": "Habitat imaging could one day help oncologists personalize liver cancer treatment decisions using routine scans, but the current evidence base \u2014 entirely retrospective, single-country, and methodologically inconsistent \u2014 is not ready to support clinical use.",
+      "caveats": "observational design, retrospective cohort, all studies from China (potential generalizability concern), no prospective validation, high risk of bias in most included models, scoping review not systematic meta-analysis",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Liver cancer imaging review; no diet, microbiome, or digestive health angle for target readership.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Habitat Imaging for Liver Cancer Prognosis Remains a Research Tool, Not a Clinical One \u2014 Scoping Review Identifies Critical Gaps",
+          "hook": "A rigorous appraisal of 36 habitat-imaging studies in hepatocellular carcinoma found that despite promising accuracy claims, not a single study prospectively validated a locked predictive model \u2014 and all were conducted in China.",
+          "pitch_angle": "The review found that most habitat-imaging models for HCC were at high or unclear risk of bias in performance evaluation, and few demonstrated incremental value over existing clinical or radiomics approaches. Standardized habitat construction, multicenter prospective validation, and head-to-head comparison with current clinical tools are prerequisites before this technique can move toward clinical translation."
+        }
+      ],
+      "run_date": "2026-12-15",
+      "category": "Gastroenterology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43156113",
+      "headline": "An Obscure Plant Compound Modestly Lowers Blood Pressure in a Small Rigorous Trial \u2014 But the Results Are Barely Statistically Significant",
+      "journal": "Journal of Dietary Supplements",
+      "pubdate": "2026 Dec 8",
+      "doi": "10.1080/19390211.2026.2768193",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a single-center, randomized, double-blind, placebo-controlled trial, 68 Japanese adults with mildly elevated systolic blood pressure (130\u2013139 mmHg) took either 200 mg/day of monoglucosyl rutin (MR) \u2014 a water-soluble rutin derivative \u2014 or placebo for 12 weeks. Systolic blood pressure at 12 weeks was 6.3 mmHg lower in the MR group than the placebo group (95% CI: \u221212.2 to \u22120.3 mmHg; p = .039). No significant effects were found on diastolic blood pressure or other secondary outcomes, and the authors caution that borderline statistical significance limits interpretation.",
+      "why_it_matters": "This small trial adds early human evidence that a modified form of the flavonoid rutin may modestly reduce elevated blood pressure without adverse effects, though the marginal p-value and single-center design mean results need replication before drawing conclusions.",
+      "caveats": "small sample (N<100), single-center, single ethnic population (Japanese adults), borderline statistical significance (p=.039), industry funding (Toyo Sugar Refining / WELLNEO SUGAR Co., Ltd.), short follow-up (12 weeks), no gut or microbiome outcomes measured",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "RCT design; small N, industry-funded, no gut outcome, borderline significance.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / General health",
+          "headline": "Could a Little-Known Flavonoid Supplement Help Lower Blood Pressure? Early Trial Offers Cautious Hope",
+          "hook": "A new placebo-controlled trial found that a water-soluble form of rutin \u2014 a plant compound found in buckwheat and citrus \u2014 reduced systolic blood pressure by about 6 points in adults with mildly elevated readings.",
+          "pitch_angle": "The 12-week study in 68 Japanese adults is one of the first human RCTs of monoglucosyl rutin for blood pressure, but the borderline statistical significance, small sample, and industry funding mean the finding should be treated as preliminary hypothesis-generating evidence rather than a treatment recommendation."
+        }
+      ],
+      "run_date": "2026-12-15",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43158598",
+      "headline": "Ultra-Processed Food Alone May Not Raise Crohn's Disease Risk \u2014 Unless Your Gut Already Has a Specific Microbe",
+      "journal": "Gut Microbes",
+      "pubdate": "2026 Dec 31",
+      "doi": "10.1080/19490976.2026.2773830",
+      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers analyzed prospective data from 2,336 first-degree relatives (FDRs) of Crohn's disease patients enrolled in the GEM Project cohort (53% female, median age 18), quantifying ultra-processed food (UPF) intake via NOVA-classified food-frequency questionnaires and profiling gut microbiome, intestinal permeability, fecal calprotectin, serum proteomics, and metabolomics. Overall, UPF intake was not associated with Crohn's disease development, but was linked to lower microbial diversity, higher Ruminococcus torques abundance, immune activation proteomics signatures, and lower antioxidant metabolites. In an exploratory analysis, individuals who harbored Marvinbryantia in their gut microbiome showed a 2.47-fold higher Crohn's disease risk with higher UPF intake (interaction HR = 2.47; 95% CI 1.49\u20134.09).",
+      "why_it_matters": "This large prospective study suggests that the relationship between ultra-processed food and Crohn's disease risk may not be universal \u2014 your gut microbiome composition could determine whether what you eat actually raises your disease risk.",
+      "caveats": "observational design, self-reported dietary intake, 16S sequencing-based microbiome data, Marvinbryantia interaction is exploratory and hypothesis-generating, short follow-up for a low-incidence outcome, no causal inference possible",
+      "fact_check_note": "",
+      "relevance_score": 9,
+      "relevance_score_reason": "High-relevance: UPF + IBD + microbiome + large prospective human cohort with multi-omic data.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Atlantic",
+          "headline": "Ultra-Processed Food Doesn't Raise Crohn's Risk for Everyone \u2014 Your Microbiome May Be the Deciding Factor",
+          "hook": "A large prospective study found that eating lots of ultra-processed food didn't increase Crohn's disease risk overall \u2014 but if your gut contained one specific microbe, the risk more than doubled.",
+          "pitch_angle": "Tracking 2,336 people genetically predisposed to Crohn's disease, researchers found that blanket warnings about ultra-processed food may be too simple: the microbiome appears to act as an effect modifier, with the presence of Marvinbryantia dramatically amplifying dietary risk. The finding reframes the ultra-processed food conversation \u2014 from a universal dietary villain to a hazard that may only matter in the context of your individual gut ecosystem."
+        },
+        {
+          "publication_type": "EatingWell",
+          "headline": "New Research Suggests Your Gut Bacteria \u2014 Not Just Your Diet \u2014 May Determine Whether Ultra-Processed Foods Are Dangerous",
+          "hook": "Eating lots of ultra-processed food didn't raise Crohn's disease risk in a large study of high-risk individuals \u2014 unless their gut harbored a specific bacterial species.",
+          "pitch_angle": "In a prospective cohort of over 2,300 first-degree relatives of Crohn's patients, researchers found that UPF consumption was linked to lower gut microbial diversity and signs of immune activation, but not to Crohn's disease development overall. An exploratory finding suggests that people whose guts already contain the bacterium Marvinbryantia may face a substantially higher Crohn's risk when eating more ultra-processed foods \u2014 pointing to personalized dietary guidance as a future frontier."
+        },
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "UPF Intake Associates With Multi-Omic Alterations but Not CD Incidence \u2014 Except in Marvinbryantia Carriers",
+          "hook": "A prospective multi-omic study of Crohn's disease-susceptible individuals found no overall association between ultra-processed food intake and disease development, but identified a microbiome-dependent interaction that more than doubled risk.",
+          "pitch_angle": "In 2,336 FDRs from the GEM Project cohort, UPF consumption was associated with reduced microbial diversity, elevated Ruminococcus torques, proteomic signatures of immune activation and tissue remodeling, and reduced antioxidant metabolites \u2014 but not with altered intestinal permeability or fecal calprotectin, nor with CD incidence. An exploratory interaction analysis found that FDRs harboring Marvinbryantia in their microbiome had a 2.47-fold higher CD risk with higher UPF intake, suggesting microbiome stratification may be essential for understanding diet-disease relationships in IBD-susceptible populations."
+        }
+      ],
+      "run_date": "2026-12-15",
+      "category": "Microbiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43187395",
+      "headline": "First liver decompensation event reshapes survival odds more than any static baseline measure, large meta-analysis finds",
+      "journal": "Gut",
+      "pubdate": "2026 Dec 14",
+      "doi": "10.1136/gutjnl-2026-338272",
+      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted an individual participant data meta-analysis pooling data from multiple international cohorts of patients with compensated advanced chronic liver disease (cACLD) to evaluate first decompensation as a time-updated, dynamic predictor of survival rather than a static baseline marker. The study found that the occurrence of a first decompensation event substantially and dynamically recalibrates survival prognosis in cACLD patients, outperforming static baseline predictors. This suggests that clinical surveillance and risk stratification should be continuously updated after each decompensation event rather than relying solely on initial disease staging.",
+      "why_it_matters": "For clinicians and patients managing chronic liver disease, this finding suggests that survival risk is not fixed at diagnosis \u2014 it must be reassessed each time a major complication occurs.",
+      "caveats": "observational design, secondary analysis, multicenter but retrospective cohort data likely included",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Important hepatology finding; limited everyday diet/microbiome relevance for general health audience.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Dynamic Risk Reassessment After First Liver Decompensation May Outperform Static Staging in cACLD",
+          "hook": "A large individual participant data meta-analysis finds that first decompensation should trigger a full reset of survival risk estimates in compensated advanced chronic liver disease.",
+          "pitch_angle": "Pooling international cohort data, researchers show that first decompensation functions as a powerful, time-updated predictor of mortality \u2014 suggesting static baseline scores alone are insufficient for ongoing prognostication. The finding has direct implications for how hepatologists monitor and counsel patients after each clinical turning point."
+        }
+      ],
+      "run_date": "2026-12-15",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43183141",
+      "headline": "Combining two simple fluid tests catches nearly all tuberculosis cases that standard methods miss in the pleural space",
+      "journal": "Microbiology Spectrum",
+      "pubdate": "2026 Dec 14",
+      "doi": "10.1128/spectrum.01796-26",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a cross-sectional study of 233 patients with pleural effusion in Brazil (99 with pleural tuberculosis, 134 without), researchers evaluated the diagnostic accuracy of lateral-flow lipoarabinomannan (LF-LAM) in pleural fluid alone and combined with adenosine deaminase (ADA) testing. When both tests were required to be positive ('AND' rule), specificity reached 99.2% with a positive predictive value of 97.1%; using an 'OR' rule raised sensitivity to 85.7%. Notably, pleural fluid LF-LAM identified 13.2% of TB cases missed by standard methods including ADA alone.",
+      "why_it_matters": "A rapid, low-tech dual-biomarker approach could enable faster and more accurate tuberculosis diagnosis in resource-limited, high-burden settings where advanced microbiological tools are unavailable.",
+      "caveats": "observational design, single-center",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Clinically meaningful TB diagnostic finding; no gut health or microbiome relevance for target readership.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Dual-Biomarker Strategy Boosts Pleural TB Detection Where It's Needed Most",
+          "hook": "Combining two readily available pleural fluid tests achieved 99.2% specificity for tuberculosis and caught cases that standard diagnostics \u2014 including the widely used ADA test \u2014 routinely missed.",
+          "pitch_angle": "This Brazilian cross-sectional study (N=233) suggests that pairing lateral-flow LAM with adenosine deaminase testing in pleural fluid could meaningfully improve diagnostic accuracy for extrapulmonary TB in high-burden, resource-limited settings. The approach is rapid, minimally invasive, and feasible without specialized laboratory infrastructure."
+        }
+      ],
+      "run_date": "2026-12-15",
+      "category": "Microbiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43181459",
+      "headline": "Teens Are Out-Influencing Parents on Junk Food Choices \u2014 and Home Cooking Isn't the Safe Haven Parents Think",
+      "journal": "Public Health Nutrition",
+      "pubdate": "2026 Dec 14",
+      "doi": "10.1017/S1368980026104224",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Using focus group discussions with 23 adolescent girls and 22 women caregivers in Soweto, South Africa, researchers explored food and nutrition literacy around ultra-processed foods (UPFs). Most participants could not distinguish UPFs from processed foods, adolescents prioritized taste and peer/social media influence over nutrition, and caregivers felt powerless despite viewing UPFs as a symbol of modern food system decline. A counterintuitive finding was that assembling UPF components at home blurred the assumption that home-cooked food is inherently healthier than commercially prepared food.",
+      "why_it_matters": "The finding that home assembly of ultra-processed ingredients erodes the perceived health advantage of home cooking challenges a common public health message and points to the need for structural rather than purely educational interventions.",
+      "caveats": "small sample (N<100), observational design, single-center, qualitative only \u2014 no dietary intake or health outcomes measured",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "UPF topic bonus; counterintuitive home-cooking finding; qualitative small sample limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Atlantic / General health",
+          "headline": "Home Cooking Can't Save Us From Ultra-Processed Food Anymore",
+          "hook": "A new study from South Africa found that families are assembling meals from ultra-processed ingredients at home \u2014 eroding the long-held belief that cooking at home automatically means eating better.",
+          "pitch_angle": "Researchers found that adolescents in urban Soweto are actively reshaping household food choices through social media and peer pressure, while caregivers feel structurally trapped by the food environment. The blurring of 'home-cooked' and 'ultra-processed' has implications for how public health campaigns frame dietary advice globally."
+        },
+        {
+          "publication_type": "Well+Good / Women's Health",
+          "headline": "Your Kids Are Deciding What Ultra-Processed Food Enters Your Home \u2014 and Parents Feel Powerless",
+          "hook": "New research suggests adolescents \u2014 not parents \u2014 are increasingly driving ultra-processed food purchases, using social media and peer influence to reshape family eating habits.",
+          "pitch_angle": "A qualitative study of South African mothers and teen girls found that traditional caregiver control over household food has eroded in the face of marketing, social media, and peer networks. Experts say individual nutrition education isn't enough \u2014 structural fixes like marketing restrictions and school food environments are needed."
+        }
+      ],
+      "run_date": "2026-12-15",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43171024",
+      "headline": "Probiotics Failed to Beat Placebo for Kids' Cold Symptoms \u2014 But Helped Clear Phlegm and Lifted Mood",
+      "journal": "European Journal of Nutrition",
+      "pubdate": "2026 Dec 11",
+      "doi": "10.1007/s00394-026-04182-6",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a randomized, double-blind, placebo-controlled trial of 114 children aged 3 months to 6 years with mild-to-moderate upper respiratory tract infection (URTI), children received either Lacticaseibacillus rhamnosus CRL1505 and Bifidobacterium breve M-16V or placebo for 14 days; per-protocol analysis included 100 children (50 per group). The primary endpoint \u2014 change in total respiratory symptom score \u2014 showed no statistically significant difference between groups (adjusted mean difference \u22120.06, 95% CI \u22121.80 to 1.67; P=0.943). However, responder analyses found higher rates of phlegm improvement (46% vs. 20%; P=0.010) and emotional functioning improvement (42% vs. 14%; P=0.003) in the probiotic group, alongside differences in gut microbiome profiles via shotgun metagenomic sequencing, though no significant changes in overall microbial diversity were observed.",
+      "why_it_matters": "The null primary endpoint in this well-designed RCT is a cautionary signal for parents and clinicians banking on probiotics to shorten or reduce the severity of children's respiratory infections, while the exploratory mood and phlegm findings hint at possible gut-lung-brain axis effects worth investigating further.",
+      "caveats": "industry funding [DiPROBIO (Shanghai) Co., Ltd. \u2014 employees involved in data analysis and manuscript preparation], short follow-up, small sample (N<100 per-protocol), microbiome data only (no clinical outcomes from microbiome analysis), single-center, exploratory secondary analyses for positive findings",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "RCT with gut-lung-brain link, probiotics topic bonus; industry funding and null primary endpoint are key caveats.",
+      "pitch_angles": [
+        {
+          "publication_type": "Healthline / Verywell Health",
+          "headline": "Probiotics Didn't Speed Up Kids' Cold Recovery \u2014 But They May Have Helped Their Mood",
+          "hook": "A new clinical trial found that a probiotic combination failed to significantly reduce overall cold symptoms in young children \u2014 but kids taking probiotics were three times more likely to show improved emotional functioning.",
+          "pitch_angle": "The randomized trial of 100 children with upper respiratory infections found no difference in total symptom scores between probiotic and placebo groups, challenging the popular notion that probiotics shorten colds. The surprising mood-related finding adds to growing gut-brain axis research, though the study's industry ties and exploratory design mean the results need independent replication."
+        },
+        {
+          "publication_type": "Gastroenterology & Endoscopy News / General health",
+          "headline": "RCT: Gut Microbiome Shifts With Probiotic Use in Pediatric URTI, But Primary Clinical Endpoint Misses",
+          "hook": "Shotgun metagenomic sequencing confirmed gut microbiome composition changes in children given Lacticaseibacillus rhamnosus CRL1505 and Bifidobacterium breve M-16V during an upper respiratory infection \u2014 yet the primary respiratory symptom endpoint was not met.",
+          "pitch_angle": "This double-blind RCT illustrates a recurring challenge in probiotic research: microbiome-level changes do not necessarily translate into measurable clinical benefit on prespecified primary outcomes. The exploratory signals in phlegm resolution and emotional functioning, combined with industry involvement in analysis, underscore the need for independently funded trials with prespecified secondary endpoints."
+        }
+      ],
+      "run_date": "2026-12-15",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43165856",
+      "headline": "BPA Exposure from Canned Food in the U.S. Has Dropped Significantly \u2014 New Data Show Levels Far Below Toxicological Thresholds",
+      "journal": "Food Additives & Contaminants. Part A",
+      "pubdate": "2026 Dec 10",
+      "doi": "10.1080/19440049.2026.2771182",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Using a probabilistic method that linked NHANES 24-hour dietary recall data with empirical BPA measurements, researchers estimated current BPA exposure from canned food in 14,982 U.S. adults and 872 infants and toddlers. The 90th-percentile BPA exposure was 58% lower for the general population and 31% lower for infants and toddlers compared to FDA's 2014 estimates. Margins of exposure to established toxicological benchmarks exceeded 1,000-fold, suggesting current dietary BPA exposure from canned food does not represent a toxicological risk.",
+      "why_it_matters": "For the many consumers who have worried about BPA in canned goods, this updated large-scale U.S. analysis suggests exposure levels have fallen substantially and remain well within safety margins \u2014 though it covers canned food only, not all BPA sources.",
+      "caveats": "observational design, self-reported dietary intake (24-hour recall), canned food sources only (not total BPA exposure), industry-adjacent consultancy authorship warrants transparency review",
+      "fact_check_note": "Authors are affiliated with 'Chemical Regulation and Food Safety,' a consulting group \u2014 potential conflict of interest not explicitly flagged in the abstract; readers should check disclosure statements.",
+      "relevance_score": 6,
+      "relevance_score_reason": "Large U.S. sample, clear dietary relevance; no gut or microbiome outcome, observational.",
+      "pitch_angles": [
+        {
+          "publication_type": "EatingWell / Verywell Health",
+          "headline": "Should You Still Worry About BPA in Canned Foods? New Research Says Exposure Has Dropped Sharply",
+          "hook": "A new analysis of nearly 15,000 Americans found that dietary BPA exposure from canned food is now 58% lower than FDA's last estimate \u2014 and far below levels considered harmful.",
+          "pitch_angle": "Updated U.S. data suggest the food industry's move away from BPA-lined cans has meaningfully reduced consumer exposure, though the study covers only canned food and doesn't account for other BPA sources like plastic packaging or receipts."
+        }
+      ],
+      "run_date": "2026-12-15",
+      "category": "Nutritional Sciences",
       "chunk": "2/2",
       "status": "new"
     },
@@ -97,60 +544,6 @@
       "status": "new"
     },
     {
-      "pmid": "43152454",
-      "headline": "The Time of Day a Mother Pumps Breast Milk Changes Its Nutritional Composition for Premature Babies",
-      "journal": "Breastfeeding Medicine",
-      "pubdate": "2026 Dec 8",
-      "doi": "10.1177/15568253261513653",
-      "groundbreaking": "Major dietary or microbiome implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "In a prospective cohort study at a Thai tertiary NICU, researchers collected paired morning (6\u20139 AM) and evening (6\u20139 PM) expressed milk samples from 27 mothers of preterm infants (median gestational age 30 weeks) on days 2\u20133, 7, 14, 21, and 28 of lactation, analyzing macronutrients with a mid-infrared milk analyzer. Evening samples contained significantly higher carbohydrates than morning samples, while protein declined steadily over the first four weeks regardless of time of day. Pump type also influenced composition: manual and electric pumps were associated with higher carbohydrate and lower protein content compared with hand expression.",
-      "why_it_matters": "For the most vulnerable newborns in NICUs, knowing that breast milk's nutritional profile shifts meaningfully by time of day and pumping method suggests that targeted fortification strategies could better meet premature infants' specific growth needs.",
-      "caveats": "small sample (N<100), single-center, observational design, Thailand-based NICU population",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Human study, clinical neonatal nutrition relevance; small N, single-center limits generalizability.",
-      "pitch_angles": [
-        {
-          "publication_type": "Everyday Health / Verywell Health",
-          "headline": "When You Pump Matters: Evening Breast Milk Has More Carbs \u2014 and That Could Affect Premature Babies",
-          "hook": "A new study finds that expressed breast milk collected in the evening has measurably higher carbohydrate levels than morning milk \u2014 a difference that may matter most for premature infants in the NICU.",
-          "pitch_angle": "Researchers tracked the macronutrient composition of preterm mothers' milk across the first month of lactation and found significant variation by time of day and even by pump type. The findings suggest that routine milk analysis and targeted fortification \u2014 rather than one-size-fits-all protocols \u2014 could better support the growth of the most vulnerable newborns."
-        }
-      ],
-      "run_date": "2026-12-14",
-      "category": "Nutritional Sciences",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43152909",
-      "headline": "Adding Immunotherapy to Chemo Extends Survival in Advanced Stomach Cancer \u2014 With a Colitis Warning",
-      "journal": "Journal of Gastrointestinal Cancer",
-      "pubdate": "2026 Dec 8",
-      "doi": "10.1007/s12029-026-01636-2",
-      "groundbreaking": "Major dietary or microbiome implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "This systematic review and meta-analysis pooled six phase III RCTs (6,010 patients) of PD-1/PD-L1 inhibitors added to first-line chemotherapy versus chemotherapy alone in advanced HER2-negative gastric or gastroesophageal junction adenocarcinoma. Adding immunotherapy significantly improved overall survival (HR 0.79), progression-free survival (HR 0.74), and objective response rate (absolute increase ~10 percentage points), with the benefit appearing stronger at higher PD-L1 expression levels. However, grade \u22653 colitis occurred significantly more often with immunotherapy (Peto OR 2.41), and grade \u22653 pneumonitis was also elevated, though the pneumonitis finding was based on only two trials.",
-      "why_it_matters": "For the sizable population of patients with advanced stomach cancer, this large pooled analysis confirms that immunotherapy-chemo combinations extend life \u2014 but the elevated risk of serious colitis is a clinically meaningful gastrointestinal side effect that gastroenterologists will need to monitor.",
-      "caveats": "secondary analysis, trial-level data only (no individual patient data), wide confidence intervals for some toxicity outcomes, PD-L1 subgroup analysis hypothesis-generating only",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Strong RCT-based meta-analysis; GI cancer relevance, colitis side-effect angle for GI specialists.",
-      "pitch_angles": [
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "Immunotherapy Boosts Survival in Gastric Cancer \u2014 But Triples the Risk of Severe Colitis",
-          "hook": "A pooled analysis of more than 6,000 patients confirms that adding immune checkpoint inhibitors to standard chemotherapy extends survival in advanced stomach cancer \u2014 but significantly raises the risk of grade 3 or higher colitis.",
-          "pitch_angle": "The meta-analysis found a 21% reduction in the risk of death and a 26% reduction in disease progression, but gastroenterologists should be alert to immune-mediated colitis as a real and significantly elevated complication requiring prompt recognition and management."
-        }
-      ],
-      "run_date": "2026-12-14",
-      "category": "Gastroenterology",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
       "pmid": "41494805",
       "headline": "Endoscopic full-thickness resection may offer a less invasive path forward for watch-and-wait rectal cancer patients",
       "journal": "Gut",
@@ -207,45 +600,6 @@
       ],
       "run_date": "2026-12-14",
       "category": "Nutritional Sciences",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43158598",
-      "headline": "Whether Ultra-Processed Foods Raise Your Crohn's Disease Risk May Depend on Which Bacteria Live in Your Gut",
-      "journal": "Gut Microbes",
-      "pubdate": "2026 Dec 31",
-      "doi": "10.1080/19490976.2026.2773830",
-      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers followed 2,336 first-degree relatives of Crohn's disease patients enrolled in the prospective GEM Project cohort, using NOVA-classified food-frequency questionnaires to quantify ultra-processed food (UPF) intake and profiling gut microbiome, intestinal permeability, fecal calprotectin, serum proteomics, and metabolomics at baseline. Overall, higher UPF intake was not independently associated with developing Crohn's disease, but was linked to lower microbial diversity, higher abundance of Ruminococcus torques, immune-activation proteomic signatures, and reduced circulating antioxidants. Critically, an exploratory analysis found that among participants harboring the gut bacterium Marvinbryantia, higher UPF intake was associated with a 2.47-fold increased Crohn's disease risk, suggesting the microbiome may modulate dietary risk.",
-      "why_it_matters": "These findings suggest that ultra-processed food's potential to raise Crohn's disease risk may not be universal but could depend on an individual's gut microbial makeup \u2014 an early but important clue for future personalized dietary strategies in high-risk families.",
-      "caveats": "observational design, self-reported dietary intake, exploratory interaction analysis (hypothesis-generating only), microbiome data largely without confirmed clinical outcomes at the multi-omic level, predominantly young cohort (median age 18 years)",
-      "fact_check_note": "",
-      "relevance_score": 9,
-      "relevance_score_reason": "Human prospective cohort, IBD risk, UPF-microbiome interaction, strong topic fit.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good / Everyday Health",
-          "headline": "Your Gut Bacteria Might Determine Whether Ultra-Processed Food Raises Your Crohn's Disease Risk",
-          "hook": "A large study of people with a family history of Crohn's disease found that ultra-processed food didn't uniformly raise disease risk \u2014 but for those harboring a specific gut microbe, it more than doubled it.",
-          "pitch_angle": "Researchers tracked over 2,300 first-degree relatives of Crohn's patients and found that the link between ultra-processed food and disease risk appears to be filtered through which bacteria live in the gut, early evidence that one-size-fits-all dietary advice may not apply to everyone at risk for inflammatory bowel disease."
-        },
-        {
-          "publication_type": "EatingWell",
-          "headline": "Eating Ultra-Processed Foods May Affect Crohn's Disease Risk Differently Depending on Your Gut Microbiome",
-          "hook": "New research suggests the microbes already living in your gut may determine how harmful ultra-processed foods actually are for Crohn's disease risk.",
-          "pitch_angle": "A prospective study of 2,336 people with a family history of Crohn's disease found that high ultra-processed food intake changed gut bacterial diversity and triggered immune-related molecular changes, but only raised Crohn's risk significantly in individuals who carried a specific gut bacterium called Marvinbryantia \u2014 a finding that could reshape how dietary risk is communicated to high-risk families."
-        },
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "UPF Intake Associates With Multi-Omic Alterations in CD-Susceptible Cohort, but Microbiome Context Shapes Disease Risk",
-          "hook": "In the GEM Project prospective cohort, ultra-processed food intake did not independently predict Crohn's disease development but drove significant microbiome, proteomic, and metabolomic shifts \u2014 and a Marvinbryantia-dependent interaction nearly doubled disease hazard.",
-          "pitch_angle": "Among 2,336 first-degree relatives of Crohn's disease patients, baseline UPF consumption was associated with reduced microbial diversity, elevated Ruminococcus torques, immune-activation proteomic signatures, and depleted antioxidant metabolites, but not with altered lactulose-to-mannitol ratio or fecal calprotectin; an exploratory microbiome-interaction model (HR 2.47 for Marvinbryantia carriers) suggests the gut ecosystem may be a key effect modifier that warrants prospective validation."
-        }
-      ],
-      "run_date": "2026-12-14",
-      "category": "Microbiology",
       "chunk": "2/2",
       "status": "new"
     },
@@ -544,33 +898,6 @@
       "status": "new"
     },
     {
-      "pmid": "43161064",
-      "headline": "IBD treatment may one day be personalized to the specific gut bacteria driving your disease",
-      "journal": "Gut",
-      "pubdate": "2026 Dec 9",
-      "doi": "10.1136/gutjnl-2026-340857",
-      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "This perspective/commentary piece from researchers at The Chinese University of Hong Kong examines the concept of patient-specific 'pathobionts' \u2014 gut bacteria that are normally harmless but become disease-driving in certain individuals with IBD \u2014 and proposes a framework for identifying them to guide precision therapy. The authors argue that current IBD treatments target immune pathways broadly, while microbiome-targeted approaches could be tailored to the specific microbial culprit in each patient. No original empirical data or patient cohort is presented; this is a conceptual framework article.",
-      "why_it_matters": "The idea that the same IBD diagnosis in two people may be driven by entirely different gut bacteria suggests that microbiome profiling could one day inform which therapy a patient receives \u2014 a meaningful shift from one-size-fits-all immunosuppression.",
-      "caveats": "commentary/perspective (no original data), microbiome data only (no clinical outcomes), single-center perspective",
-      "fact_check_note": "No empirical abstract was provided; this appears to be a perspective or commentary piece. Summary and pitch angles reflect that framing.",
-      "relevance_score": 6,
-      "relevance_score_reason": "IBD and microbiome precision medicine angle; commentary only, no original data.",
-      "pitch_angles": [
-        {
-          "publication_type": "The Atlantic",
-          "headline": "Your IBD Might Have a Different Microbial Villain Than Your Doctor Thinks",
-          "hook": "Two people with identical IBD diagnoses may have completely different bacteria driving their disease \u2014 and that could change how we treat it.",
-          "pitch_angle": "Researchers are calling for a shift in how IBD is treated: rather than broadly suppressing the immune system, they argue clinicians should identify the specific 'pathobiont' \u2014 a normally benign gut microbe that turns harmful in a given patient \u2014 and target it directly. The framework, while still conceptual, reflects a broader move in gastroenterology toward microbiome-informed precision medicine."
-        }
-      ],
-      "run_date": "2026-12-12",
-      "category": "Gastroenterology",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
       "pmid": "43155889",
       "headline": "Swapping sugary drinks for diet soda or juice doesn't cut mortality risk \u2014 and more juice may actually raise it",
       "journal": "British Journal of Nutrition",
@@ -727,39 +1054,6 @@
       "run_date": "2026-12-12",
       "category": "Nutritional Sciences",
       "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43165856",
-      "headline": "BPA Exposure from Canned Food Has Dropped Sharply \u2014 New U.S. Data Show It's Far Lower Than Previously Estimated",
-      "journal": "Food Additives & Contaminants. Part A",
-      "pubdate": "2026 Dec 10",
-      "doi": "10.1080/19440049.2026.2771182",
-      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers used a probabilistic model bridging NHANES 24-hour dietary recall data with empirical BPA measurements to estimate current BPA exposure from canned foods in the U.S. population (N=14,982 general; N=872 infants/toddlers). They found that 90th-percentile BPA exposure was 58% lower for the general population and 31% lower for infants and toddlers compared to FDA's 2014 estimates. Margins of exposure to established toxicological benchmarks exceeded 1,000-fold, suggesting current dietary BPA from canned foods does not represent a toxicological risk at the population level.",
-      "why_it_matters": "For people worried about canned food safety, this large updated analysis suggests BPA exposure from canned goods in the U.S. has fallen substantially \u2014 though ongoing monitoring remains important.",
-      "caveats": "observational design, self-reported dietary intake, single time-point exposure estimate, industry-adjacent methodology (probabilistic bridging), no gut microbiome or clinical health outcomes measured",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Large U.S. sample, counterintuitive reassurance finding; no gut/microbiome outcomes.",
-      "pitch_angles": [
-        {
-          "publication_type": "EatingWell / Health.com / Verywell Health",
-          "headline": "New Research Says BPA in Canned Food Is Much Lower Than We Thought \u2014 Here's What That Means",
-          "hook": "Despite years of worry about BPA leaching from canned food packaging, a major updated U.S. analysis finds exposure levels have dropped by more than half since the FDA's last estimate.",
-          "pitch_angle": "Researchers analyzed dietary recall data from nearly 16,000 Americans and found current BPA exposure from canned foods is 58% lower than 2014 FDA projections, with safety margins exceeding 1,000-fold. The finding suggests widespread packaging reforms over the past decade may have meaningfully reduced exposure \u2014 though experts caution this doesn't eliminate the need for continued surveillance."
-        },
-        {
-          "publication_type": "The Atlantic / General health",
-          "headline": "The BPA Panic Over Canned Food May Have Been Overblown \u2014 New Data Explain Why",
-          "hook": "A decade after the BPA-free label became a marketing staple, new federal dietary data suggest Americans' actual exposure from canned foods is a fraction of what regulators once estimated.",
-          "pitch_angle": "Using one of the largest dietary exposure analyses to date, researchers found that BPA intake from canned food has fallen dramatically \u2014 raising questions about whether industry reformulation efforts have outpaced the public conversation about plastics and food safety. The study also reopens debate about how risk communication around food packaging chemicals should evolve as exposures change."
-        }
-      ],
-      "run_date": "2026-12-12",
-      "category": "Nutritional Sciences",
-      "chunk": "2/2",
       "status": "new"
     },
     {
