@@ -1,31 +1,298 @@
 {
-  "last_updated": "2026-12-15T07:29:24.296147+00:00",
-  "total_studies": 568,
-  "new_this_run": 13,
+  "last_updated": "2026-12-16T04:49:00.706958+00:00",
+  "total_studies": 573,
+  "new_this_run": 7,
   "studies": [
     {
       "pmid": "43160373",
-      "headline": "A simple blood test pattern before stomach cancer surgery may predict who will relapse within a year",
+      "headline": "Two routine blood markers taken before and after chemo may predict which gastric cancer patients will relapse within a year of surgery",
       "journal": "Journal of Gastrointestinal Surgery",
       "pubdate": "2026 Dec 9",
       "doi": "10.1016/j.gassur.2026.102701",
       "groundbreaking": "Major dietary or microbiome implication",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers retrospectively analyzed 524 patients (primary cohort) and 246 patients (external cohort) with locally advanced gastric cancer who underwent neoadjuvant therapy followed by R0 gastrectomy, tracking how CEA and CA19-9 tumor marker levels changed between pre- and post-neoadjuvant assessment. Patients whose markers remained persistently abnormal faced an adjusted first-year oncological failure risk of roughly 30\u201337%, compared with about 14\u201317% for those whose markers normalized. The adjusted risk difference between persistent abnormality and normalization was approximately 15\u201320 percentage points across both cohorts.",
-      "why_it_matters": "Tracking routine tumor marker trajectories through neoadjuvant therapy could help clinicians identify gastric cancer patients at highest risk of early relapse and potentially enrich future trials of intensified postoperative strategies.",
-      "caveats": "observational design, retrospective cohort, single-center primary cohort, two-center total, China-based population, self-reported dietary intake not applicable",
+      "summary": "Researchers tracked CEA and CA 19-9 tumor marker levels before and after neoadjuvant chemotherapy in 770 patients with locally advanced gastric cancer across two centers in China. They categorized patients into four groups based on whether markers stayed normal, normalized, became newly abnormal, or remained persistently abnormal. Patients with persistently abnormal markers faced roughly double the risk of recurrence or death within 12 months of surgery compared to those whose markers normalized.",
+      "why_it_matters": "These findings suggest that tracking two commonly ordered blood markers across chemotherapy could help identify gastric cancer patients at highest risk of early relapse\u2014potentially informing more personalized post-surgical monitoring strategies.",
+      "caveats": "observational design, single-region (China), retrospective cohort, short follow-up",
       "fact_check_note": "",
       "relevance_score": 5,
-      "relevance_score_reason": "Clinically relevant gastric cancer finding but narrow surgical oncology scope; limited diet or microbiome angle.",
+      "relevance_score_reason": "Gastric cancer surgical outcomes; limited gut health, diet, or microbiome relevance.",
       "pitch_angles": [
         {
           "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "Tumor Marker Trajectory Through Neoadjuvant Therapy Flags Gastric Cancer Patients at High Risk of First-Year Relapse",
-          "hook": "Patients whose CEA and CA19-9 stayed elevated after neoadjuvant chemotherapy faced roughly double the first-year recurrence risk of those whose markers normalized \u2014 suggesting a simple, already-available test could reshape postoperative surveillance.",
-          "pitch_angle": "In a two-cohort retrospective study of 770 patients, persistent tumor marker abnormality was associated with a 15\u201320 percentage point higher adjusted risk of recurrence or death within 12 months of R0 gastrectomy compared with normalization. The authors propose that this marker transition could serve as an enrichment criterion for trials testing risk-adapted postoperative regimens in locally advanced gastric cancer."
+          "headline": "Persistent CEA/CA 19-9 Elevation After Neoadjuvant Therapy Flags Gastric Cancer Patients at Highest Risk of First-Year Recurrence",
+          "hook": "A two-center retrospective study of 770 patients found that persistently abnormal tumor markers after neoadjuvant chemotherapy were associated with nearly twice the risk of recurrence or death within 12 months of gastrectomy.",
+          "pitch_angle": "Peri-neoadjuvant transitions in CEA and CA 19-9 \u2014 routinely collected markers \u2014 may offer a low-cost, accessible tool for stratifying post-surgical risk in locally advanced gastric cancer. The findings support prospective trials evaluating these transitions as enrichment factors for risk-adapted adjuvant strategies."
         }
       ],
-      "run_date": "2026-12-15",
+      "run_date": "2026-12-16",
+      "category": "Gastroenterology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43159033",
+      "headline": "When cancer immunotherapy colitis resists all standard treatments, a blood-filtering technique and a gut-targeted biologic may offer a path to remission",
+      "journal": "Clinical Journal of Gastroenterology",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1007/s12328-026-02508-9",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Clinicians in Japan report a single case of a 77-year-old man who developed severe grade 3 immune checkpoint inhibitor-induced colitis (ICIC) after atezolizumab therapy for lung cancer, which failed to respond to corticosteroids or infliximab and was complicated by empyema. Because conventional immunosuppression risked worsening the lung infection, granulocyte-monocyte apheresis (GMA) \u2014 a blood-filtering procedure that selectively removes activated immune cells \u2014 was used as a bridging therapy, followed by vedolizumab once the infection was controlled. The sequential GMA-then-vedolizumab approach achieved sustained clinical remission and mucosal healing without infection recurrence.",
+      "why_it_matters": "As immune checkpoint inhibitors become more widely used in cancer care, clinicians are increasingly encountering severe colitis that resists standard treatments, and this case suggests GMA may offer a safer bridge when infection rules out systemic immunosuppression.",
+      "caveats": "small sample (N<100), single-center, single case report",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Single case report; relevant to ICI-colitis management but very limited evidence base.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "GMA Followed by Vedolizumab Achieves Remission in Infliximab-Refractory ICI Colitis Complicated by Infection",
+          "hook": "A Japanese case report describes successful management of treatment-refractory immune checkpoint inhibitor-induced colitis using granulocyte-monocyte apheresis as a bridge therapy when infection made conventional immunosuppression too risky.",
+          "pitch_angle": "With ICIC cases rising alongside expanding checkpoint inhibitor use, this report highlights a potential sequencing strategy \u2014 GMA first to control inflammation safely during active infection, followed by gut-selective vedolizumab \u2014 for the most challenging refractory cases. While a single case limits generalizability, it raises the profile of GMA as a tool gastroenterologists should be aware of in complex ICIC scenarios."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Gastroenterology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43160664",
+      "headline": "An algae-derived supplement may ease the misery of quitting acid-reflux drugs",
+      "journal": "Zeitschrift fur Gastroenterologie",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1055/a-2922-7347",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a randomized, open-label, controlled, single-center trial in Germany, 58 adult GERD patients who were scheduled to discontinue proton pump inhibitor (PPI) therapy were assigned to either 14 days of an alginate formulation (1000 mg sodium alginate + 200 mg potassium bicarbonate) or standard care with no active treatment. The alginate group showed significantly greater improvement in GERD-related quality of life scores (GERD-HRQL, p=0.035) and a non-significant trend toward lower rates of PPI resumption (p=0.055). The study was funded in part by Reckitt Benckiser, the manufacturer of Gaviscon Advance.",
+      "why_it_matters": "Millions of people are prescribed PPIs long-term despite guidelines recommending periodic discontinuation; this study suggests a seaweed-derived over-the-counter product may help manage the rebound heartburn that often derails PPI withdrawal attempts.",
+      "caveats": "small sample (N<100), single-center, open-label (no blinding), short follow-up, industry funding [Reckitt Benckiser Deutschland GmbH]",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Everyday relevance for GERD/PPI users; small, unblinded, industry-funded trial limits confidence.",
+      "pitch_angles": [
+        {
+          "publication_type": "EatingWell / Well+Good",
+          "headline": "Trying to Quit Heartburn Medication? A Seaweed-Based Supplement Might Help You Wean Off",
+          "hook": "A small randomized trial found that an alginate supplement \u2014 derived from seaweed \u2014 significantly eased GERD symptoms in people abruptly stopping their acid-reflux medication.",
+          "pitch_angle": "Rebound heartburn is one of the biggest reasons people struggle to stop PPIs like omeprazole, but this 14-day German trial suggests a naturally sourced alginate barrier gel could ease that transition \u2014 though the study was industry-funded and unblinded, so experts urge caution."
+        },
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Alginate Formulation Improves GERD-HRQL Scores During Abrupt PPI Discontinuation in Randomized Trial",
+          "hook": "A randomized controlled trial finds that a 14-day sodium alginate regimen significantly improves quality-of-life scores in GERD patients undergoing abrupt PPI withdrawal, with a trend toward lower PPI relapse rates.",
+          "pitch_angle": "While limited by small sample size (N=58), open-label design, and industry sponsorship by Reckitt Benckiser, this single-center German RCT provides early evidence that alginate barrier therapy may serve as a clinically useful bridge strategy during PPI deprescribing in GERD patients."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43158598",
+      "headline": "Whether Ultra-Processed Food Raises Crohn's Disease Risk May Depend on Which Bacteria Live in Your Gut",
+      "journal": "Gut Microbes",
+      "pubdate": "2026 Dec 31",
+      "doi": "10.1080/19490976.2026.2773830",
+      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers in the GEM Project followed 2,336 first-degree relatives of Crohn's disease patients \u2014 a high-risk population \u2014 using food-frequency questionnaires and multi-omic profiling (gut microbiome, serum proteomics, metabolomics, intestinal permeability, fecal calprotectin) to test whether habitual ultra-processed food (UPF) intake predicts Crohn's development. Overall, UPF intake was not associated with CD onset, but it was linked to lower microbial diversity, higher Ruminococcus torques abundance, immune-activation proteomic signatures, and lower antioxidant metabolites. In an exploratory analysis, individuals who harbored the gut bacterium Marvinbryantia showed a markedly elevated CD risk with higher UPF intake (interaction HR = 2.47; 95% CI 1.49\u20134.09), suggesting the microbiome may modulate dietary risk.",
+      "why_it_matters": "These findings suggest that the gut microbial environment \u2014 not UPF intake alone \u2014 may determine whether a diet heavy in ultra-processed foods meaningfully raises Crohn's disease risk in genetically predisposed individuals.",
+      "caveats": "observational design, self-reported dietary intake, exploratory interaction analysis (microbiome-UPF), microbiome data via sequencing (method not specified in abstract), short follow-up implied, finding in high-risk FDR population may not generalize",
+      "fact_check_note": "",
+      "relevance_score": 9,
+      "relevance_score_reason": "Human prospective cohort N=2,336, UPF-IBD-microbiome link, counterintuitive null-then-conditional finding.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Everyday Health",
+          "headline": "Your Gut Bacteria May Determine Whether Ultra-Processed Food Puts You at Risk for Crohn's Disease",
+          "hook": "A large study of people with a family history of Crohn's found that ultra-processed food didn't raise disease risk on its own \u2014 but if a specific gut bacterium was present, risk more than doubled.",
+          "pitch_angle": "Researchers tracked over 2,300 first-degree relatives of Crohn's patients and found that UPF consumption alone wasn't enough to predict who developed the disease \u2014 the composition of the gut microbiome appeared to be the deciding factor. This suggests personalized microbiome profiles, not blanket dietary warnings, may eventually guide prevention strategies for IBD."
+        },
+        {
+          "publication_type": "EatingWell / Prevention",
+          "headline": "Ultra-Processed Foods Are Still Bad for Your Gut \u2014 Just Not Necessarily in the Way We Thought",
+          "hook": "Even when ultra-processed food didn't raise Crohn's disease risk directly, it was consistently linked to lower microbial diversity and signs of immune activation in the gut.",
+          "pitch_angle": "A prospective study of more than 2,300 high-risk adults found that heavy UPF intake reshaped the gut microbiome and triggered subtle inflammatory signals \u2014 even before any disease appeared. The findings add nuance to UPF-gut health messaging: the harm may show up in the microbial ecosystem first, with disease risk emerging only under specific biological conditions."
+        },
+        {
+          "publication_type": "The Atlantic / Gastroenterology & Endoscopy News",
+          "headline": "The Ultra-Processed Food\u2013Crohn's Disease Link Is More Complicated Than We Assumed",
+          "hook": "One of the largest prospective studies of Crohn's disease risk factors found no direct association between ultra-processed food intake and disease onset \u2014 until researchers looked at the gut microbiome.",
+          "pitch_angle": "Using multi-omic profiling across 2,336 first-degree relatives of Crohn's patients, scientists found that a single gut bacterium \u2014 Marvinbryantia \u2014 appeared to convert high UPF consumption into a significantly elevated Crohn's risk, while those without it seemed unaffected. The findings challenge simplistic dietary causation narratives and point toward microbiome-stratified risk models as the next frontier in IBD prevention research."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Microbiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43190502",
+      "headline": "A seaweed-derived contrast agent and a laxative prep could make Crohn's disease bowel scans safer and sharper",
+      "journal": "Scandinavian Journal of Gastroenterology",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1080/00365521.2026.2777536",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers at a Norwegian university hospital conducted an exploratory study in 30 Crohn's disease patients to evaluate the safety, tolerability, feasibility, and interobserver agreement of ultrasound enterography using a novel combination of Sonazoid microbubble contrast and polyethylene glycol (PEG) oral preparation. Using the Simple Endoscopic Score for Crohn's Disease as a reference, 96% of participants (24/25) achieved high-grade luminal contrast enhancement in the terminal ileum with no serious adverse events. Interobserver agreement for bowel wall thickness and motility was strong (correlation coefficients ~0.85\u20130.89), suggesting the technique is reproducible.",
+      "why_it_matters": "If this radiation-free ultrasound technique is validated in larger studies, it could offer Crohn's disease patients a safer, more tolerable alternative to MRI or CT enterography for routine bowel monitoring.",
+      "caveats": "small sample (N<100), single-center, observational design, short follow-up",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Crohn's disease imaging innovation; small pilot study limits broader clinical applicability.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Novel Sonazoid-PEG Ultrasound Enterography Shows Promise for Crohn's Disease Assessment Without Radiation",
+          "hook": "A new ultrasound approach combining microbubble contrast and a bowel-prep solution achieved near-perfect luminal imaging in 96% of Crohn's disease patients \u2014 with no serious side effects.",
+          "pitch_angle": "This Norwegian pilot study in 30 patients suggests that Sonazoid/PEG ultrasound enterography is safe, feasible, and reproducible for evaluating terminal ileum Crohn's disease activity, potentially reducing reliance on MRI or CT imaging; larger validation studies are now warranted."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43187395",
+      "headline": "First liver crisis after cirrhosis predicts survival more powerfully than static disease markers alone",
+      "journal": "Gut",
+      "pubdate": "2026 Dec 14",
+      "doi": "10.1136/gutjnl-2026-338272",
+      "groundbreaking": "First-in-class human study / Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted an individual participant data meta-analysis across multiple international cohorts of patients with compensated advanced chronic liver disease (cACLD) to evaluate whether the first decompensation event (e.g., ascites, variceal bleeding, hepatic encephalopathy) dynamically improves survival prediction beyond baseline markers alone. The large, multinational human study pooled data from centers across Europe, Asia, the Americas, and beyond. Findings suggest that incorporating first decompensation as a time-updated predictor significantly refines survival estimates in cACLD patients.",
+      "why_it_matters": "Understanding that the first decompensation episode is a powerful dynamic survival predictor could help clinicians and patients better gauge disease trajectory and prioritize timely intervention in advanced chronic liver disease.",
+      "caveats": "observational design, secondary analysis, retrospective components across cohorts",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Important hepatology finding; limited direct gut-microbiome or dietary relevance for target readership.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "First Decompensation Event Emerges as a Dynamic Survival Predictor in Advanced Chronic Liver Disease",
+          "hook": "A landmark international meta-analysis finds that tracking a patient's first decompensation episode \u2014 not just baseline disease severity \u2014 could fundamentally change how clinicians predict prognosis in compensated advanced chronic liver disease.",
+          "pitch_angle": "Using pooled individual participant data from multinational cohorts, researchers show that incorporating first decompensation as a time-updated variable meaningfully improves survival prediction in cACLD, potentially reshaping how physicians counsel patients and time interventions."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43186184",
+      "headline": "Breastfeeding May Support Both Infant Brain Development and Maternal Opioid Recovery at the Same Time",
+      "journal": "Breastfeeding Medicine",
+      "pubdate": "2026 Dec 14",
+      "doi": "10.1177/15568253261515934",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a secondary analysis of the MOMS clinical trial, examining 135 buprenorphine-treated maternal-infant dyads followed for 12 months postpartum. Mothers who initiated breastfeeding had significantly higher rates of negative urine drug screens for non-prescribed opioids and other drugs over 12 months. Infants of breastfeeding mothers also scored roughly 9.6 points higher on the Bayley-4 cognitive assessment at 12 months.",
+      "why_it_matters": "These findings suggest that breastfeeding in the context of opioid use disorder treatment may be associated with both stronger maternal recovery outcomes and better infant cognitive development \u2014 a dual benefit with potential implications for how postpartum support is structured in OUD care settings.",
+      "caveats": "small sample (N<100 nonbreastfeeding group, N=25), secondary analysis, observational design, single-center origin uncertain, short follow-up for neurodevelopmental outcomes",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Human data with clinical outcomes; limited gut/digestive/microbiome angle reduces score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Everyday Health / Verywell Health",
+          "headline": "Breastfeeding Linked to Better Recovery Outcomes for Mothers with Opioid Use Disorder \u2014 and Smarter Babies",
+          "hook": "A new study finds that mothers in opioid use disorder treatment who breastfed were significantly less likely to test positive for non-prescribed drugs \u2014 and their infants scored higher on cognitive assessments at 12 months.",
+          "pitch_angle": "Researchers analyzed data from 135 buprenorphine-treated mother-infant pairs and found breastfeeding initiation was associated with an 18-point improvement in clean drug screens and nearly 10-point higher infant cognitive scores. The findings suggest breastfeeding may serve as a meaningful supportive factor in OUD recovery, though the study is preliminary and cannot establish causation."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43186923",
+      "headline": "Upgrading the Protein in Therapeutic Baby Food Speeds Recovery from Severe Malnutrition",
+      "journal": "The American Journal of Clinical Nutrition",
+      "pubdate": "2026 Dec 14",
+      "doi": "10.1016/j.ajcnut.2026.101671",
+      "groundbreaking": "First-in-class human study / Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a proof-of-concept RCT conducted in Malawi, 128 children aged 6\u201323 months with severe wasting were randomized to receive either a higher-protein ready-to-use therapeutic food (HP-RUTF) or the standard formulation (SP-RUTF) at 150\u2013220 kcal/kg/day for eight weeks. After four weeks, children in the HP-RUTF group showed significantly greater increases in IGF-1 (a key growth hormone marker), weight-for-length z-scores, and weight gain velocity. Time-to-nutritional recovery also favored HP-RUTF (HR: 1.61), suggesting that protein quality and quantity in therapeutic food may be a meaningful lever for improving outcomes in severe childhood wasting.",
+      "why_it_matters": "Early evidence suggests that upgrading protein content and quality in therapeutic foods used to treat severe childhood malnutrition may accelerate weight recovery and trigger better hormonal growth responses \u2014 findings with implications for global nutrition guidelines.",
+      "caveats": "small sample (N<100 per arm at N=64 each), single-center, short follow-up, proof-of-concept design \u2014 linear growth differences were not statistically significant at 8 weeks",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Human RCT, clean design, clinical nutrition relevance; narrow global-health population limits everyday reader appeal.",
+      "pitch_angles": [
+        {
+          "publication_type": "General health / Everyday Health / Healthline",
+          "headline": "The Protein in Baby Malnutrition Food May Need an Upgrade \u2014 New Trial Shows Why",
+          "hook": "A small but carefully controlled trial found that children recovering from severe malnutrition grew faster and produced more of a key growth hormone when given a higher-protein therapeutic food.",
+          "pitch_angle": "Researchers in Malawi tested a reformulated ready-to-use therapeutic food with more and better-quality protein against the global standard, finding that the upgraded formula accelerated early weight recovery and IGF-1 response in infants as young as six months. The findings suggest that decades-old protein standards in malnutrition treatment foods may be due for a rethink \u2014 with potential implications for the millions of children treated annually under WHO protocols."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43171322",
+      "headline": "One in four Crohn's patients has hidden perianal fistulas with no symptoms \u2014 and they fare worse than doctors may realize",
+      "journal": "Digestion",
+      "pubdate": "2026 Dec 10",
+      "doi": "10.1159/000549511",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a retrospective cohort study of 376 newly diagnosed Crohn's disease patients in China who underwent anal imaging, finding that nearly 25% (93 patients) had perianal fistulas detectable on MRI despite reporting no perianal symptoms. Compared with symptomatic fistula patients and those without perianal involvement, asymptomatic fistula patients had a significantly higher cumulative incidence of intestinal obstruction and Crohn's-related abdominal surgery. The study highlights that silent perianal disease may be a marker of more aggressive overall Crohn's disease behavior.",
+      "why_it_matters": "These findings suggest that routine anal imaging at Crohn's disease diagnosis \u2014 even in patients without perianal complaints \u2014 may uncover hidden disease associated with worse outcomes, potentially informing earlier treatment escalation.",
+      "caveats": "observational design, single-center, retrospective cohort, study population limited to Chinese patients (findings may not generalize globally), short follow-up",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Counterintuitive Crohn's finding; single-center Chinese cohort limits generalizability.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Silent Perianal Fistulas Found in 25% of New Crohn's Patients \u2014 and They Signal Worse Prognosis",
+          "hook": "A quarter of newly diagnosed Crohn's patients had perianal fistulas detectable only by MRI, with no symptoms \u2014 and these patients faced significantly higher rates of intestinal obstruction and surgery.",
+          "pitch_angle": "This retrospective Chinese cohort study of 376 patients challenges the assumption that symptom-free perianal disease is benign, finding asymptomatic fistulas are associated with more stricturing disease behavior and worse surgical outcomes, raising questions about whether routine baseline anal imaging should be standard practice."
+        },
+        {
+          "publication_type": "Everyday Health / Verywell Health",
+          "headline": "Crohn's Disease Can Hide Serious Complications That Cause No Pain \u2014 Here's Why That Matters",
+          "hook": "New research finds that one in four people newly diagnosed with Crohn's disease has perianal fistulas \u2014 tunneling wounds near the anus \u2014 with zero symptoms, yet these patients end up needing surgery far more often.",
+          "pitch_angle": "A study of nearly 400 Crohn's patients found that silent perianal fistulas, visible only on MRI, are associated with more aggressive intestinal disease and higher surgery rates, suggesting that early imaging could reveal hidden risks that standard symptom assessments miss."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43166713",
+      "headline": "A protein released by immune cells after liver transplant may secretly drive organ rejection \u2014 and a new antibody could block it",
+      "journal": "Journal of Hepatology",
+      "pubdate": "2026 Dec 10",
+      "doi": "10.1016/j.jhep.2026.11.035",
+      "groundbreaking": "First-in-class human study / Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers measured circulating levels of soluble TREM2 (sTREM2) \u2014 a protein shed by macrophages \u2014 in pediatric and adult liver transplant recipients across two centers, and used single-cell RNA sequencing, mouse transplant models, and functional assays to investigate its role in rejection. Plasma sTREM2 was significantly elevated in patients with biopsy-proven T cell-mediated rejection (TCMR) and correlated with rejection severity. Mechanistically, sTREM2 was found to amplify CD4+ T cell activation by binding the surface protein RalA and boosting ERK-MAPK signaling, and a TREM2-targeting antibody reduced rejection-associated injury in mouse models.",
+      "why_it_matters": "Identifying sTREM2 as a blood-based marker and mechanistic driver of liver transplant rejection could eventually support less-invasive rejection monitoring and open a new therapeutic target for preventing organ loss.",
+      "caveats": "single-center for primary cohort, animal and cell study components, small sample (N<100 for some sub-analyses), observational design for human data",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Liver transplant immunology; novel mechanism with clinical marker potential; partly animal data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Circulating sTREM2 May Flag T Cell-Mediated Liver Transplant Rejection Before Biopsy \u2014 and Could Be a Therapeutic Target",
+          "hook": "A macrophage-derived protein called soluble TREM2 is elevated in liver transplant patients experiencing rejection and directly amplifies the immune attack on donor organs, new multi-center research suggests.",
+          "pitch_angle": "Using a combination of patient samples, single-cell sequencing, and mouse models, investigators identified sTREM2 as both a potential non-invasive biomarker for distinguishing T cell-mediated rejection from other graft injury \u2014 and a mechanistic target, with an anti-TREM2 antibody reducing allograft damage in preclinical models. The study suggests sTREM2 could complement current multi-marker surveillance panels and inform more selective immunosuppressive strategies."
+        }
+      ],
+      "run_date": "2026-12-16",
       "category": "Gastroenterology",
       "chunk": "2/2",
       "status": "new"
@@ -292,72 +559,6 @@
       "status": "new"
     },
     {
-      "pmid": "43158598",
-      "headline": "Ultra-Processed Food Alone May Not Raise Crohn's Disease Risk \u2014 Unless Your Gut Already Has a Specific Microbe",
-      "journal": "Gut Microbes",
-      "pubdate": "2026 Dec 31",
-      "doi": "10.1080/19490976.2026.2773830",
-      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers analyzed prospective data from 2,336 first-degree relatives (FDRs) of Crohn's disease patients enrolled in the GEM Project cohort (53% female, median age 18), quantifying ultra-processed food (UPF) intake via NOVA-classified food-frequency questionnaires and profiling gut microbiome, intestinal permeability, fecal calprotectin, serum proteomics, and metabolomics. Overall, UPF intake was not associated with Crohn's disease development, but was linked to lower microbial diversity, higher Ruminococcus torques abundance, immune activation proteomics signatures, and lower antioxidant metabolites. In an exploratory analysis, individuals who harbored Marvinbryantia in their gut microbiome showed a 2.47-fold higher Crohn's disease risk with higher UPF intake (interaction HR = 2.47; 95% CI 1.49\u20134.09).",
-      "why_it_matters": "This large prospective study suggests that the relationship between ultra-processed food and Crohn's disease risk may not be universal \u2014 your gut microbiome composition could determine whether what you eat actually raises your disease risk.",
-      "caveats": "observational design, self-reported dietary intake, 16S sequencing-based microbiome data, Marvinbryantia interaction is exploratory and hypothesis-generating, short follow-up for a low-incidence outcome, no causal inference possible",
-      "fact_check_note": "",
-      "relevance_score": 9,
-      "relevance_score_reason": "High-relevance: UPF + IBD + microbiome + large prospective human cohort with multi-omic data.",
-      "pitch_angles": [
-        {
-          "publication_type": "The Atlantic",
-          "headline": "Ultra-Processed Food Doesn't Raise Crohn's Risk for Everyone \u2014 Your Microbiome May Be the Deciding Factor",
-          "hook": "A large prospective study found that eating lots of ultra-processed food didn't increase Crohn's disease risk overall \u2014 but if your gut contained one specific microbe, the risk more than doubled.",
-          "pitch_angle": "Tracking 2,336 people genetically predisposed to Crohn's disease, researchers found that blanket warnings about ultra-processed food may be too simple: the microbiome appears to act as an effect modifier, with the presence of Marvinbryantia dramatically amplifying dietary risk. The finding reframes the ultra-processed food conversation \u2014 from a universal dietary villain to a hazard that may only matter in the context of your individual gut ecosystem."
-        },
-        {
-          "publication_type": "EatingWell",
-          "headline": "New Research Suggests Your Gut Bacteria \u2014 Not Just Your Diet \u2014 May Determine Whether Ultra-Processed Foods Are Dangerous",
-          "hook": "Eating lots of ultra-processed food didn't raise Crohn's disease risk in a large study of high-risk individuals \u2014 unless their gut harbored a specific bacterial species.",
-          "pitch_angle": "In a prospective cohort of over 2,300 first-degree relatives of Crohn's patients, researchers found that UPF consumption was linked to lower gut microbial diversity and signs of immune activation, but not to Crohn's disease development overall. An exploratory finding suggests that people whose guts already contain the bacterium Marvinbryantia may face a substantially higher Crohn's risk when eating more ultra-processed foods \u2014 pointing to personalized dietary guidance as a future frontier."
-        },
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "UPF Intake Associates With Multi-Omic Alterations but Not CD Incidence \u2014 Except in Marvinbryantia Carriers",
-          "hook": "A prospective multi-omic study of Crohn's disease-susceptible individuals found no overall association between ultra-processed food intake and disease development, but identified a microbiome-dependent interaction that more than doubled risk.",
-          "pitch_angle": "In 2,336 FDRs from the GEM Project cohort, UPF consumption was associated with reduced microbial diversity, elevated Ruminococcus torques, proteomic signatures of immune activation and tissue remodeling, and reduced antioxidant metabolites \u2014 but not with altered intestinal permeability or fecal calprotectin, nor with CD incidence. An exploratory interaction analysis found that FDRs harboring Marvinbryantia in their microbiome had a 2.47-fold higher CD risk with higher UPF intake, suggesting microbiome stratification may be essential for understanding diet-disease relationships in IBD-susceptible populations."
-        }
-      ],
-      "run_date": "2026-12-15",
-      "category": "Microbiology",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43187395",
-      "headline": "First liver decompensation event reshapes survival odds more than any static baseline measure, large meta-analysis finds",
-      "journal": "Gut",
-      "pubdate": "2026 Dec 14",
-      "doi": "10.1136/gutjnl-2026-338272",
-      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted an individual participant data meta-analysis pooling data from multiple international cohorts of patients with compensated advanced chronic liver disease (cACLD) to evaluate first decompensation as a time-updated, dynamic predictor of survival rather than a static baseline marker. The study found that the occurrence of a first decompensation event substantially and dynamically recalibrates survival prognosis in cACLD patients, outperforming static baseline predictors. This suggests that clinical surveillance and risk stratification should be continuously updated after each decompensation event rather than relying solely on initial disease staging.",
-      "why_it_matters": "For clinicians and patients managing chronic liver disease, this finding suggests that survival risk is not fixed at diagnosis \u2014 it must be reassessed each time a major complication occurs.",
-      "caveats": "observational design, secondary analysis, multicenter but retrospective cohort data likely included",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Important hepatology finding; limited everyday diet/microbiome relevance for general health audience.",
-      "pitch_angles": [
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "Dynamic Risk Reassessment After First Liver Decompensation May Outperform Static Staging in cACLD",
-          "hook": "A large individual participant data meta-analysis finds that first decompensation should trigger a full reset of survival risk estimates in compensated advanced chronic liver disease.",
-          "pitch_angle": "Pooling international cohort data, researchers show that first decompensation functions as a powerful, time-updated predictor of mortality \u2014 suggesting static baseline scores alone are insufficient for ongoing prognostication. The finding has direct implications for how hepatologists monitor and counsel patients after each clinical turning point."
-        }
-      ],
-      "run_date": "2026-12-15",
-      "category": "Gastroenterology",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
       "pmid": "43183141",
       "headline": "Combining two simple fluid tests catches nearly all tuberculosis cases that standard methods miss in the pleural space",
       "journal": "Microbiology Spectrum",
@@ -475,39 +676,6 @@
       "run_date": "2026-12-15",
       "category": "Nutritional Sciences",
       "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43158723",
-      "headline": "Putting Antibiotics Directly in the Bladder Could Fight Recurrent UTIs Without Wrecking Your Gut",
-      "journal": "Archives of Microbiology",
-      "pubdate": "2026 Dec 9",
-      "doi": "10.1007/s00203-026-05322-6",
-      "groundbreaking": "Major dietary or microbiome implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "This narrative review synthesizes the clinical challenges of urinary tract infections (UTIs) \u2014 predominantly caused by E. coli and complicated by antimicrobial resistance \u2014 and evaluates emerging localized treatment strategies. Rather than studying a cohort, the authors survey evidence for intravesical drug delivery (IDD), mucoadhesive formulations, antibacterial ionic liquids, and antimicrobial peptides as alternatives to systemic oral antibiotics. A key argument is that conventional antibiotic therapy disrupts the commensal gut and urogenital microbiome and drives multidrug resistance, whereas targeted bladder delivery could preserve microbiome integrity while improving therapeutic outcomes.",
-      "why_it_matters": "For the large share of women who experience recurrent UTIs, the idea that bypassing systemic antibiotics might protect gut microbiome health while still clearing infection highlights a potentially significant trade-off in standard care.",
-      "caveats": "review article (no original trial data), no primary human cohort, single-center authorship, clinical translation of IDD strategies remains early-stage",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Gut microbiome disruption angle relevant; review only, no clinical outcome data.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good / Everyday Health",
-          "headline": "Could Treating UTIs Locally Instead of With Oral Antibiotics Save Your Gut Microbiome?",
-          "hook": "Every round of antibiotics for a UTI may be quietly reshaping your gut microbiome \u2014 and researchers say there's a better way to deliver treatment.",
-          "pitch_angle": "A new review argues that putting antibiotics or antimicrobial peptides directly into the bladder could knock out recurrent UTIs without the systemic collateral damage that standard oral antibiotics inflict on gut and vaginal microbiomes. For the millions of women who cycle through repeated antibiotic courses each year, this localized approach represents a meaningful shift in how UTI management intersects with long-term microbiome health."
-        },
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "Intravesical Drug Delivery for UTIs: Sparing the Gut Microbiome While Tackling Resistance",
-          "hook": "Systemic antibiotic exposure from recurrent UTI treatment is an underappreciated driver of gut dysbiosis and resistance \u2014 a new review maps the case for localized bladder-targeted therapies.",
-          "pitch_angle": "This review outlines how intravesical delivery of mucoadhesive formulations, ionic liquids, and antimicrobial peptides could circumvent the microbiome disruption and multidrug-resistance selection pressure associated with repeated oral antibiotic courses for UTIs. For clinicians managing patients with recurrent infections, the microbiome-sparing potential of these approaches adds a new dimension to the antibiotic-stewardship conversation."
-        }
-      ],
-      "run_date": "2026-12-14",
-      "category": "Microbiology",
-      "chunk": "1/2",
       "status": "new"
     },
     {
@@ -748,33 +916,6 @@
       "run_date": "2026-12-13",
       "category": "Gastroenterology",
       "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43159033",
-      "headline": "A gut-targeted apheresis technique safely bridged a cancer patient's colitis when standard immunosuppressants were too dangerous to use",
-      "journal": "Clinical Journal of Gastroenterology",
-      "pubdate": "2026 Dec 9",
-      "doi": "10.1007/s12328-026-02508-9",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Clinicians in Japan report a single case of a 77-year-old man who developed grade 3 immune checkpoint inhibitor-induced colitis (ICIC) after atezolizumab therapy for lung cancer, complicated by empyema that made further immunosuppression dangerous. After steroids and infliximab failed, granulocyte-monocyte apheresis (GMA) was used as a bridging therapy to control colitis while antibiotics treated the infection; subsequent vedolizumab administration achieved sustained remission and mucosal healing. The case highlights GMA as a potential safe bridge in infliximab-refractory ICIC when active infection precludes standard immunosuppressants.",
-      "why_it_matters": "As immune checkpoint inhibitor use expands across cancer types, clinicians need strategies for managing severe colitis in patients who cannot safely receive standard immunosuppression \u2014 this case adds early evidence for GMA as a bridge therapy in that scenario.",
-      "caveats": "small sample (N<100), single-center, single case report \u2014 no generalizability",
-      "fact_check_note": "",
-      "relevance_score": 4,
-      "relevance_score_reason": "Niche clinical case report; relevant to GI specialists but very limited generalizability.",
-      "pitch_angles": [
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "GMA Bridges Infliximab-Refractory ICI Colitis When Active Infection Rules Out Immunosuppression",
-          "hook": "A Japanese case report describes granulocyte-monocyte apheresis as a safe bridge to vedolizumab in a cancer patient whose immune-related colitis could not be managed with infliximab due to concurrent empyema.",
-          "pitch_angle": "As oncologists increasingly prescribe immune checkpoint inhibitors and gastroenterologists manage the resulting colitis, this case offers a rare example of a non-immunosuppressive bridging strategy for the high-risk scenario of active infection complicating severe ICIC \u2014 warranting prospective evaluation."
-        }
-      ],
-      "run_date": "2026-12-13",
-      "category": "Gastroenterology",
-      "chunk": "2/2",
       "status": "new"
     },
     {
