@@ -1,8 +1,686 @@
 {
-  "last_updated": "2026-12-21T20:13:23.736268+00:00",
-  "total_studies": 1821,
-  "new_this_run": 46,
+  "last_updated": "2026-12-22T17:43:22.298293+00:00",
+  "total_studies": 1822,
+  "new_this_run": 3,
   "studies": [
+    {
+      "pmid": "43159880",
+      "headline": "MRI's newer rival \u2014 magnetic particle imaging \u2014 still lacks a common standard, stalling its path to patients",
+      "journal": "Physics in Medicine and Biology",
+      "pubdate": "2026 Dec 22",
+      "doi": "10.1088/1361-6560/aecc8f",
+      "groundbreaking": "Major public health implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers reviewed and classified all major magnetic particle imaging (MPI) scanner systems developed over the past decade, compiling performance metrics and scanner parameters across both commercial and research instruments. No human subjects were studied; this is a technical review of preclinical and prototype systems. The key finding is that the absence of a common classification scheme and cross-platform harmonization standards is a critical bottleneck preventing MPI from moving into clinical use.",
+      "why_it_matters": "Without harmonized standards, a promising radiation-free imaging technology that can directly track nanoparticles in real time cannot be safely or reliably translated to patient care.",
+      "caveats": "observational design",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Technical/regulatory review; indirect clinical relevance, no human data or novel findings.",
+      "pitch_angles": [
+        {
+          "publication_type": "New Scientist / General science",
+          "headline": "A promising new medical scanner can't reach patients because no one can agree on its standards",
+          "hook": "Magnetic particle imaging can track drug-laden nanoparticles through the body in real time \u2014 but it's stuck in a regulatory no-man's-land.",
+          "pitch_angle": "A new classification framework reveals that dozens of MPI scanner designs have emerged over two decades with no common benchmarks, making cross-site comparisons impossible. Harmonizing these systems is now identified as the single biggest obstacle between this radiation-free technology and clinical patients."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Genetics & Molecular Biology",
+      "chunk": "1/3",
+      "status": "new"
+    },
+    {
+      "pmid": "43075930",
+      "headline": "Workers exposed to engineered nanomaterials show signs of biological stress \u2014 but science can't yet say how dangerous it is",
+      "journal": "International Journal of Occupational Medicine and Environmental Health",
+      "pubdate": "2026 Dec 21",
+      "doi": "10.13075/ijomeh.1896.02877",
+      "groundbreaking": "Major public health implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a PRISMA-compliant scoping review of 34 epidemiological studies using biomonitoring data from workers occupationally exposed to engineered nanomaterials (ENMs). Studies consistently found biological responses \u2014 particularly oxidative stress and inflammation markers \u2014 in exposed workers, but the biomarkers used were non-specific to ENM exposure. The review concluded that current evidence is insufficient to establish exposure-response relationships or support quantitative occupational risk assessment.",
+      "why_it_matters": "As engineered nanomaterials are used in more industrial settings, the gap between detectable biological harm and regulatory risk standards leaves millions of workers in an evidence limbo with inadequate protections.",
+      "caveats": "observational design, small sample (N<100 in most constituent studies), secondary analysis",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Occupational health/nanotech public health gap; solid scoping review design but no new primary data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Undark / The Atlantic",
+          "headline": "Millions of Workers Are Exposed to Engineered Nanomaterials \u2014 And Science Still Can't Assess the Risk",
+          "hook": "Dozens of studies show that workers exposed to engineered nanomaterials display measurable biological stress responses \u2014 yet regulators still lack the tools to say how dangerous that exposure actually is.",
+          "pitch_angle": "A new scoping review finds that while biomonitoring consistently flags oxidative stress and inflammation in nanomaterial workers, the science is too fragmented and the biomarkers too non-specific to set safety thresholds \u2014 leaving a growing industrial workforce in regulatory limbo."
+        },
+        {
+          "publication_type": "Scientific American / Knowable Magazine",
+          "headline": "Why Detecting Nanomaterial Harm in Workers Is Harder Than It Sounds",
+          "hook": "The body responds to engineered nanomaterials \u2014 but the biological signals researchers measure can't yet be traced back to specific exposures, stalling occupational safety standards.",
+          "pitch_angle": "A scoping review of 34 studies highlights a fundamental scientific bottleneck: existing biomarkers of nanomaterial exposure are sensitive but not specific, making it nearly impossible to build the dose-response models that underpin workplace safety regulations."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Environmental Health",
+      "chunk": "1/1",
+      "status": "new"
+    },
+    {
+      "pmid": "43222417",
+      "headline": "AI protein-folding models stumble on disordered proteins \u2014 and that's a big problem for cancer biology",
+      "journal": "PLoS Computational Biology",
+      "pubdate": "2026 Dec 21",
+      "doi": "10.1371/journal.pcbi.1015012",
+      "groundbreaking": "Overturns prior research",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers benchmarked six generative structural AI models \u2014 including AlphaFold3 and Boltz-2x \u2014 against molecular dynamics simulations and experimental data to assess how well they represent the disordered, flexible states of the p53 tumor suppressor's transactivation domain. No single model consistently matched all experimental observables; AlphaFold3 and Boltz-2x in particular showed restricted conformational sampling and overestimated helical structure. The study also found that dual phosphorylation of p53 at two key sites compacted the protein's shape, raising hypotheses about how post-translational modifications may regulate its cancer-suppressing interactions.",
+      "why_it_matters": "Because roughly 40% of human proteins are intrinsically disordered \u2014 including many cancer-driving molecules \u2014 the finding that leading AI structural models systematically misrepresent this class of proteins has broad implications for drug discovery.",
+      "caveats": "purely computational with no validation",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Counterintuitive AI limitation finding, cancer biology relevance, but purely computational.",
+      "pitch_angles": [
+        {
+          "publication_type": "Wired / The Atlantic",
+          "headline": "AlphaFold Has a Blind Spot \u2014 and It Could Hamper Cancer Drug Discovery",
+          "hook": "The AI tools celebrated for solving the protein-folding problem appear to systematically misrepresent a whole category of proteins \u2014 including one of the most important tumor suppressors in human biology.",
+          "pitch_angle": "A new benchmarking study finds that AlphaFold3 and other leading generative models overestimate structural rigidity in intrinsically disordered proteins, which make up a large fraction of disease-relevant targets. For drug hunters trying to design molecules that bind to flexible proteins like p53, this blind spot could mean years of misdirected effort."
+        },
+        {
+          "publication_type": "Scientific American / Knowable Magazine",
+          "headline": "Proteins That Refuse to Hold a Shape Are Outsmarting Our Best AI Models",
+          "hook": "Many proteins don't have a fixed 3-D structure \u2014 they constantly shift shape \u2014 and new research suggests AI tools trained to predict protein structure handle this flexibility poorly.",
+          "pitch_angle": "By testing six AI structural models against rigorous molecular dynamics simulations and experimental data for a disordered region of p53, researchers found that no model reliably reproduced the protein's real-world behavior. The results highlight a systematic gap in computational structural biology that could limit the promise of AI-driven drug discovery for cancer and other diseases."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Genetics & Molecular Biology",
+      "chunk": "2/3",
+      "status": "new"
+    },
+    {
+      "pmid": "42971798",
+      "headline": "The UK's Go-To Science Media Hub Accepts Funding from Tobacco Lobbyists \u2014 and Its Expert Comments Favor Industry-Friendly Research",
+      "journal": "Journal of epidemiology and community health",
+      "pubdate": "2026 Dec 21",
+      "doi": "10.1136/jech-2025-224730",
+      "groundbreaking": "Counterintuitive finding / Major public health implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers at the London School of Hygiene & Tropical Medicine and the University of Edinburgh analyzed the funding, governance, and 2019 expert commentaries published by the UK Science Media Centre (SMC) \u2014 a widely cited source of rapid scientific reactions for journalists. They found the SMC had accepted funding from health-harming industries including alcohol, food and drink companies, and organizations representing tobacco industry clients. Statistical analysis of SMC Rapid Reactions found that expert comments were significantly more positive about industry-favorable public health studies than about studies with findings unfavorable to industry.",
+      "why_it_matters": "Because journalists and broadcasters routinely rely on the SMC for rapid expert commentary, undisclosed pro-industry framing in its outputs could systematically skew public understanding of health risks linked to powerful commercial sectors.",
+      "caveats": "observational design, secondary analysis, single-year snapshot (2019 data), UK-specific institution",
+      "fact_check_note": "",
+      "relevance_score": 9,
+      "relevance_score_reason": "Counterintuitive, major media/public health implication, rigorous institutional analysis directly relevant to science journalism.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Atlantic / Undark",
+          "headline": "The Science Explainer Journalists Trust Is Funded by the Industries It Covers",
+          "hook": "A new peer-reviewed analysis finds that the UK Science Media Centre \u2014 whose expert quotes appear in thousands of news stories \u2014 has accepted funding from tobacco lobbyists and tends to publish more positive commentary on research that favors industry.",
+          "pitch_angle": "Researchers statistically analyzed the SMC's Rapid Reactions and found a significant pro-industry skew in expert comments, raising uncomfortable questions about whether a key gatekeeper of science journalism is compromised by its funders. The findings matter beyond the UK: the SMC model has been replicated in a dozen countries, including the US, Australia, and Canada."
+        },
+        {
+          "publication_type": "Columbia Journalism Review / Nieman Lab / General science",
+          "headline": "Study Finds Science Media Centre Expert Comments Skew Pro-Industry \u2014 a Warning for Science Journalists Everywhere",
+          "hook": "Journalists who rely on the Science Media Centre for fast expert quotes may be getting a subtly industry-filtered view of public health evidence, according to a new analysis of the organization's funding and 2019 commentary outputs.",
+          "pitch_angle": "The study documents that the SMC has taken money from health-harming industries and that its expert commentaries are statistically more favorable toward industry-friendly research findings. For science reporters, the findings suggest a need to scrutinize rapid-reaction services as carefully as the studies they comment on."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Public Health & Epidemiology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43218033",
+      "headline": "A gene variant linked to a brain disorder causes no symptoms in four family members \u2014 upending how it's classified",
+      "journal": "Gene",
+      "pubdate": "2026 Dec 20",
+      "doi": "10.1016/j.gene.2026.150536",
+      "groundbreaking": "Counterintuitive finding / Overturns prior research",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Clinicians at a prenatal diagnosis center in Shenzhen identified a frameshift variant in the MED12L gene \u2014 a type of mutation previously classified as pathogenic or likely pathogenic for Nizon-Isidor syndrome, a neurodevelopmental disorder \u2014 in a fetus and three maternal relatives. RNA experiments showed the variant escapes nonsense-mediated mRNA decay, meaning the damaged transcript is not destroyed as expected, and all four family members carrying the variant displayed no clinical signs of the syndrome. The authors argue the variant should be reclassified as a variant of uncertain significance, and that incomplete penetrance must be considered when interpreting MED12L variants in prenatal settings.",
+      "why_it_matters": "This case suggests that standard genomic classification rules can misclassify variants with real consequences for prenatal decision-making, underscoring the need for functional RNA evidence alongside computational predictions.",
+      "caveats": "small sample (N<100), single-center, short follow-up",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Counterintuitive, overturns classification standard, clear prenatal diagnosis stakes.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Atlantic / Undark",
+          "headline": "A 'Pathogenic' Gene Variant Caused No Disease \u2014 Now Scientists Must Rethink the Rulebook",
+          "hook": "A frameshift mutation in a gene associated with intellectual disability caused no symptoms in four family members, exposing a flaw in the genetic classification system used to guide life-altering prenatal decisions.",
+          "pitch_angle": "Genomic medicine increasingly uses standardized rules to label variants as dangerous or benign, but this case shows those rules can fail \u2014 with profound consequences for families facing prenatal diagnoses. It raises urgent questions about how much functional lab evidence should be required before a variant is called pathogenic."
+        },
+        {
+          "publication_type": "Scientific American / Knowable Magazine",
+          "headline": "When a 'Broken' Gene Does Nothing: Rethinking Nonsense-Mediated Decay in Genetic Diagnosis",
+          "hook": "A frameshift mutation in MED12L that should have triggered cellular RNA destruction instead escaped it \u2014 and the four people carrying it are all clinically normal, challenging a cornerstone assumption in clinical genetics.",
+          "pitch_angle": "Nonsense-mediated decay is supposed to destroy defective RNA transcripts, and clinical guidelines lean heavily on that mechanism when classifying disease-causing variants. This study finds the mechanism can fail silently, with no outward effect \u2014 a discovery that could reshape how labs validate genetic variants before reporting them to patients."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Genetics & Molecular Biology",
+      "chunk": "3/3",
+      "status": "new"
+    },
+    {
+      "pmid": "43212741",
+      "headline": "China's first homegrown gene therapy for hemophilia B signals a shift in the global AAV drug landscape",
+      "journal": "Human Gene Therapy",
+      "pubdate": "2026 Dec 18",
+      "doi": "10.1177/10430342261516326",
+      "groundbreaking": "Major public health implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This review traces the development of adeno-associated virus (AAV)-based gene therapy in China, culminating in the first domestically developed hemophilia B gene therapy product, and examines the scientific and manufacturing challenges that remain. The authors synthesize advances in capsid engineering, immunogenicity management, and GMP manufacturing, while analyzing the structural opportunities and gaps in China's emerging gene therapy ecosystem. The review argues that next-generation capsid discovery and precision delivery technologies could expand AAV beyond gene replacement into a broader therapeutic platform.",
+      "why_it_matters": "China's entry into the AAV gene therapy market with a domestically developed product could accelerate global access, intensify competition, and reshape the economics of a field currently dominated by drugs costing millions of dollars per dose.",
+      "caveats": "None identified",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Major public health and policy hook; gene therapy access implications; review only.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Atlantic / Undark",
+          "headline": "Gene Therapy's Next Frontier Is Made in China",
+          "hook": "While Western biotech companies charge millions for single-dose gene therapies, China has just approved its first domestically developed AAV product \u2014 and it could change who gets access to these treatments.",
+          "pitch_angle": "A new review charts China's rapid rise in AAV gene therapy, from building indigenous vector platforms to approving a homegrown hemophilia B treatment. If China scales manufacturing and drives down costs, it could force a reckoning with the access crisis that has kept most patients worldwide from benefiting from gene therapies at all."
+        },
+        {
+          "publication_type": "Scientific American / STAT News-style general science",
+          "headline": "How China Is Reinventing the Delivery Vehicle at the Heart of Gene Therapy",
+          "hook": "The tiny viral capsid that ferries gene therapies into human cells is being re-engineered in Chinese labs \u2014 with the first approved domestic product already pointing toward what comes next.",
+          "pitch_angle": "A comprehensive review of AAV gene therapy development in China highlights advances in capsid engineering and manufacturing that have enabled the country's first approved hemophilia B gene therapy. The authors argue these technical gains position China to move AAV beyond rare disease replacement therapy toward a versatile platform for a wider range of conditions."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Genetics & Molecular Biology",
+      "chunk": "2/3",
+      "status": "new"
+    },
+    {
+      "pmid": "43209711",
+      "headline": "Many Brazilian Healthcare Workers Don't Recognize Stealthing as Sexual Violence \u2014 and Their Biases May Harm Patients",
+      "journal": "Ciencia & saude coletiva",
+      "pubdate": "2026 Dec 18",
+      "doi": "10.1590/1413-812320263112.07612025",
+      "groundbreaking": "First-in-class human study / Major public health implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted semi-structured interviews with 21 healthcare professionals (physicians, nurses, and psychologists) working in Brazil's public health system across five regions to explore how they respond to stealthing \u2014 the non-consensual removal of a condom during sex. The study found widespread unfamiliarity with the term and a tendency to minimize stealthing as sexual violence. Participants' accounts revealed that gender stereotypes, moral judgments about sexuality, and generational biases shape care practices in ways that may create barriers for patients seeking help.",
+      "why_it_matters": "If healthcare workers fail to recognize stealthing as sexual violence, survivors may face inadequate access to STI prevention, emergency contraception, and psychological support across public health systems.",
+      "caveats": "small sample (N<100), qualitative design, single-country (Brazil), self-reported outcomes",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Important public health and gender violence angle; small qualitative sample limits generalizability.",
+      "pitch_angles": [
+        {
+          "publication_type": "Undark / The Atlantic",
+          "headline": "Healthcare Workers Often Don't See Stealthing as Violence \u2014 Survivors Pay the Price",
+          "hook": "When a Brazilian nurse or physician doesn't recognize the non-consensual removal of a condom as sexual violence, patients may leave clinics without STI testing, emergency contraception, or trauma referrals.",
+          "pitch_angle": "A first-of-its-kind qualitative study in Brazil found that gender bias and moral judgments about sexuality shape how health workers respond to stealthing survivors. The findings raise urgent questions about whether public health systems worldwide are equipped to treat this form of sexual violence at all."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Public Health & Epidemiology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43212038",
+      "headline": "Africa Got Five Million Mpox Vaccine Doses \u2014 But Delivery Gaps Mean Only Two Million Were Actually Given",
+      "journal": "BMJ Global Health",
+      "pubdate": "2026 Dec 18",
+      "doi": "10.1136/bmjgh-2026-024434",
+      "groundbreaking": "Major public health implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers from Africa CDC and WHO analyzed the first year of continental mpox vaccination across Africa following the 2024 emergency declaration driven by the clade Ib strain. Between August 2024 and December 2025, more than 5 million doses were delivered to 16 African countries, yet only 2 million were administered across 14 countries. The report finds that equitable vaccine access alone is insufficient \u2014 regulatory delays, limited local safety data, surveillance gaps, and funding shortfalls severely constrained deployment.",
+      "why_it_matters": "The findings suggest that future pandemic responses in Africa require advance financing, accelerated regulatory pathways, and embedded implementation research \u2014 not just vaccine supply \u2014 to close the gap between doses delivered and doses given.",
+      "caveats": "observational design, single-region (Africa), no control group, programmatic report rather than independent study",
+      "fact_check_note": "",
+      "relevance_score": 8,
+      "relevance_score_reason": "Pandemic preparedness topic, major public health hook, WHO/Africa CDC authorship, global equity angle.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Atlantic",
+          "headline": "Africa Had the Mpox Vaccines \u2014 So Why Did Millions Go Unused?",
+          "hook": "More than 5 million mpox vaccine doses reached African countries, but only 2 million were actually administered \u2014 revealing that vaccine equity is only half the battle.",
+          "pitch_angle": "A new report from Africa CDC and WHO dissects why the continent's first major mpox vaccination campaign fell short of its potential despite unprecedented supply. The story is a cautionary tale about regulatory bottlenecks, funding gaps, and the assumption that getting doses to countries is the same as getting them into arms."
+        },
+        {
+          "publication_type": "Scientific American",
+          "headline": "The Mpox Clade Ib Outbreak Exposed a Flaw in Global Vaccine Emergency Logic",
+          "hook": "Even after a continent receives millions of vaccine doses, delayed regulatory approvals and absent local efficacy data can stall an entire emergency immunization campaign.",
+          "pitch_angle": "This operational analysis of Africa's 2024\u20132025 mpox response highlights structural failures in emergency vaccine deployment \u2014 from regulatory readiness to pharmacovigilance infrastructure \u2014 that go unaddressed by dose-donation frameworks alone. It suggests the global health community needs to rethink what 'vaccine access' actually means."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Public Health & Epidemiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43207367",
+      "headline": "Vaping Tracks Poverty, But Nicotine Pouches Are a Teen Status Symbol for the Affluent",
+      "journal": "Scandinavian journal of public health",
+      "pubdate": "2026 Dec 17",
+      "doi": "10.1177/14034948261508122",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a cross-sectional survey of 15,957 adolescents (grades 9 and 11) across Stockholm County in 2022, researchers examined self-reported use of e-cigarettes, nicotine pouches, cigarettes, and snus in relation to parental education, occupation, and neighborhood affluence. Current e-cigarette use was roughly twice as common among teens with less-educated or unemployed parents (16\u201319%) compared to those with more educated, employed parents. Counterintuitively, nicotine pouch use \u2014 a newer tobacco-free product \u2014 was most prevalent among adolescents in the most affluent areas, with current use at 17.6% and daily use at 10.5%.",
+      "why_it_matters": "The divergent socioeconomic patterns of vaping versus nicotine pouch use suggest that public health messaging and regulation may need to target very different teen populations for each product.",
+      "caveats": "observational design, self-reported outcomes, single-region (Stockholm County, Sweden), cross-sectional",
+      "fact_check_note": "",
+      "relevance_score": 8,
+      "relevance_score_reason": "Counterintuitive finding, large adolescent cohort (N~16,000), clear public health hook on novel nicotine products.",
+      "pitch_angles": [
+        {
+          "publication_type": "Scientific American / New Scientist",
+          "headline": "Why Nicotine Pouches Are a Teen Trend Among the Well-Off While Vaping Hits the Disadvantaged Hardest",
+          "hook": "A large Swedish study found that nicotine pouches \u2014 marketed as a sleek, tobacco-free alternative \u2014 are predominantly used by affluent teens, flipping the usual pattern where tobacco products skew toward disadvantaged youth.",
+          "pitch_angle": "Analysis of nearly 16,000 Stockholm adolescents shows that vaping, like smoking, follows classic socioeconomic deprivation gradients, but nicotine pouches have carved out a distinct market among privileged teens. The split suggests regulators may need product-specific strategies rather than one-size-fits-all nicotine policies."
+        },
+        {
+          "publication_type": "Health.com / Women's Health",
+          "headline": "New Nicotine Pouches Are More Popular Among Wealthy Teens Than Vaping \u2014 Here's Why That Matters",
+          "hook": "While vaping is twice as common among teens from low-income families, a new study finds that nicotine pouches have become surprisingly popular among affluent Swedish adolescents.",
+          "pitch_angle": "A survey of nearly 16,000 Swedish teens reveals that nicotine pouches \u2014 discreet, spitless, and heavily marketed \u2014 have found a foothold among higher-income youth who might otherwise never have picked up a traditional tobacco product. Health experts say this signals a need to rethink who is targeted by nicotine prevention campaigns."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Public Health & Epidemiology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43204485",
+      "headline": "Drone Medevac Could Save Lives on the Modern Battlefield \u2014 or Doom the Soldiers It's Meant to Rescue",
+      "journal": "Military Medicine",
+      "pubdate": "2026 Dec 17",
+      "doi": "10.1093/milmed/usag571",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "A narrative review examined the medical feasibility of uncrewed casualty evacuation systems \u2014 drones and autonomous ground vehicles \u2014 being reported in use in Ukraine. The review synthesized evidence on transport physiology, en-route care capability, and evacuation outcomes, drawing on data including 1,267 attended combat transports (46.6% of which required a life-saving intervention en route) and 19,000+ civilian air-medical transports (5.1% critical events). The author identifies a 'contested evacuation paradox': removing human crew to reduce exposure to enemy fire simultaneously removes the monitoring and treatment capability that may prevent the casualty from dying in transit.",
+      "why_it_matters": "As autonomous military systems proliferate on modern battlefields, this framework suggests that drone medevac cannot be evaluated on transport capability alone \u2014 clinical risk to individual patients must be systematically weighed against reduced crew exposure.",
+      "caveats": "observational design, narrative review (non-exhaustive), no pooled estimates, no patient outcome data from uncrewed missions, single-author",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Counterintuitive finding, strong public interest hook, rigorous framework; narrative review limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Wired",
+          "headline": "The Drone Medevac Paradox: Saving Soldiers by Removing the People Who Keep Them Alive",
+          "hook": "Nearly half of all attended battlefield evacuations require a life-saving intervention en route \u2014 which means pulling the human crew out of the equation may be more dangerous than the drones are designed to prevent.",
+          "pitch_angle": "Uncrewed evacuation systems are already operating in Ukraine, but a new military medicine analysis finds the technology faces a fundamental tension: the same crew removal that reduces exposure to drone strikes and mines also eliminates the medic who might otherwise stop a casualty from dying in transit. A proposed five-domain medical feasibility framework could help commanders decide when robotic medevac is actually the safer choice."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Public Health & Epidemiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "42663382",
+      "headline": "Hand hygiene remains the single most effective tool against drug-resistant hospital infections \u2014 yet compliance is still failing worldwide",
+      "journal": "Reviews on Environmental Health",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1515/reveh-2026-0112",
+      "groundbreaking": "Major public health implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a PRISMA 2020-compliant systematic review of 43 high-quality studies (selected from 190 screened records, published 1980\u20132025) on the epidemiology of healthcare-associated infections (HAIs), antimicrobial resistance patterns, and infection prevention challenges. Urinary tract, respiratory, bloodstream, and skin infections were the most common HAIs, with ICUs identified as the highest-risk settings. The spread of multidrug-resistant organisms was flagged as the primary obstacle to infection control, while hand hygiene adherence remained the most evidence-supported preventive measure.",
+      "why_it_matters": "HAIs affect hundreds of millions of patients annually and are a primary driver of antimicrobial resistance globally, yet the review highlights persistent gaps between evidence-based prevention knowledge and real-world healthcare practice.",
+      "caveats": "observational design, secondary analysis",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Antibiotic resistance topic bonus; systematic review quality; findings largely confirmatory rather than novel.",
+      "pitch_angles": [
+        {
+          "publication_type": "General science / Health.com",
+          "headline": "Hospital Superbugs Are Getting Harder to Fight \u2014 And the Solution Is Still Just Washing Your Hands",
+          "hook": "A sweeping review of four decades of research confirms that hand hygiene remains the most powerful tool against hospital-acquired infections \u2014 even as multidrug-resistant pathogens make those infections deadlier than ever.",
+          "pitch_angle": "A systematic review synthesizing 43 studies spanning 45 years finds that ICUs remain hotbeds for multidrug-resistant HAIs and that antimicrobial resistance is now the main barrier to infection control, while the most effective countermeasure \u2014 hand hygiene \u2014 continues to suffer from poor compliance in healthcare settings worldwide."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Environmental Health",
+      "chunk": "1/1",
+      "status": "new"
+    },
+    {
+      "pmid": "43193586",
+      "headline": "Firefighting alone \u2014 even without smoking \u2014 triggers early kidney injury signals that persist the next morning",
+      "journal": "Journal of Exposure Science & Environmental Epidemiology",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1038/s41370-026-01010-1",
+      "groundbreaking": "Major public health implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers collected three urine samples from non-smoking and smoking firefighters \u2014 before, immediately after, and the morning after fire combat \u2014 and measured kidney injury biomarkers alongside metals and PAH metabolites. Firefighting tasks elevated creatinine by 8\u201310% with values remaining high 24 hours post-exposure, and non-smoking firefighters showed a 28.5% post-fire increase in NGAL, a kidney injury marker; arsenic and nickel exceeded recommended urinary limits in participants. Smoking compounded all biomarker elevations, with smokers showing NGAL levels 27\u201379% higher than non-smokers.",
+      "why_it_matters": "As climate change drives more frequent and intense wildfires, understanding how fire-generated toxicants silently stress kidney function in first responders has urgent implications for occupational health protections worldwide.",
+      "caveats": "small sample (N<100), observational design, single-center, short follow-up",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Climate-health and occupational health hook; human biomonitoring but small sample, observational.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com / Women's Health",
+          "headline": "Firefighters' Kidneys Are Taking a Hit \u2014 Even One Shift After a Fire",
+          "hook": "A single fire combat shift raises kidney stress markers in firefighters the very next morning, a new study suggests \u2014 and smoking makes it significantly worse.",
+          "pitch_angle": "Portuguese researchers found that exposure to fire-generated PAHs and heavy metals elevates multiple kidney injury biomarkers in firefighters even 24 hours after a shift, with arsenic and nickel exceeding safety limits; the findings underscore the hidden, long-term health toll on first responders as wildfires become more common."
+        },
+        {
+          "publication_type": "Scientific American / Undark",
+          "headline": "In an Era of Megafires, a Hidden Threat to Firefighters: Silent Kidney Damage",
+          "hook": "New biomonitoring data suggest that the toxic stew of metals and PAHs released by fires begins altering kidney function biomarkers in firefighters within hours \u2014 and the damage lingers overnight.",
+          "pitch_angle": "A human biomonitoring study of firefighters in Portugal found persistent post-fire elevations of creatinine, cystatin-C, and NGAL \u2014 early indicators of kidney stress \u2014 alongside urinary arsenic and nickel levels exceeding safety thresholds, raising questions about cumulative renal risk for a workforce on the front lines of increasingly frequent extreme fire events."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Environmental Health",
+      "chunk": "1/1",
+      "status": "new"
+    },
+    {
+      "pmid": "43198032",
+      "headline": "Common plastic antioxidant transforms into novel pollutants within minutes indoors",
+      "journal": "Environmental Science & Technology",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1021/acs.est.6c13500",
+      "groundbreaking": "First-in-class human study / Counterintuitive finding / Major public health implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers used flowtube and ambient exposure experiments to show that Weston 705, a widely used organophosphite antioxidant mixture found in plastics, reacts with indoor ozone in under 20 minutes to form three novel organophosphate ester (OPE) contaminants with up to 95% conversion yield. All three novel OPEs were detected in house and office dust collected in Hefei, eastern China, at detection frequencies up to 100% and median concentrations up to 313 ng/g. Hazard assessment found these newly formed OPEs are more environmentally persistent than most traditional OPEs currently monitored by regulators.",
+      "why_it_matters": "Everyday indoor chemistry may be silently converting a legal industrial additive into more persistent toxic contaminants that accumulate in the dust people\u2014including children\u2014are routinely exposed to.",
+      "caveats": "single-center, observational design, limited geographic scope (Hefei, China), no human exposure or health outcome data",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Emerging indoor contaminant with PFAS-like persistence angle; single-city sampling limits generalizability.",
+      "pitch_angles": [
+        {
+          "publication_type": "Scientific American / Undark",
+          "headline": "Your Home's Air Is Turning a Common Plastic Additive Into a New Class of Pollutants",
+          "hook": "A widely used industrial antioxidant added to plastics reacts with ordinary indoor ozone in under 20 minutes to produce novel, highly persistent chemical contaminants found in house dust.",
+          "pitch_angle": "Weston 705, a mass-produced additive present in many plastic consumer goods, rapidly oxidizes indoors to form three previously unidentified organophosphate esters detected in both homes and offices. Because these transformation products are more persistent than most regulated OPEs and form under typical indoor air conditions, they represent a blind spot in current chemical safety frameworks."
+        },
+        {
+          "publication_type": "Health.com / Women's Health",
+          "headline": "The Invisible Chemical Reaction Happening in Your Home Right Now",
+          "hook": "Scientists found that a common plastic additive converts into potentially more harmful compounds within minutes when it encounters the ozone naturally present in indoor air.",
+          "pitch_angle": "New research suggests indoor air chemistry can transform legal industrial chemicals into novel pollutants that settle into household dust\u2014the same dust children and pets contact daily. The findings suggest that current safety assessments of plastics additives may be missing what happens to those chemicals once they enter your home."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Environmental Health",
+      "chunk": "1/1",
+      "status": "new"
+    },
+    {
+      "pmid": "43198693",
+      "headline": "Tap water disinfection creates previously unknown toxic compounds when algae and mixed halogens collide",
+      "journal": "Environmental Pollution",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1016/j.envpol.2026.129776",
+      "groundbreaking": "First-in-class human study / Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Using a non-targeted screening workflow on tap water and laboratory-chlorinated algal organic matter samples, researchers identified five known halogenated benzoquinones (HBQs) and tentatively identified two previously unreported compounds simultaneously containing chlorine, bromine, and iodine\u2014the first HBQs of their kind. Mechanistic experiments using tyrosine as a model compound, supported by density functional theory calculations, revealed that different halogens form via distinct chemical pathways: hydroxyl-radical chain reactions drive chlorinated and brominated HBQs, while iodinated HBQs form through a separate water-bridge mechanism. The study provides a workflow for detecting an expanded universe of disinfection byproducts in drinking water.",
+      "why_it_matters": "As algal blooms increasingly affect drinking water sources worldwide, standard chlorination may be generating a previously undetected class of toxic byproducts that current regulatory monitoring frameworks are not designed to catch.",
+      "caveats": "observational design, laboratory/model compound conditions, no human health outcome data, limited geographic sampling",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Drinking water safety with climate-linked algal bloom angle; strong public health hook, no human health data yet.",
+      "pitch_angles": [
+        {
+          "publication_type": "Scientific American / Knowable Magazine",
+          "headline": "Chlorinating Algae-Laden Water Creates Toxic Compounds No One Knew to Look For",
+          "hook": "When researchers screened chlorinated algal water without assuming what they'd find, they discovered two entirely new classes of toxic disinfection byproducts that existing monitoring programs would miss entirely.",
+          "pitch_angle": "Standard water treatment guidelines regulate a narrow list of known disinfection byproducts, but this study used an open-ended chemical screening approach to find novel triple-halogenated compounds forming in water that contains algae\u2014a scenario growing more common as climate change intensifies harmful algal blooms. The findings suggest that the chemical complexity of treated drinking water may be significantly underestimated, and that current risk frameworks need updating."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Environmental Health",
+      "chunk": "1/1",
+      "status": "new"
+    },
+    {
+      "pmid": "43198027",
+      "headline": "Hundreds of unmonitored toxic compounds \u2014 including never-before-seen DDT relatives \u2014 found accumulating in San Francisco Bay seals",
+      "journal": "Environmental Science & Technology",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1021/acs.est.6c08072",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Using advanced two-dimensional gas chromatography with high-resolution mass spectrometry, researchers analyzed harbor seals (Phoca vitulina) from San Francisco Bay for halogenated organic compounds. Of 671 HOCs detected, 347 had been previously reported in scientific literature but are not routinely monitored, and 111 were entirely new to the marine mammal literature \u2014 including highly chlorinated DDT relatives and a group of methylthio-PCBs. The findings indicate that a large fraction of persistent organic pollutants accumulating in marine food webs remains uncharacterized by standard monitoring programs.",
+      "why_it_matters": "San Francisco Bay is a heavily monitored estuary, yet this study reveals that current regulatory screening misses the vast majority of halogenated contaminants building up in wildlife \u2014 and potentially in humans who consume Bay seafood.",
+      "caveats": "observational design, single-center",
+      "fact_check_note": "",
+      "relevance_score": 9,
+      "relevance_score_reason": "Counterintuitive finding; major environmental monitoring gap with public health implications; rigorous analytical design.",
+      "pitch_angles": [
+        {
+          "publication_type": "bioGraphic / National Geographic",
+          "headline": "San Francisco Bay Seals Are Accumulating Hundreds of Toxic Chemicals We've Never Even Monitored",
+          "hook": "Scientists found 671 halogenated organic compounds in harbor seals from one of the most studied estuaries in the world \u2014 and more than half had never been monitored in marine mammals.",
+          "pitch_angle": "Despite decades of cleanup efforts, San Francisco Bay seals are carrying a chemical legacy far more complex than regulators realize, including 111 compounds completely new to science and highly chlorinated forms of DDT thought to have faded from ecosystems. The findings expose a fundamental blind spot in how we screen for persistent pollution in coastal wildlife."
+        },
+        {
+          "publication_type": "Scientific American / Wired",
+          "headline": "New Mass Spectrometry Technique Reveals a Hidden Universe of Toxic Chemicals in Bay Area Wildlife",
+          "hook": "A cutting-edge analytical method uncovered over 100 previously unknown halogenated compounds in seal tissue \u2014 suggesting standard pollution monitoring captures only a fraction of what's actually there.",
+          "pitch_angle": "By deploying comprehensive two-dimensional gas chromatography paired with high-resolution mass spectrometry, researchers found that conventional monitoring programs may be missing the majority of persistent organic pollutants accumulating in marine food webs. The technique could reshape how environmental agencies screen for chemical contamination in coastal ecosystems."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Environmental Health",
+      "chunk": "1/1",
+      "status": "new"
+    },
+    {
+      "pmid": "43196160",
+      "headline": "Carbon monoxide contamination cripples hydrogen storage alloys by trapping hydrogen at the surface",
+      "journal": "Physical Chemistry Chemical Physics",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1039/d6cp03702j",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Using first-principles (DFT) calculations, researchers modeled how carbon monoxide adsorbs onto different crystal face orientations of zirconium-cobalt (ZrCo) alloys used for hydrogen storage. The study is entirely computational. The key finding is that CO poisoning is facet-dependent \u2014 preferred adsorption sites differ across crystal faces \u2014 and that CO contamination sharply raises hydrogen diffusion barriers, trapping hydrogen at the surface and degrading storage performance.",
+      "why_it_matters": "Identifying which crystal faces of hydrogen storage alloys are most vulnerable to CO poisoning could guide the design of more robust materials for practical hydrogen energy systems.",
+      "caveats": "purely computational with no validation",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Computational materials study; relevant to hydrogen energy but no experimental validation.",
+      "pitch_angles": [
+        {
+          "publication_type": "General science / Wired",
+          "headline": "A trace gas is quietly sabotaging hydrogen storage \u2014 and the damage depends on which way the crystal faces",
+          "hook": "Even tiny amounts of carbon monoxide can lock hydrogen atoms in place inside the alloys meant to store them, and the severity depends on the atomic geometry of the material's surface.",
+          "pitch_angle": "Atomic-scale simulations reveal that CO poisoning of ZrCo hydrogen storage alloys is not uniform \u2014 it hits hardest on specific crystal faces, raising the energy barrier for hydrogen movement and effectively trapping it. The findings point toward a crystal-engineering strategy for building CO-resistant hydrogen storage materials needed for practical fuel-cell vehicles and grid storage."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Genetics & Molecular Biology",
+      "chunk": "1/3",
+      "status": "new"
+    },
+    {
+      "pmid": "43204953",
+      "headline": "3D-printed sampler discovers 23 previously unknown organophosphate-type chemicals lurking in coastal seawater",
+      "journal": "Water Research",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1016/j.watres.2026.127553",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers developed a custom 3D-printed in situ water sampler packed with multiple sorbent materials and deployed it in Jiaozhou Bay, China, to screen for organophosphorus compounds across a wide range of chemical properties. The device captured 8,341 chemical features \u2014 including 108 organophosphate-diagnostic fragments \u2014 compared to only 5,364 features from a standard grab sample, and tentatively identified 49 novel organophosphorus candidates, 23 of which had never previously been reported in any environmental matrix. Toxicity screening flagged several compounds as high priority, with one candidate (DEGBBCPP) found at concentrations up to 319 ng/L.",
+      "why_it_matters": "Organophosphate esters are used in flame retardants and plasticizers found in everyday products, and this method suggests that coastal waters worldwide may harbor a far larger and more diverse pool of these contaminants than current monitoring captures.",
+      "caveats": "observational design, single-center, short follow-up",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Novel detection method with environmental contamination implications; limited to one Chinese bay site.",
+      "pitch_angles": [
+        {
+          "publication_type": "Scientific American / New Scientist",
+          "headline": "A 3D-Printed Sampler Found Dozens of Unknown Toxic Chemicals Hiding in Coastal Waters",
+          "hook": "A custom-built 3D-printed water sampler detected 23 organophosphorus compounds never before found in any environmental sample \u2014 suggesting coastal monitoring programs are missing much of what's actually there.",
+          "pitch_angle": "Standard water sampling methods are poorly suited to capturing the full range of organophosphate esters \u2014 chemicals used in flame retardants and plastics that are increasingly flagged as environmental and health concerns. The new device outperformed conventional approaches and could become a scalable tool for detecting emerging contaminants in coastal ecosystems worldwide."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Environmental Health",
+      "chunk": "1/1",
+      "status": "new"
+    },
+    {
+      "pmid": "43216364",
+      "headline": "A routine first-trimester blood protein may flag glucose and growth complications in PCOS pregnancies",
+      "journal": "Placenta",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1016/j.placenta.2026.12.013",
+      "groundbreaking": "Major public health implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a prospective cohort of 659 pregnant women (248 with PCOS, 411 without), researchers found that higher first-trimester PAPP-A levels \u2014 already measured in routine aneuploidy screening \u2014 were independently associated with impaired glucose metabolism and large-for-gestational-age births. PCOS itself was associated with a nearly threefold increased odds of impaired glucose metabolism. However, the association between PAPP-A and composite adverse perinatal outcomes became non-significant after excluding large-for-gestational-age and macrosomic births, suggesting the link was driven primarily by excess fetal growth.",
+      "why_it_matters": "Because PAPP-A is already collected in routine first-trimester screening, these findings suggest it may carry metabolic information beyond chromosomal risk \u2014 potentially useful for earlier monitoring of PCOS pregnancies, though its predictive value remains uncertain.",
+      "caveats": "single-center, observational design",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Human cohort N=659, PCOS public health relevance, clean prospective design, one center.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com / Women's Health",
+          "headline": "A Blood Test Already Done in Pregnancy Could Signal Metabolic Trouble in Women with PCOS",
+          "hook": "A protein measured in routine first-trimester prenatal screening may reveal which pregnant women with PCOS are heading toward blood sugar problems and oversized babies \u2014 months before those complications typically show up.",
+          "pitch_angle": "A prospective study of 659 pregnant women found that higher first-trimester PAPP-A levels were associated with impaired glucose metabolism and large-for-gestational-age births specifically in PCOS pregnancies. Because PAPP-A is already collected as standard care, the finding raises the possibility that existing data could be used to identify at-risk PCOS pregnancies earlier \u2014 though researchers caution its predictive value is not yet established."
+        },
+        {
+          "publication_type": "Knowable Magazine / General science",
+          "headline": "PCOS Pregnancies Leave Clues in a Routine First-Trimester Test \u2014 If Doctors Know Where to Look",
+          "hook": "A protein that obstetricians measure to screen for chromosomal abnormalities may quietly encode information about placental function and metabolic risk in women with polycystic ovary syndrome.",
+          "pitch_angle": "New research finds that PAPP-A levels in the first trimester are associated with glucose metabolism problems and excessive fetal growth in PCOS pregnancies, suggesting the molecule reflects differences in placental function related to maternal metabolic status. The findings point toward repurposing an existing biomarker \u2014 already in the hands of every pregnant patient's care team \u2014 to better monitor a high-risk pregnancy population."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Genetics & Molecular Biology",
+      "chunk": "2/3",
+      "status": "new"
+    },
+    {
+      "pmid": "43191911",
+      "headline": "Standard firefighter gear decontamination with hydrogen peroxide may actually create more toxic compounds than it removes",
+      "journal": "Journal of Occupational and Environmental Hygiene",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1080/15459624.2026.2763470",
+      "groundbreaking": "Counterintuitive finding / Major public health implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers tested multiple decontamination methods on 20 firefighter turnout coats contaminated with polycyclic aromatic hydrocarbons, comparing advanced oxidative processes (ozone, hydrogen peroxide) against liquid carbon dioxide cleaning. Hydrogen peroxide treatment significantly increased concentrations of oxygenated PAHs \u2014 compounds considered potentially more toxic than the original PAHs \u2014 while liquid CO2 achieved approximately 90% decontamination efficiency and was the only method to significantly reduce OPAH levels. Ozone treatment performed better than hydrogen peroxide but far worse than liquid CO2.",
+      "why_it_matters": "Firefighters face elevated cancer risks from carcinogen exposure through their gear, and this study suggests that widely used oxidative decontamination methods may inadvertently worsen that chemical burden.",
+      "caveats": "small sample (N<100), single-center",
+      "fact_check_note": "",
+      "relevance_score": 8,
+      "relevance_score_reason": "Counterintuitive finding with direct occupational health implications; clean comparative design.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Atlantic / Undark",
+          "headline": "The Way We Clean Firefighters' Gear Might Be Making It More Toxic",
+          "hook": "Hydrogen peroxide treatments meant to decontaminate firefighter gear actually increased concentrations of potentially more harmful compounds than the ones they were designed to remove.",
+          "pitch_angle": "Firefighters already face disproportionately high cancer rates linked to carcinogen exposure from fire scenes, and a new study suggests that standard decontamination practices using oxidative processes could be compounding the problem. Liquid CO2 cleaning emerged as the only method to significantly reduce hazardous compounds, but it remains far less accessible than conventional methods."
+        },
+        {
+          "publication_type": "Scientific American / New Scientist",
+          "headline": "Cleaning Firefighter Gear with Hydrogen Peroxide Generates New Toxic Compounds, Study Finds",
+          "hook": "Oxidative decontamination \u2014 a standard protocol for removing carcinogens from firefighter turnout coats \u2014 appears to transform parent PAHs into oxygenated derivatives that may be even more harmful.",
+          "pitch_angle": "A head-to-head comparison of decontamination technologies found that hydrogen peroxide treatment significantly increased oxygenated PAH levels, while liquid CO2 achieved 90% removal efficiency. The findings point to an urgent need to rethink occupational safety standards for first responders."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Environmental Health",
+      "chunk": "1/1",
+      "status": "new"
+    },
+    {
+      "pmid": "43193246",
+      "headline": "Europe's new gene-editing food rules may inadvertently trigger a stricter regulatory pathway they were designed to bypass",
+      "journal": "Trends in Biotechnology",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1016/j.tibtech.2026.11.020",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers from Germany's Federal Institute for Risk Assessment analyzed the EU's new regulation streamlining approval of foods produced using new genomic techniques (NGTs) such as CRISPR. They argue that significant changes in composition or metabolic profiles caused by gene editing could reclassify these products as 'novel foods,' subjecting them to a separate, more burdensome authorization process. This Science & Society commentary discusses the regulatory and risk-assessment implications of this potential reclassification loop.",
+      "why_it_matters": "The analysis suggests the EU's attempt to fast-track gene-edited crops could inadvertently expose some products to stricter scrutiny than intended, with consequences for agricultural innovation, food labeling, and consumer trust across Europe.",
+      "caveats": "observational design",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Counterintuitive regulatory finding; CRISPR/gene editing topic bonus; policy relevance for science journalists.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Atlantic / Undark",
+          "headline": "Europe Tried to Make Gene-Edited Foods Easier to Approve. It May Have Done the Opposite.",
+          "hook": "A loophole in the EU's new genomic techniques regulation could send some CRISPR-edited crops back through an even tougher approval gauntlet than the one regulators just tried to dismantle.",
+          "pitch_angle": "Germany's federal food risk agency warns that crops significantly altered by gene editing could trigger 'novel food' status under EU law \u2014 a classification that carries its own demanding risk-assessment burden. The finding raises broader questions about how regulatory frameworks built for older GMO science can inadvertently constrain the newer, more precise tools meant to replace them."
+        },
+        {
+          "publication_type": "Scientific American / Wired",
+          "headline": "CRISPR Crops Face a Regulatory Catch-22 in the European Union",
+          "hook": "Europe's new rules for gene-edited agriculture contain a scientific irony: the more precisely a crop's metabolism is altered, the more likely it is to get caught in a stricter regulatory net.",
+          "pitch_angle": "New genomic techniques like CRISPR can produce compositional changes substantial enough to meet the EU's legal definition of a 'novel food,' routing products into a separate, more demanding approval process. Risk assessors say this creates an unintended disincentive for the most impactful agricultural innovations and calls for clearer scientific thresholds in EU food law."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Genetics & Molecular Biology",
+      "chunk": "3/3",
+      "status": "new"
+    },
+    {
+      "pmid": "43190490",
+      "headline": "Sailors Arrive at Port with Dental Emergencies and Hours to Spare \u2014 Hospitals Are Largely Unprepared",
+      "journal": "International Maritime Health",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.5603/imh.111213",
+      "groundbreaking": "",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "A short communication from a French port hospital describes recurring operational challenges in providing emergency dental care to commercial seafarers during port calls, where treatment windows may last only hours. The author identifies barriers including advanced-stage dental infections on arrival, language barriers, departure time pressure, and unclear insurance coverage verification. A structured port-hospital pathway is proposed, incorporating multilingual symptom triage, administrative coordination checklists, and a clinical decision framework intended to improve patient safety and reduce inappropriate antibiotic prescribing.",
+      "why_it_matters": "Commercial seafarers \u2014 a largely invisible patient population \u2014 face systematic gaps in access to even basic emergency dental care, raising questions about enforcement of international maritime labor protections and appropriate antibiotic stewardship at sea.",
+      "caveats": "single-center, observational design, small sample (N not reported), no outcome data, expert opinion/proposal only",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Niche population, single-center proposal without data; antibiotic stewardship angle adds modest relevance.",
+      "pitch_angles": [
+        {
+          "publication_type": "Undark",
+          "headline": "The Hidden Patient: Why Sailors Can't Get a Dentist Even When the Ship Is in Port",
+          "hook": "Commercial seafarers have an international legal right to emergency dental care in port \u2014 but a French port hospital's account reveals a system so poorly organized that sailors often leave undertreated, sometimes with unnecessary antibiotics.",
+          "pitch_angle": "The world's merchant fleet keeps global trade moving, but its workers occupy a blind spot in healthcare systems \u2014 arriving in port with acute infections, little time, and no clear pathway to care. This account from Le Havre exposes a gap between maritime labor law on paper and what actually happens when a sailor shows up in pain with four hours before departure."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Public Health & Epidemiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43195633",
+      "headline": "A single gene variant that's surprisingly common can quietly drive blood cancers \u2014 and clinicians keep misreading it",
+      "journal": "Human Mutation",
+      "pubdate": "2026",
+      "doi": "10.1155/humu/8968960",
+      "groundbreaking": "Major public health implication / Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers at Peter MacCallum Cancer Centre reviewed the clinical significance of loss-of-function variants in the SH2B3 gene, which regulates blood cell production, across both somatic (tumor-acquired) and germline (inherited) contexts encountered during routine cancer sequencing. No new patient cohort was studied; this is a narrative review and interpretive framework paper. The key finding is that SH2B3 variants follow semidominant inheritance \u2014 heterozygous variants cause mild blood count elevations and autoimmune risk, while biallelic variants cause severe early-onset myeloproliferation \u2014 and that the gene's high population-level variant frequency makes it systematically misclassified in tumor-only sequencing.",
+      "why_it_matters": "Because SH2B3 loss-of-function variants are common in the general population and hard to distinguish from somatic cancer-driving mutations, patients with blood cancers may be receiving inaccurate molecular diagnoses that affect their treatment path.",
+      "caveats": "observational design, secondary analysis",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Cancer genetics, public health diagnostic implication, counterintuitive semidominance; review design limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Scientific American / Undark",
+          "headline": "A common gene variant is hiding in plain sight inside blood cancer sequencing reports \u2014 and it's being misread",
+          "hook": "One of the genes most frequently flagged in blood cancer genomic panels turns out to be so common in healthy people that clinicians are struggling to tell inherited trait from cancer driver.",
+          "pitch_angle": "SH2B3 loss-of-function variants appear so often in routine cancer sequencing that distinguishing a cancer-causing somatic mutation from a benign inherited variant \u2014 or a semidominant risk allele \u2014 is a genuine diagnostic minefield. A new interpretive framework proposes systematic rules for clinical labs, addressing a gap that could be affecting diagnoses across a spectrum of myeloid and lymphoid blood cancers."
+        },
+        {
+          "publication_type": "The Atlantic / Health.com",
+          "headline": "Your blood cancer gene test might be flagging something that's actually normal \u2014 and doctors are only now figuring it out",
+          "hook": "Genomic sequencing has made blood cancer diagnosis more precise \u2014 except when the gene in question is so commonly variant in healthy people that the test becomes unreliable.",
+          "pitch_angle": "SH2B3 variants are found across the population and can mean anything from a slight uptick in white blood cell counts to a severe childhood disease to a cancer-accelerating mutation \u2014 and current sequencing reports often can't tell these apart. As molecular diagnostics become standard of care for blood cancers, the ambiguity around common genes like SH2B3 highlights a broader problem: more data doesn't always mean clearer answers."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Genetics & Molecular Biology",
+      "chunk": "1/3",
+      "status": "new"
+    },
     {
       "pmid": "43188431",
       "headline": "Tick-borne diseases are spreading into new regions \u2014 and wildlife may be the early warning system we're ignoring",
@@ -34,39 +712,6 @@
       "run_date": "2026-12-21",
       "category": "Infectious Disease",
       "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43075930",
-      "headline": "Workers exposed to engineered nanomaterials show biological stress signals, but science can't yet quantify the risk",
-      "journal": "International Journal of Occupational Medicine and Environmental Health",
-      "pubdate": "2026 Dec 21",
-      "doi": "10.13075/ijomeh.1896.02877",
-      "groundbreaking": "Major public health implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a PRISMA-guided scoping review of 34 epidemiological studies using biomonitoring data from workers occupationally exposed to engineered nanomaterials (ENMs). Biomonitoring consistently found biological responses linked to oxidative stress and inflammation in exposed workers, but the biomarkers used were non-specific and lacked exposure sensitivity. The review concludes that current evidence is insufficient to establish exposure-response relationships or support quantitative occupational risk assessment.",
-      "why_it_matters": "As engineered nanomaterials become ubiquitous in manufacturing and industrial settings, the absence of standardized risk metrics leaves millions of workers without clear safety thresholds.",
-      "caveats": "observational design, small sample (most constituent studies N<100), secondary analysis, heterogeneous exposure assessment across reviewed studies",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Strong occupational/public health hook; penalized for review-of-small-studies design.",
-      "pitch_angles": [
-        {
-          "publication_type": "Undark / The Atlantic",
-          "headline": "Millions of Industrial Workers Are Exposed to Engineered Nanoparticles \u2014 and Science Still Can't Say How Dangerous That Is",
-          "hook": "Workers in factories worldwide are showing biological stress responses to engineered nanomaterials, yet regulators have no validated risk thresholds to act on.",
-          "pitch_angle": "A new scoping review of 34 worker studies finds consistent signs of oxidative stress and inflammation from nanomaterial exposure, but the science is too fragmented to set safe limits. The gap between known biological effects and actionable workplace safety standards represents a slow-moving public health failure."
-        },
-        {
-          "publication_type": "Scientific American / Knowable Magazine",
-          "headline": "The Science of Nanomaterial Safety Has a Measurement Problem",
-          "hook": "Biomonitoring studies consistently detect biological responses in workers exposed to engineered nanoparticles \u2014 but the tools scientists use to measure those responses can't distinguish nanomaterial exposure from dozens of other stressors.",
-          "pitch_angle": "A systematic review highlights a fundamental methodological impasse: the biomarkers most commonly used in occupational nanoparticle research are sensitive but non-specific, making it impossible to build exposure-response curves. Solving this requires new validated biomarkers and longitudinal study designs \u2014 work that has barely begun."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Environmental Health",
-      "chunk": "1/1",
       "status": "new"
     },
     {
@@ -157,39 +802,6 @@
       "status": "new"
     },
     {
-      "pmid": "43218033",
-      "headline": "A genetic variant predicted to cause a rare brain disorder turns out to be harmless in four family members",
-      "journal": "Gene",
-      "pubdate": "2026 Dec 20",
-      "doi": "10.1016/j.gene.2026.150536",
-      "groundbreaking": "Counterintuitive finding / First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers performed trio whole-exome sequencing on a fetus with growth restriction and identified a frameshift variant in MED12L \u2014 a gene whose truncating variants are classified as pathogenic for Nizon-Isidor syndrome, a neurodevelopmental disorder. RNA experiments on the mother's blood showed the variant escapes the cell's normal mRNA degradation machinery, and all four family members carrying it (grandmother, uncle, mother, and infant) showed no signs of the syndrome. The findings suggest the variant should be reclassified as a variant of uncertain significance, challenging standard ACMG pathogenicity criteria for this gene.",
-      "why_it_matters": "In prenatal genetic diagnosis, misclassifying a benign variant as likely pathogenic can lead to unnecessary anxiety or termination decisions, underscoring the need for functional RNA validation before acting on computational predictions alone.",
-      "caveats": "small sample (N<100), single-center, short follow-up",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Counterintuitive genetic finding with clear prenatal diagnosis implications; small family case.",
-      "pitch_angles": [
-        {
-          "publication_type": "Scientific American / Undark",
-          "headline": "A 'Pathogenic' Gene Variant That Isn't \u2014 and What It Means for Prenatal Testing",
-          "hook": "A frameshift mutation in a gene linked to intellectual disability turned out to be harmless across four generations of one family, exposing a gap in how genetic risk is calculated.",
-          "pitch_angle": "Standard ACMG guidelines flagged this MED12L variant as likely pathogenic, but RNA experiments showed the cell simply ignores it \u2014 leaving four carriers neurologically normal. The case raises urgent questions about whether computational predictions alone are sufficient to guide life-altering prenatal decisions."
-        },
-        {
-          "publication_type": "The Atlantic",
-          "headline": "When a Genetic 'Red Flag' Turns Out to Be Nothing",
-          "hook": "A family carrying a mutation predicted to cause a brain disorder is perfectly healthy \u2014 and their case could reshape how doctors counsel pregnant patients about genetic test results.",
-          "pitch_angle": "As prenatal whole-exome sequencing becomes more common, cases like this reveal the danger of acting on variant classifications that rely heavily on algorithms rather than functional evidence. The study suggests the field needs to rethink how quickly it moves from a computational prediction to a clinical warning."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Genetics & Molecular Biology",
-      "chunk": "3/3",
-      "status": "new"
-    },
-    {
       "pmid": "43219213",
       "headline": "The first drug that destroys its target rather than blocking it just got FDA approval\u2014and it's just the beginning",
       "journal": "Expert Opinion on Drug Delivery",
@@ -223,33 +835,6 @@
       "status": "new"
     },
     {
-      "pmid": "43216639",
-      "headline": "An ornamental tree's inedible seeds yield biodiesel at 98% efficiency using a microwave and nanoparticles",
-      "journal": "Journal of Biotechnology",
-      "pubdate": "2026 Dec 19",
-      "doi": "10.1016/j.jbiotec.2026.12.009",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers converted oil extracted from seeds of Sterculia diversifolia, a non-edible ornamental tree, into biodiesel using a barium oxide (BaO) nanocatalyst and microwave-assisted transesterification. Under optimized conditions \u2014 65\u00b0C, 80 minutes, 1:10 oil-to-methanol ratio \u2014 the process achieved a 98.23% biodiesel yield, and fuel properties were found to meet ASTM D6751 standards. This is the first reported use of this feedstock-catalyst combination for biodiesel production.",
-      "why_it_matters": "Using non-edible, non-food-competing plant oils to produce high-yield biodiesel with energy-efficient microwave processing could offer a scalable path toward renewable fuels that don't displace food crops.",
-      "caveats": "single-center, small sample (N<100)",
-      "fact_check_note": "",
-      "relevance_score": 4,
-      "relevance_score_reason": "Renewable energy topic has broad appeal but lab-only, no scale-up data.",
-      "pitch_angles": [
-        {
-          "publication_type": "Wired / General science",
-          "headline": "Could a Hardy Ornamental Tree Help Replace Fossil Fuels Without Stealing Farmland?",
-          "hook": "Scientists have turned the inedible seeds of a drought-tolerant ornamental tree into biodiesel with nearly 99% efficiency \u2014 using microwave energy and nanoscale catalysts.",
-          "pitch_angle": "The process, which works on Sterculia diversifolia seeds containing about 41% oil, sidesteps the food-versus-fuel dilemma by relying on a non-edible crop that grows in marginal environments. While still at the lab scale, the combination of a nanoparticle catalyst and microwave heating achieved conversion rates that rival conventional industrial biodiesel processes."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Genetics & Molecular Biology",
-      "chunk": "3/3",
-      "status": "new"
-    },
-    {
       "pmid": "43216708",
       "headline": "Gut microbiome changes during malaria may worsen disease severity \u2014 and fixing them could be a new treatment target",
       "journal": "Parasitology International",
@@ -274,39 +859,6 @@
       "run_date": "2026-12-21",
       "category": "Infectious Disease",
       "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43212741",
-      "headline": "China Approves Its First Homegrown Gene Therapy for Hemophilia B, Signaling a New Era in AAV Drug Development",
-      "journal": "Human Gene Therapy",
-      "pubdate": "2026 Dec 18",
-      "doi": "10.1177/10430342261516326",
-      "groundbreaking": "First-in-class human study / Major public health implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "This review synthesizes advances in adeno-associated virus (AAV)-based gene therapy, with a focus on China's development of an indigenous AAV platform culminating in the country's first domestically approved hemophilia B gene therapy product. Authors from East China University of Science and Technology and Belief BioMed Inc. examine capsid engineering, immunogenicity, GMP manufacturing challenges, and the emerging Chinese clinical development ecosystem. The review identifies persistent barriers to global adoption \u2014 including preexisting immunity, dose-dependent toxicity, and manufacturing scalability \u2014 while arguing that novel capsid discovery and precision delivery could expand AAV into a broad multi-disease platform.",
-      "why_it_matters": "China's entry into the AAV gene therapy market with a domestically developed hemophilia B product signals a significant shift in the global gene therapy landscape, with implications for access, pricing, and geopolitical competition in advanced medicines.",
-      "caveats": "secondary analysis, single-center",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "CRISPR/gene therapy topic bonus; review article limits originality and scoring.",
-      "pitch_angles": [
-        {
-          "publication_type": "Scientific American / Wired",
-          "headline": "China Just Launched Its Own Gene Therapy Industry \u2014 and Hemophilia Is the Opening Move",
-          "hook": "For decades, AAV gene therapy was dominated by Western biotech \u2014 now China has approved its first homegrown product, reshaping who controls this transformative technology.",
-          "pitch_angle": "A new review traces how China built an indigenous AAV vector platform from scratch and translated it into an approved hemophilia B therapy, the first of its kind developed domestically. The piece examines what this means for global competition in gene medicine and whether Chinese manufacturing scale could finally crack the access and cost barriers that have kept these therapies out of reach for most patients worldwide."
-        },
-        {
-          "publication_type": "The Atlantic / Undark",
-          "headline": "Gene Therapy Promises a Cure for Hemophilia \u2014 But Who Gets to Afford It?",
-          "hook": "AAV gene therapies for hemophilia are scientifically stunning, but at millions of dollars per dose, they remain inaccessible to most of the world \u2014 until now, China is trying to change that equation.",
-          "pitch_angle": "China's approval of its first domestically developed AAV gene therapy for hemophilia B raises urgent questions about whether a new generation of cheaper, locally manufactured gene medicines could democratize access to treatments that have so far benefited only wealthy-country patients. This review by researchers embedded in China's emerging gene therapy ecosystem offers a rare inside look at the science, regulatory pathway, and industrial ambitions driving that effort."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Genetics & Molecular Biology",
-      "chunk": "2/3",
       "status": "new"
     },
     {
@@ -598,99 +1150,6 @@
       "status": "new"
     },
     {
-      "pmid": "43209711",
-      "headline": "Brazilian Health Workers Don't Recognize 'Stealthing' as Sexual Violence \u2014 and Their Biases May Harm Patients",
-      "journal": "Ciencia & Saude Coletiva",
-      "pubdate": "2026 Dec 18",
-      "doi": "10.1590/1413-812320263112.07612025",
-      "groundbreaking": "Major public health implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted qualitative semi-structured interviews with 21 Brazilian healthcare professionals (7 physicians, 7 nurses, 7 psychologists) working across five states in the public health system to examine how they respond to stealthing \u2014 the non-consensual removal of a condom during sex. The study found widespread unfamiliarity with the term and a tendency to downplay stealthing as sexual violence. Moral judgments about sexuality, gender stereotypes, and generational biases emerged as structural barriers that may compromise care quality for affected individuals.",
-      "why_it_matters": "If healthcare workers fail to recognize stealthing as sexual violence, survivors may be systematically denied appropriate medical and psychological care.",
-      "caveats": "small sample (N<100), qualitative design, single-country (Brazil), self-reported outcomes",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Clear public health and sexual violence hook; limited by small qualitative sample and Brazil-specific context.",
-      "pitch_angles": [
-        {
-          "publication_type": "Undark / The Atlantic",
-          "headline": "When Doctors Don't See Stealthing as Violence, Survivors Pay the Price",
-          "hook": "Healthcare workers in Brazil's public health system largely failed to recognize non-consensual condom removal as sexual violence \u2014 and their own biases may be making it worse.",
-          "pitch_angle": "A new qualitative study found that physicians, nurses, and psychologists routinely minimized or misunderstood stealthing, with gender stereotypes and moral judgments shaping care. The finding raises urgent questions about whether survivors of this form of sexual coercion are being failed by health systems worldwide."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Public Health & Epidemiology",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43212038",
-      "headline": "Africa received mpox vaccines two years late \u2014 and even then, getting shots into arms proved harder than getting doses onto the continent",
-      "journal": "BMJ Global Health",
-      "pubdate": "2026 Dec 18",
-      "doi": "10.1136/bmjgh-2026-024434",
-      "groundbreaking": "Major public health implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers from Africa CDC, WHO, UNICEF, and Gavi analyzed the first year of continental mpox vaccination across Africa following the 2024 emergency declaration triggered by the clade Ib outbreak. Between August 2024 and December 2025, more than 5 million doses were delivered to 16 African countries, with vaccination initiated in 14 countries and over 2 million doses administered. The analysis found that equitable vaccine access alone was insufficient \u2014 delayed regulatory approvals, surveillance gaps, supply uncertainty, and operational funding shortfalls meant that even available vaccines were underutilized at widely varying rates across countries.",
-      "why_it_matters": "The findings expose systemic failures in global emergency vaccine equity that could cost lives in future outbreaks if not structurally addressed before the next pandemic-level threat.",
-      "caveats": "observational design, secondary analysis",
-      "fact_check_note": "",
-      "relevance_score": 8,
-      "relevance_score_reason": "Pandemic preparedness, global health equity, real-world vaccine deployment data with major public health implications.",
-      "pitch_angles": [
-        {
-          "publication_type": "The Atlantic",
-          "headline": "Getting Vaccines to Africa Was the Easy Part. Getting Them Into Arms Was Another Story.",
-          "hook": "More than 5 million mpox doses reached 16 African countries \u2014 but over half went unused in the first year, revealing that vaccine equity is only the beginning of the problem.",
-          "pitch_angle": "Africa waited years longer than wealthy nations to access mpox vaccines, then faced a second crisis: regulatory delays, weak surveillance systems, and funding gaps meant doses sat unused while outbreaks spread. This story is a template for everything that must be fixed before the next emergency."
-        },
-        {
-          "publication_type": "Scientific American",
-          "headline": "Africa's Mpox Vaccination Drive Reveals a Hidden Flaw in Global Emergency Response",
-          "hook": "Even after the equity gap in vaccine access was partially closed, a clade Ib mpox outbreak continued to spread because the infrastructure to actually deploy those doses didn't exist.",
-          "pitch_angle": "A granular analysis of the first continental mpox vaccination campaign shows that regulatory readiness, operational financing, and real-time surveillance must be built in advance \u2014 not assembled during an emergency \u2014 if future outbreak responses are to succeed."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Public Health & Epidemiology",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43207367",
-      "headline": "Vaping Tracks With Poverty, But Nicotine Pouches Are a Wealthy Teen Trend \u2014 Swedish Study Flips the Script on Nicotine Inequality",
-      "journal": "Scandinavian Journal of Public Health",
-      "pubdate": "2026 Dec 17",
-      "doi": "10.1177/14034948261508122",
-      "groundbreaking": "Counterintuitive finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers analyzed self-reported nicotine and tobacco use data from 15,957 adolescents (77% response rate) in Stockholm County collected in 2022 as part of the Stockholm Survey, stratifying by parental education, parental occupation, and residential socioeconomic index. Current e-cigarette use followed the pattern of conventional cigarettes, being roughly twice as common among teens whose parents had lower education (16.3%) or no paid occupation (19.3%). Strikingly, nicotine pouch use showed the opposite pattern \u2014 current use (17.6%) and daily use (10.5%) were highest among adolescents in the most affluent areas.",
-      "why_it_matters": "The divergent socioeconomic patterning of different nicotine products suggests that public health messaging and regulatory strategies targeting teen nicotine use may need to be tailored by product type and social context rather than applied uniformly.",
-      "caveats": "observational design, self-reported outcomes, single-region (Stockholm County, Sweden), cross-sectional design",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Counterintuitive finding on teen nicotine use; large sample, clear public health hook, cross-sectional limits causality.",
-      "pitch_angles": [
-        {
-          "publication_type": "Scientific American / New Scientist",
-          "headline": "Why Vaping and Nicotine Pouches Are Splitting Along Class Lines Among Teenagers",
-          "hook": "A study of nearly 16,000 Swedish teenagers found that e-cigarettes follow poverty's footprint \u2014 but nicotine pouches are most popular among the affluent.",
-          "pitch_angle": "The findings suggest that novel tobacco-free nicotine products are not simply replacing cigarettes uniformly across society, but are carving out distinct social niches that may require different regulatory and health communication responses. With nicotine pouches gaining traction in the US and Europe, understanding who uses them matters for designing effective youth prevention strategies."
-        },
-        {
-          "publication_type": "Health.com / Women's Health",
-          "headline": "Teen Nicotine Use Looks Very Different Depending on Where You Grew Up \u2014 Here's What Parents Should Know",
-          "hook": "Swedish researchers found that while vaping is more common among teens from lower-income families, a newer product \u2014 nicotine pouches \u2014 is actually more popular among wealthier adolescents.",
-          "pitch_angle": "The study of nearly 16,000 adolescents suggests that no socioeconomic group is immune to nicotine product uptake, but the type of product varies sharply by background. About half of current users were using more than one nicotine product simultaneously, compounding health concerns across all groups."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Public Health & Epidemiology",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
       "pmid": "43207398",
       "headline": "A new ethnographic method helps communities co-design interventions for loneliness in transitional housing",
       "journal": "OTJR: Occupation, Participation and Health",
@@ -710,39 +1169,6 @@
           "headline": "Fighting Loneliness in Transitional Housing Requires More Than Good Intentions \u2014 It Requires the Right Method",
           "hook": "A new research approach embeds scientists directly into transitional housing communities to build anti-loneliness interventions from the ground up.",
           "pitch_angle": "ERCRA represents a shift away from top-down intervention design toward genuine co-creation with vulnerable populations. The methodology could reshape how public health researchers approach chronic social isolation in marginalized communities."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Public Health & Epidemiology",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43204485",
-      "headline": "Drone casualty evacuation saves crews from danger \u2014 but may leave wounded soldiers without lifesaving care en route",
-      "journal": "Military Medicine",
-      "pubdate": "2026 Dec 17",
-      "doi": "10.1093/milmed/usag571",
-      "groundbreaking": "Counterintuitive finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "A narrative review examined the military and medical evidence on uncrewed ground and aerial systems for battlefield casualty evacuation (CASEVAC), drawing on studies of transport physiology, en route care, and field reports from Ukraine. Among 1,267 attended combat transports, 46.6% required a life-saving intervention during transport, and critical events occurred in 5.1% of over 19,000 attended civilian air-medical transports \u2014 suggesting that removing onboard medical personnel to protect crew may simultaneously eliminate the monitoring and treatment that keeps casualties alive. The author proposes a five-domain Medical Feasibility Framework to structure the risk-benefit comparison for specific patients, platforms, and routes.",
-      "why_it_matters": "As drone warfare and autonomous systems reshape modern combat \u2014 as seen in Ukraine \u2014 the assumption that uncrewed evacuation is automatically safer for casualties may need urgent reassessment before these systems are widely adopted.",
-      "caveats": "observational design, narrative review (no pooled estimates), indirect and simulated evidence included, single author",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Counterintuitive finding with strong public interest hook; rigorous narrative review grounded in Ukraine conflict data.",
-      "pitch_angles": [
-        {
-          "publication_type": "Wired",
-          "headline": "Drone Medevac Sounds Like the Future of War \u2014 But It Might Get Soldiers Killed",
-          "hook": "Removing human crew from battlefield evacuation vehicles protects rescuers \u2014 but new research suggests it may also remove the medical care that keeps wounded soldiers alive.",
-          "pitch_angle": "Field data from Ukraine show strong operational demand for uncrewed casualty evacuation, but a review of transport medicine evidence reveals a stark paradox: nearly half of all combat evacuations require a hands-on intervention mid-transport. As militaries race to deploy autonomous systems, this analysis argues that engineering capability and clinical safety need to be evaluated together."
-        },
-        {
-          "publication_type": "The Atlantic",
-          "headline": "The Drone That Evacuates the Wounded Has a Problem: No One Is There to Save Them",
-          "hook": "Ukraine's drone wars have accelerated military interest in uncrewed casualty evacuation \u2014 but medicine may not be ready for a rescue vehicle with no one aboard.",
-          "pitch_angle": "A new framework from a Swedish military medicine researcher exposes a fundamental tension in autonomous battlefield medicine: the same technology that protects rescuers may strip wounded soldiers of the monitoring and treatment they need to survive the journey. The findings carry implications for how democratic militaries weigh innovation against the duty of care."
         }
       ],
       "run_date": "2026-12-21",
@@ -784,33 +1210,6 @@
       "status": "new"
     },
     {
-      "pmid": "43216565",
-      "headline": "AI framework borrowed from social-network analysis can detect tiny water pipe leaks on cheap microchip hardware",
-      "journal": "Water Research",
-      "pubdate": "2026 Dec 17",
-      "doi": "10.1016/j.watres.2026.127521",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers developed WPG-KD, a machine-learning framework that distills topological knowledge learned by a graph neural network into a lightweight model deployable on low-cost IoT microcontrollers, for real-time water pipeline leak detection. The system was tested on a public laboratory-scale benchmark dataset with synthetic noise added, achieving 98.5% accuracy and a false-negative rate of 1.4%. The framework outperformed all baseline models and ran inference in real time on physical STM32 industrial microcontrollers, though field validation has not yet been conducted.",
-      "why_it_matters": "Urban water systems lose an estimated 20\u201330% of treated water to undetected leaks globally; affordable, accurate edge-computing solutions could dramatically reduce that waste.",
-      "caveats": "purely computational with no validation, laboratory benchmark data only, synthetic noise \u2014 not tested under real field conditions",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Useful infrastructure tech angle; penalized for lack of field validation and computational-only design.",
-      "pitch_angles": [
-        {
-          "publication_type": "Wired / New Scientist",
-          "headline": "A $5 Chip Could Soon Detect Invisible Leaks in City Water Pipes Before They Become Disasters",
-          "hook": "A new AI framework can spot tiny leaks in urban water pipelines in real time \u2014 running on a microcontroller that costs less than a cup of coffee.",
-          "pitch_angle": "By compressing the intelligence of a graph neural network into a model light enough for cheap IoT sensors, researchers have cleared a key barrier to widespread smart water infrastructure. If field results match lab performance, cities could deploy leak detection at scale without expensive hardware overhauls."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Environmental Health",
-      "chunk": "1/1",
-      "status": "new"
-    },
-    {
       "pmid": "43216314",
       "headline": "A drug-resistant superbug can hide its resistance from hospital labs, making outbreaks harder to catch",
       "journal": "Diagnostic Microbiology and Infectious Disease",
@@ -835,198 +1234,6 @@
       "run_date": "2026-12-21",
       "category": "Infectious Disease",
       "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "42663382",
-      "headline": "Hand hygiene still tops the list as healthcare-associated infections and drug-resistant superbugs surge globally",
-      "journal": "Reviews on Environmental Health",
-      "pubdate": "2026 Dec 16",
-      "doi": "10.1515/reveh-2026-0112",
-      "groundbreaking": "Major public health implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "This systematic review synthesized evidence from 43 high-quality studies published between 1980 and 2025 on the epidemiology, antimicrobial resistance, and infection control challenges of healthcare-associated infections (HAIs). ICUs were consistently identified as highest-risk settings, with urinary tract, respiratory, bloodstream, and skin/soft tissue infections most prevalent; multidrug-resistant organisms were flagged as a growing barrier to infection control. Hand hygiene adherence was identified as the single most effective, evidence-supported intervention for reducing HAI transmission.",
-      "why_it_matters": "With multidrug-resistant pathogens spreading rapidly in healthcare settings worldwide, this review underscores the persistent gap between evidence-based infection control knowledge and real-world practice.",
-      "caveats": "secondary analysis, observational design, heterogeneous study pool spanning 45 years",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Important public health topic but synthesizes well-known findings; limited novelty.",
-      "pitch_angles": [
-        {
-          "publication_type": "General science / Health.com",
-          "headline": "Superbugs Are Winning in Hospitals \u2014 And the Best Defense Is Still Handwashing",
-          "hook": "Despite decades of research and sophisticated infection-control technologies, a sweeping new review finds that the single most effective tool against deadly hospital-acquired infections remains basic hand hygiene.",
-          "pitch_angle": "As multidrug-resistant bacteria increasingly render antibiotics useless in ICUs, a 43-study systematic review finds that adherence gaps in simple preventive behaviors \u2014 not lack of medical technology \u2014 remain the central obstacle to patient safety."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Environmental Health",
-      "chunk": "1/1",
-      "status": "new"
-    },
-    {
-      "pmid": "43193586",
-      "headline": "Firefighters show early kidney stress biomarkers after fire exposure \u2014 and smoking makes it significantly worse",
-      "journal": "Journal of Exposure Science & Environmental Epidemiology",
-      "pubdate": "2026 Dec 16",
-      "doi": "10.1038/s41370-026-01010-1",
-      "groundbreaking": "Major public health implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Portuguese researchers collected urine samples from firefighters before, immediately after, and the morning following fire combat operations, measuring kidney injury biomarkers (creatinine, cystatin-C, NGAL, KIM-1) and chemical exposures including PAH metabolites and metal(loid)s. Firefighting work elevated creatinine by 8\u201310% and raised cystatin-C, with effects persisting 24 hours post-exposure; NGAL levels in smokers were 27\u201378% higher than in non-smokers, and arsenic and nickel exceeded recommended safety limits. The study found strong positive associations between fire-related chemical exposures and early markers of kidney stress, with tobacco use compounding the effect.",
-      "why_it_matters": "As wildfire frequency rises with climate change, understanding cumulative occupational kidney risks in firefighters \u2014 especially in combination with smoking \u2014 is increasingly urgent for worker health policy.",
-      "caveats": "small sample (N<100), single-center, short follow-up, observational design",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Climate-health hook, occupational health relevance, early biomarker findings; small sample limits weight.",
-      "pitch_angles": [
-        {
-          "publication_type": "Undark / Science News",
-          "headline": "Firefighters' Kidneys Are Taking a Hidden Hit \u2014 and Smoking Doubles the Damage",
-          "hook": "A new study finds that firefighters show measurable kidney stress biomarkers within hours of battling fires, with tobacco use dramatically amplifying chemical exposures and injury signals.",
-          "pitch_angle": "As wildfires grow more frequent and intense due to climate change, researchers are uncovering a silent occupational health crisis: cumulative exposure to PAHs and toxic metals during firefighting may be quietly damaging kidney function long before symptoms appear."
-        },
-        {
-          "publication_type": "Women's Health / Health.com",
-          "headline": "Here's What Fighting Fires Does to Your Kidneys",
-          "hook": "Urinary biomarkers collected before and after fire combat reveal that firefighting triggers measurable kidney stress signals within a single shift.",
-          "pitch_angle": "A Portuguese study tracking firefighters' exposure to toxic chemicals during fire events found early biological signs of kidney strain that persisted the morning after \u2014 a warning sign for a profession facing growing demands as wildfires intensify globally."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Environmental Health",
-      "chunk": "1/1",
-      "status": "new"
-    },
-    {
-      "pmid": "43198032",
-      "headline": "Common plastic antioxidant transforms into new class of indoor chemical contaminants within minutes of ozone exposure",
-      "journal": "Environmental Science & Technology",
-      "pubdate": "2026 Dec 16",
-      "doi": "10.1021/acs.est.6c13500",
-      "groundbreaking": "First-in-class human study / Counterintuitive finding / Major public health implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers used flowtube and ambient exposure experiments to show that Weston 705, a widely used organophosphite antioxidant mixture found in plastics, reacts with indoor ozone in under 20 minutes to form three novel organophosphate ester (OPE) contaminants with up to 95% conversion yield. All three novel OPEs were detected in office and house dust collected from Hefei, eastern China, at a 100% detection frequency with median concentrations up to 313 ng/g. Hazard assessment found these newly formed OPEs are more environmentally persistent than most traditional OPEs already flagged as contaminants of concern.",
-      "why_it_matters": "Indoor environments may be generating a previously unrecognized class of persistent chemical contaminants from everyday plastic additives, expanding the universe of potential human exposures beyond what current monitoring programs detect.",
-      "caveats": "single-center, observational design, geographically limited (Hefei, China \u2014 though mechanism is universal)",
-      "fact_check_note": "",
-      "relevance_score": 8,
-      "relevance_score_reason": "Emerging contaminants indoors; counterintuitive ozone-driven formation; broad public health hook.",
-      "pitch_angles": [
-        {
-          "publication_type": "Scientific American / Undark",
-          "headline": "Your Indoor Air Is Turning Plastic Additives Into a New Family of Toxic Chemicals",
-          "hook": "A common antioxidant used in plastics reacts with everyday indoor ozone in under 20 minutes to produce a previously unknown class of persistent chemical contaminants \u2014 found in every dust sample tested.",
-          "pitch_angle": "Researchers discovered that Weston 705, a mass-produced plastic stabilizer, rapidly oxidizes indoors to generate novel organophosphate esters more persistent than regulated contaminants. The finding suggests current indoor air and dust monitoring programs are missing an entire category of emerging exposures formed in real time inside homes and offices."
-        },
-        {
-          "publication_type": "The Atlantic / Knowable Magazine",
-          "headline": "The Chemicals in Your Dust Were Made There \u2014 From Something Else Entirely",
-          "hook": "Scientists found that a plastic additive most people have never heard of is quietly converting into a new class of indoor pollutants every time ozone meets your furniture, floors, or walls.",
-          "pitch_angle": "The study reframes indoor contamination not just as a question of what chemicals migrate out of products, but of what new chemicals are actively synthesized inside our living spaces through routine chemistry. It raises urgent questions about whether safety assessments of plastic additives need to account for their transformation products, not just the parent compounds."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Environmental Health",
-      "chunk": "1/1",
-      "status": "new"
-    },
-    {
-      "pmid": "43198693",
-      "headline": "Chlorinating algae-laden drinking water creates never-before-seen toxic byproducts containing three halogens at once",
-      "journal": "Environmental Pollution",
-      "pubdate": "2026 Dec 16",
-      "doi": "10.1016/j.envpol.2026.129776",
-      "groundbreaking": "First-in-class human study / Counterintuitive finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Using a non-targeted screening workflow, researchers analyzed tap water and chlorinated algal organic matter samples and identified five known halogenated benzoquinones (HBQs) plus two previously unreported mixed iodine/bromine/chlorine benzoquinones \u2014 the first proposed HBQs simultaneously containing all three halogens. Mechanistic experiments using free tyrosine as a model compound, combined with density functional theory calculations, revealed that chlorinated and brominated HBQs form via hydroxyl-radical chain pathways while iodinated HBQs follow a distinct H\u2082OI\u207a/water-bridge pathway. The study demonstrates that algae-rich source waters treated with standard chlorination disinfection can generate novel, potentially more toxic disinfection byproducts not currently monitored or regulated.",
-      "why_it_matters": "As algal blooms intensify with climate change, standard water chlorination may generate a growing suite of unregulated, potentially toxic disinfection byproducts that existing safety frameworks are not designed to detect.",
-      "caveats": "observational design, single-center, geographically limited samples",
-      "fact_check_note": "",
-      "relevance_score": 8,
-      "relevance_score_reason": "Drinking water safety; climate-linked algal blooms; novel unregulated contaminants; strong public health hook.",
-      "pitch_angles": [
-        {
-          "publication_type": "Scientific American / Knowable Magazine",
-          "headline": "Chlorinating Algae-Contaminated Water Produces Toxic Byproducts No One Has Seen Before",
-          "hook": "Scientists have identified the first-ever disinfection byproducts containing chlorine, bromine, and iodine simultaneously \u2014 formed when standard water chlorination meets algae-laden source water.",
-          "pitch_angle": "The discovery of these novel triple-halogen benzoquinones, more toxic than currently regulated disinfection byproducts, exposes a gap in water safety monitoring just as climate-driven algal blooms make algae-rich source water increasingly common. The researchers also uncover two distinct chemical formation pathways, offering a roadmap for understanding \u2014 and potentially limiting \u2014 these emerging contaminants."
-        },
-        {
-          "publication_type": "The Atlantic / Undark",
-          "headline": "Our Aging Water Safety Rules Can't Keep Up with Climate-Fueled Algae Blooms",
-          "hook": "The chemicals formed when utilities chlorinate water thick with algae are outpacing the regulatory frameworks designed to keep drinking water safe.",
-          "pitch_angle": "A new study finds that algal organic matter reacts with chlorine to produce novel, unregulated toxic byproducts that existing monitoring programs would entirely miss \u2014 and with algal blooms worsening under climate change, the problem is likely growing. The findings make a case for updating non-targeted screening into routine water quality assessment."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Environmental Health",
-      "chunk": "1/1",
-      "status": "new"
-    },
-    {
-      "pmid": "43198027",
-      "headline": "San Francisco Bay seals are carrying hundreds of unmonitored and unknown industrial chemicals in their bodies",
-      "journal": "Environmental Science & Technology",
-      "pubdate": "2026 Dec 16",
-      "doi": "10.1021/acs.est.6c08072",
-      "groundbreaking": "Counterintuitive finding / Major public health implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Using comprehensive two-dimensional gas chromatography coupled to high-resolution mass spectrometry, researchers characterized halogenated organic compounds (HOCs) in harbor seals (Phoca vitulina) from San Francisco Bay, a sentinel species for coastal pollution. Of 671 HOCs detected, 347 had been previously reported in environmental samples but are not routinely monitored in marine mammals, and 111 were entirely novel to marine mammal research \u2014 including heavily chlorinated DDT homologues and a group of methylthio-PCBs. The findings suggest a large inventory of uncharacterized persistent organic pollutants is accumulating throughout marine food webs.",
-      "why_it_matters": "Harbor seals serve as ecological sentinels for human coastal exposure, and the detection of hundreds of unmonitored and novel halogenated compounds suggests current chemical monitoring frameworks are capturing only a fraction of the persistent organic pollutant burden in marine environments.",
-      "caveats": "observational design, single-center, small sample (N<100)",
-      "fact_check_note": "",
-      "relevance_score": 9,
-      "relevance_score_reason": "Counterintuitive, strong environmental/public health hook, novel chemical detection, PFAS/persistent pollutant topic bonus.",
-      "pitch_angles": [
-        {
-          "publication_type": "bioGraphic / National Geographic",
-          "headline": "San Francisco Bay Seals Are a Chemical Library of Pollutants Science Hasn't Named Yet",
-          "hook": "Harbor seals in one of America's most scrutinized estuaries are carrying more than 100 industrial chemicals that have never before been detected in a marine mammal \u2014 and scientists don't yet know what most of them are.",
-          "pitch_angle": "Using cutting-edge mass spectrometry, researchers found that the chemical contamination in San Francisco Bay seals is far more complex than routine environmental monitoring reveals, with hundreds of compounds accumulating in animals that sit near the top of the coastal food chain. The findings expose a fundamental blind spot in how regulators track chemical pollution in marine ecosystems."
-        },
-        {
-          "publication_type": "The Atlantic / Undark",
-          "headline": "We've Been Monitoring the Wrong Chemicals in the Ocean All Along",
-          "hook": "A new study found that the list of industrial pollutants silently accumulating in coastal wildlife dwarfs what environmental agencies currently track.",
-          "pitch_angle": "When scientists applied a more powerful chemical fingerprinting technique to San Francisco Bay harbor seals, they discovered that standard monitoring programs are missing the majority of halogenated organic compounds present \u2014 including entirely unknown substances and transformation products of banned pesticides. The findings raise pointed questions about whether chemical safety frameworks built around a handful of legacy pollutants are fit for purpose in a world of thousands of synthetic compounds."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Environmental Health",
-      "chunk": "1/1",
-      "status": "new"
-    },
-    {
-      "pmid": "43204953",
-      "headline": "3D-printed sampler uncovers 23 previously unknown organophosphate compounds lurking in coastal waters",
-      "journal": "Water Research",
-      "pubdate": "2026 Dec 16",
-      "doi": "10.1016/j.watres.2026.127553",
-      "groundbreaking": "First-in-class human study / Major public health implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers developed a custom 3D-printed in situ active water sampler packed with multiple sorbents to capture organophosphate ester (OPE) compounds across a wide range of chemical properties, deploying it in Jiaozhou Bay, China. The sampler detected 8,341 extractable chemical features versus 5,364 from a standard grab sample, and tentatively identified 49 novel organophosphorus candidates, 23 of which had never been reported in any environmental matrix. Screening-level toxicity predictions flagged several compounds \u2014 including DEGBBCPP at 319 ng/L \u2014 as potentially high-priority environmental risks.",
-      "why_it_matters": "Organophosphate compounds are widespread environmental contaminants linked to neurotoxicity and endocrine disruption, and this method suggests many more unknown variants may be present in coastal waters globally than previously recognized.",
-      "caveats": "single-center, observational design, findings from one coastal bay in China with no toxicological confirmation of novel compounds",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Novel detection method with global implications; single-site limits generalizability.",
-      "pitch_angles": [
-        {
-          "publication_type": "Scientific American / New Scientist",
-          "headline": "A 3D-Printed Sampler Is Finding Dozens of Unknown Chemical Pollutants in Coastal Waters",
-          "hook": "A homemade 3D-printed water sampler found 23 organophosphate compounds never before detected in any environmental sample \u2014 suggesting coastal pollution inventories may be badly incomplete.",
-          "pitch_angle": "Conventional water-sampling methods miss trace-level pollutants across a wide chemical spectrum; a new 3D-printed active sampler closes that gap, revealing a hidden universe of organophosphate contamination in one Chinese bay that likely mirrors conditions worldwide."
-        },
-        {
-          "publication_type": "Undark / The Atlantic",
-          "headline": "We May Be Missing Dozens of Chemical Pollutants Hidden in Our Oceans",
-          "hook": "Standard water-testing methods are leaving unknown organophosphate compounds \u2014 some flagged as high toxicity risk \u2014 hiding in coastal waters undetected.",
-          "pitch_angle": "A new study from China's Jiaozhou Bay suggests that the chemical pollution picture in coastal waters is far more complex than regulators assume, raising questions about whether environmental monitoring frameworks are equipped to protect public and ecosystem health."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Environmental Health",
-      "chunk": "1/1",
       "status": "new"
     },
     {
@@ -1207,132 +1414,6 @@
       "run_date": "2026-12-21",
       "category": "Pharmacology & Drug Therapy",
       "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43216364",
-      "headline": "A routine first-trimester blood protein is unexpectedly linked to blood sugar problems and oversized babies in women with PCOS",
-      "journal": "Placenta",
-      "pubdate": "2026 Dec 16",
-      "doi": "10.1016/j.placenta.2026.12.013",
-      "groundbreaking": "Major public health implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "In a prospective cohort of 659 pregnant women (248 with PCOS, 411 without), researchers measured first-trimester PAPP-A levels during routine aneuploidy screening and tracked maternal glucose metabolism and neonatal outcomes. Women with PCOS had significantly higher PAPP-A levels, and higher PAPP-A was independently associated with impaired glucose metabolism and large-for-gestational-age births. The association with composite adverse perinatal outcomes was largely explained by excessive fetal growth rather than a broader effect.",
-      "why_it_matters": "Because PAPP-A is already measured in routine first-trimester screening, these findings suggest it may carry previously unrecognized metabolic risk information for the large population of pregnant women with PCOS.",
-      "caveats": "observational design, single-center",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Human cohort, N=659, PCOS public health relevance; observational limits causality.",
-      "pitch_angles": [
-        {
-          "publication_type": "Health.com / Women's Health",
-          "headline": "A Blood Test You Already Get in Pregnancy May Flag Hidden Metabolic Risk \u2014 Especially If You Have PCOS",
-          "hook": "A protein measured in routine first-trimester screening is associated with blood sugar problems and oversized newborns in women with polycystic ovary syndrome.",
-          "pitch_angle": "New research on 659 pregnancies found that women with PCOS who had higher levels of PAPP-A \u2014 already measured in standard prenatal screening \u2014 were more likely to develop impaired glucose metabolism and deliver large-for-gestational-age babies. The finding raises the possibility that existing screening data could be used to better identify PCOS pregnancies at metabolic risk, though the authors caution that the predictive value remains uncertain."
-        },
-        {
-          "publication_type": "Knowable Magazine / Scientific American",
-          "headline": "The Placenta Is Sending Early Warnings About Metabolic Risk in PCOS Pregnancies",
-          "hook": "A protein that reflects placental activity in the first trimester appears to flag which women with PCOS are on track for blood sugar trouble and oversized babies months later.",
-          "pitch_angle": "PAPP-A regulates insulin-like growth factor availability and may serve as an early window into placental function differences linked to PCOS-related metabolic dysregulation. This prospective study of 659 pregnancies suggests the protein's elevated levels in PCOS pregnancies could reflect underlying metabolic biology rather than simply marking a complication already in progress."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Genetics & Molecular Biology",
-      "chunk": "2/3",
-      "status": "new"
-    },
-    {
-      "pmid": "43191911",
-      "headline": "Common firefighter gear decontamination methods may create more toxic compounds than they remove",
-      "journal": "Journal of Occupational and Environmental Hygiene",
-      "pubdate": "2026 Dec 15",
-      "doi": "10.1080/15459624.2026.2763470",
-      "groundbreaking": "Counterintuitive finding / Major public health implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers tested five decontamination methods on 20 firefighter turnout coats contaminated with polycyclic aromatic hydrocarbons (PAHs), measuring levels of oxygenated PAHs (OPAHs) \u2014 which are potentially more toxic than their parent compounds \u2014 before and after treatment. Hydrogen peroxide treatment significantly increased OPAH concentrations compared to pre-treatment levels, while liquid carbon dioxide (LCO2) achieved approximately 90% decontamination efficiency and reduced OPAHs more effectively than all other methods. Ozone laundry and conventional aqueous laundry showed intermediate performance, with LCO2 differing significantly from all other methods (p < 0.001).",
-      "why_it_matters": "Firefighters face elevated cancer rates attributed in part to chemical exposures from their gear, and widely used oxidative decontamination methods may be inadvertently increasing exposure to potentially more harmful compounds.",
-      "caveats": "small sample (N<100), single-center, short follow-up",
-      "fact_check_note": "",
-      "relevance_score": 8,
-      "relevance_score_reason": "Counterintuitive finding with direct occupational health implication; penalized for small N and single-center design.",
-      "pitch_angles": [
-        {
-          "publication_type": "Undark / The Atlantic",
-          "headline": "The Way Fire Departments Clean Protective Gear May Be Making It More Toxic",
-          "hook": "Hydrogen peroxide treatments meant to strip carcinogens from firefighter jackets may instead be generating a new class of compounds that are potentially more dangerous than the originals.",
-          "pitch_angle": "A Finnish lab study found that oxidative decontamination \u2014 a widely adopted practice in fire departments \u2014 significantly elevated levels of oxygenated PAHs, which are considered more biologically reactive than the parent pollutants the cleaning was meant to remove. With firefighter cancer rates already well above the general population, the findings raise urgent questions about standard decontamination protocols."
-        },
-        {
-          "publication_type": "Health.com / Women's Health",
-          "headline": "Firefighters' Cancer Risk May Be Worsened by How Their Gear Is Cleaned",
-          "hook": "The chemicals used to decontaminate firefighting jackets and pants may be transforming one class of carcinogens into a potentially more toxic form.",
-          "pitch_angle": "New research suggests hydrogen peroxide decontamination \u2014 common in firehouses \u2014 creates higher levels of oxygenated PAHs on turnout gear after treatment than before, while a liquid CO2 method achieved far superior removal. The findings matter for the roughly 1.1 million firefighters in the U.S., who already face elevated rates of several cancers."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Environmental Health",
-      "chunk": "1/1",
-      "status": "new"
-    },
-    {
-      "pmid": "43193246",
-      "headline": "New EU gene-editing food rules could inadvertently trigger stricter 'novel food' oversight",
-      "journal": "Trends in Biotechnology",
-      "pubdate": "2026 Dec 15",
-      "doi": "10.1016/j.tibtech.2026.11.020",
-      "groundbreaking": "Counterintuitive finding / Major public health implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "German Federal Institute for Risk Assessment scientists analyze a new EU regulation that eases approval pathways for foods produced with new genomic techniques (NGTs) such as CRISPR. They argue that if NGT-edited crops produce significant changes in composition or metabolic profiles, those products could still be reclassified as 'novel foods' under a separate, more burdensome regulatory regime \u2014 creating a potential regulatory paradox. The commentary examines the implications for food safety assessment and commercial authorization in the EU.",
-      "why_it_matters": "As gene-edited crops move closer to European supermarket shelves, this regulatory tension could determine whether CRISPR foods face streamlined or stringent approval \u2014 with consequences for agriculture, food security, and consumer trust.",
-      "caveats": "None identified",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "CRISPR/gene-editing food policy with broad EU and global trade implications; commentary not primary data.",
-      "pitch_angles": [
-        {
-          "publication_type": "Wired / The Atlantic",
-          "headline": "Europe Tried to Fast-Track Gene-Edited Foods. It May Have Created a Regulatory Trap Instead.",
-          "hook": "A new EU regulation designed to smooth the path for CRISPR-edited crops could backfire \u2014 if the edits change a food's composition enough, the product might still get caught in a slower, stricter approval process.",
-          "pitch_angle": "Scientists from Germany's federal risk assessment agency have identified a legal contradiction at the heart of EU genomic technique regulation: the very innovations that qualify for fast-track approval could simultaneously trigger 'novel food' status, requiring a full safety assessment. The analysis raises broader questions about whether food regulators worldwide are equipped to handle the speed of gene-editing innovation."
-        },
-        {
-          "publication_type": "Scientific American / Knowable Magazine",
-          "headline": "Gene-Edited Crops Face a Regulatory Catch-22 in Europe",
-          "hook": "New EU rules lower the bar for gene-edited food approval \u2014 but a little-noticed provision means altered metabolic profiles could send those same products into a stricter regulatory lane.",
-          "pitch_angle": "The commentary highlights how two parallel EU regulatory frameworks \u2014 one for new genomic techniques, one for novel foods \u2014 could collide when CRISPR editing meaningfully changes a crop's biochemical makeup. For scientists and policymakers, the analysis suggests that regulatory clarity is urgently needed before gene-edited agriculture scales up commercially in Europe."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Genetics & Molecular Biology",
-      "chunk": "3/3",
-      "status": "new"
-    },
-    {
-      "pmid": "43190490",
-      "headline": "Seafarers with dental emergencies face a narrow window for care in port \u2014 a French hospital proposes a fix",
-      "journal": "International Maritime Health",
-      "pubdate": "2026 Dec 15",
-      "doi": "10.5603/imh.111213",
-      "groundbreaking": "",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "A dental surgeon at a French port hospital documented recurring operational challenges in providing emergency dental care to commercial seafarers during port calls, including advanced disease presentations, imminent departure deadlines, language barriers, and coverage verification uncertainty. Based on observed cases at Le Havre, the author proposes a structured port-hospital pathway incorporating multilingual triage aids, administrative checklists, and a clinical decision framework. The proposed approach also aims to support more appropriate antibiotic prescribing in a population where access to follow-up care is limited.",
-      "why_it_matters": "Commercial seafarers \u2014 a largely invisible workforce of roughly 1.9 million globally \u2014 face structural barriers to routine and emergency healthcare that existing maritime labor conventions have not fully resolved in practice.",
-      "caveats": "single-center, observational design, no primary data \u2014 expert commentary/case series, small sample (N<100)",
-      "fact_check_note": "",
-      "relevance_score": 4,
-      "relevance_score_reason": "Niche occupational health topic; antibiotic stewardship angle adds modest broader relevance.",
-      "pitch_angles": [
-        {
-          "publication_type": "Undark",
-          "headline": "The World's Sailors Have Barely Any Time to See a Dentist \u2014 One Hospital Is Trying to Change That",
-          "hook": "Commercial seafarers can spend months at sea with no dental care, and when they finally reach port they may have only hours to get treatment before they must sail again.",
-          "pitch_angle": "A French port hospital's proposal for a structured dental emergency pathway exposes a hidden gap in maritime labor protections and raises broader questions about healthcare access for mobile, invisible workforces. The antibiotic stewardship angle also connects to the global antimicrobial resistance crisis."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Public Health & Epidemiology",
-      "chunk": "2/2",
       "status": "new"
     },
     {
@@ -1822,33 +1903,6 @@
       "run_date": "2026-12-21",
       "category": "Infectious Disease",
       "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43195633",
-      "headline": "A single gene variant found in millions may quietly raise blood cancer and autoimmune risk",
-      "journal": "Human Mutation",
-      "pubdate": "2026",
-      "doi": "10.1155/humu/8968960",
-      "groundbreaking": "Major public health implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers at Peter MacCallum Cancer Centre reviewed the clinical significance of variants in SH2B3, a gene that regulates cytokine signaling and blood cell production, drawing on published data from both cancer sequencing and population genetics. They found that heterozygous loss-of-function variants \u2014 which are surprisingly common in the general population \u2014 are associated with modestly elevated blood cell counts and increased risk of autoimmune and cardiovascular disease, while rare biallelic variants cause a severe early-onset syndrome involving myeloproliferation and multi-organ autoimmunity. The review proposes a diagnostic framework to help clinicians distinguish whether SH2B3 variants detected during cancer sequencing originated in the germline (inherited) or arose somatically within a tumor.",
-      "why_it_matters": "Because SH2B3 variants are commonly flagged during routine cancer gene panels, a clearer interpretive framework could prevent misclassification of inherited disease risk in patients being worked up for blood cancers.",
-      "caveats": "observational design, secondary analysis",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Clinically relevant genetics review with public health implications; no original human cohort data.",
-      "pitch_angles": [
-        {
-          "publication_type": "Scientific American / Undark",
-          "headline": "A Gene That Millions Carry May Be Raising Their Risk of Blood Cancer and Autoimmune Disease \u2014 Quietly",
-          "hook": "A surprisingly common inherited mutation in a gene called SH2B3 may nudge blood cell counts upward and elevate risk of autoimmune and cardiovascular disease \u2014 and it keeps turning up in cancer sequencing labs with no clear playbook for what to do about it.",
-          "pitch_angle": "Australian researchers have proposed the first systematic framework for interpreting SH2B3 variants found during cancer genomic testing, distinguishing inherited risk from tumor-acquired mutations. The gene's unusual 'semidominant' inheritance pattern \u2014 where one bad copy causes mild effects but two cause severe disease \u2014 makes it a diagnostic minefield that may affect how millions of patients are counseled."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Genetics & Molecular Biology",
-      "chunk": "1/3",
       "status": "new"
     },
     {
@@ -2902,33 +2956,6 @@
       "run_date": "2026-12-16",
       "category": "Pharmacology & Drug Therapy",
       "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43159880",
-      "headline": "Medical imaging field lacks common standards for a promising new scanning technology \u2014 researchers propose a fix",
-      "journal": "Physics in Medicine and Biology",
-      "pubdate": "2026 Dec 9",
-      "doi": "10.1088/1361-6560/aecc8f",
-      "groundbreaking": "Major public health implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers reviewed the landscape of Magnetic Particle Imaging (MPI) scanner systems developed over the past two decades, finding no common classification scheme or cross-platform comparison framework exists. The review compiled scanner parameters and performance metrics from both commercial and research MPI systems. Authors propose a classification framework and harmonization strategies as necessary steps before MPI \u2014 which offers real-time 3D imaging of magnetic nanoparticles \u2014 can be translated into clinical practice.",
-      "why_it_matters": "Harmonizing MPI scanner standards could accelerate clinical translation of a sensitive, real-time imaging technology with broad biomedical potential, including drug delivery tracking and cancer imaging.",
-      "caveats": "secondary analysis",
-      "fact_check_note": "",
-      "relevance_score": 4,
-      "relevance_score_reason": "Technical review of imaging standards; limited immediate public audience appeal.",
-      "pitch_angles": [
-        {
-          "publication_type": "Scientific American / Knowable Magazine",
-          "headline": "A Powerful New Medical Scanner Has No Common Standards \u2014 Researchers Want to Change That",
-          "hook": "Magnetic Particle Imaging can track nanoparticles in real-time 3D, but without agreed-upon scanner classifications, the technology remains stranded in research labs.",
-          "pitch_angle": "A new framework review finds that MPI \u2014 a technique that could revolutionize imaging of blood flow, tumors, and drug delivery \u2014 is held back by a lack of cross-platform harmonization, and proposes a path forward to bring it into clinical settings."
-        }
-      ],
-      "run_date": "2026-12-16",
-      "category": "Genetics & Molecular Biology",
-      "chunk": "1/3",
       "status": "new"
     },
     {
